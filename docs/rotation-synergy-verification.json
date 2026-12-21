@@ -1,0 +1,1038 @@
+{
+  "kind": "synthetic fixtures only",
+  "cases": [
+    {
+      "team": [
+        "Nefer",
+        "Lauma",
+        "Columbina"
+      ],
+      "mode": "synergy",
+      "rows": [
+        {
+          "key": "Nahida",
+          "score": 36.6,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Furina",
+          "score": 6.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Diona",
+          "score": 0.7,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Sucrose",
+          "score": 0.3,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Barbara",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Citlali",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Escoffier",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Fischl",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "KaedeharaKazuha",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Vodyanitsa",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Xingqiu",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Zhongli",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Bennett",
+          "score": 0.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Neuvillette",
+          "score": -4.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "RaidenShogun",
+          "score": -4.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Skirk",
+          "score": -4.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Xiangling",
+          "score": 0.0,
+          "fit": "reaction conflict",
+          "priority": 2,
+          "driver": "Nefer"
+        }
+      ]
+    },
+    {
+      "team": [
+        "Nefer",
+        "Lauma",
+        "Columbina"
+      ],
+      "mode": "damage",
+      "rows": [
+        {
+          "key": "Barbara",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Citlali",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Diona",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Escoffier",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Fischl",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Furina",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "KaedeharaKazuha",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Nahida",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Sucrose",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Vodyanitsa",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Xingqiu",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Zhongli",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Bennett",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Neuvillette",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "RaidenShogun",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Skirk",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Xiangling",
+          "score": null,
+          "fit": "reaction conflict",
+          "priority": 2,
+          "driver": "Nefer"
+        }
+      ]
+    },
+    {
+      "team": [
+        "Nefer",
+        "Lauma",
+        "Columbina"
+      ],
+      "mode": "survivability",
+      "rows": [
+        {
+          "key": "Barbara",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Citlali",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Diona",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Escoffier",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Fischl",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Furina",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "KaedeharaKazuha",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Nahida",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Sucrose",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Vodyanitsa",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Xingqiu",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Zhongli",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Bennett",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Neuvillette",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "RaidenShogun",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Skirk",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Xiangling",
+          "score": null,
+          "fit": "reaction conflict",
+          "priority": 2,
+          "driver": "Nefer"
+        }
+      ]
+    },
+    {
+      "team": [
+        "Nefer",
+        "Lauma",
+        "Columbina"
+      ],
+      "mode": "reaction",
+      "rows": [
+        {
+          "key": "Nahida",
+          "score": 121.9,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Furina",
+          "score": 20.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Diona",
+          "score": 2.4,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Sucrose",
+          "score": 1.1,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Fischl",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "KaedeharaKazuha",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Xingqiu",
+          "score": 0.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Barbara",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Citlali",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Escoffier",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Vodyanitsa",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Zhongli",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Bennett",
+          "score": 0.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Neuvillette",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "RaidenShogun",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Skirk",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Nefer"
+        },
+        {
+          "key": "Xiangling",
+          "score": 0.0,
+          "fit": "reaction conflict",
+          "priority": 2,
+          "driver": "Nefer"
+        }
+      ]
+    },
+    {
+      "team": [
+        "Skirk",
+        "Furina",
+        "Escoffier"
+      ],
+      "mode": "synergy",
+      "rows": [
+        {
+          "key": "Xingqiu",
+          "score": 115.9,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Diona",
+          "score": 45.1,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Barbara",
+          "score": 33.7,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Citlali",
+          "score": 33.5,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Vodyanitsa",
+          "score": 30.2,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Columbina",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Xiangling",
+          "score": 71.8,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Nahida",
+          "score": 49.8,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Bennett",
+          "score": 46.5,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Fischl",
+          "score": 42.3,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Sucrose",
+          "score": 34.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "KaedeharaKazuha",
+          "score": 29.1,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Neuvillette",
+          "score": 26.7,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Zhongli",
+          "score": 21.2,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "RaidenShogun",
+          "score": -2.6,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Lauma",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Nefer",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        }
+      ]
+    },
+    {
+      "team": [
+        "Skirk",
+        "Furina",
+        "Escoffier"
+      ],
+      "mode": "damage",
+      "rows": [
+        {
+          "key": "Xingqiu",
+          "score": 183073.8,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Barbara",
+          "score": 89561.2,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Vodyanitsa",
+          "score": 86366.1,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Diona",
+          "score": 82111.2,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Citlali",
+          "score": 80334.7,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Columbina",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Bennett",
+          "score": 99485.6,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Neuvillette",
+          "score": 87709.2,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Sucrose",
+          "score": 87630.6,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "KaedeharaKazuha",
+          "score": 74634.1,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Xiangling",
+          "score": 68053.3,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Fischl",
+          "score": 60891.1,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Zhongli",
+          "score": 40405.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Nahida",
+          "score": 37853.1,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "RaidenShogun",
+          "score": 4041.7,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Lauma",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Nefer",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        }
+      ]
+    },
+    {
+      "team": [
+        "Skirk",
+        "Furina",
+        "Escoffier"
+      ],
+      "mode": "survivability",
+      "rows": [
+        {
+          "key": "Citlali",
+          "score": 10700.5,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Diona",
+          "score": 9274.5,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Xingqiu",
+          "score": 7623.3,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Barbara",
+          "score": 4619.5,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Columbina",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Vodyanitsa",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Zhongli",
+          "score": 14196.5,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Bennett",
+          "score": 11333.8,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Fischl",
+          "score": 0.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "KaedeharaKazuha",
+          "score": 0.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Nahida",
+          "score": 0.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Neuvillette",
+          "score": 0.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "RaidenShogun",
+          "score": 0.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Sucrose",
+          "score": 0.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Xiangling",
+          "score": 0.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Lauma",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Nefer",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        }
+      ]
+    },
+    {
+      "team": [
+        "Skirk",
+        "Furina",
+        "Escoffier"
+      ],
+      "mode": "reaction",
+      "rows": [
+        {
+          "key": "Xingqiu",
+          "score": 160.0,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Diona",
+          "score": 32.4,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Barbara",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Citlali",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Columbina",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Vodyanitsa",
+          "score": null,
+          "fit": "no identified composition conflict",
+          "priority": 0,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Xiangling",
+          "score": 160.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Nahida",
+          "score": 121.9,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Fischl",
+          "score": 70.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Bennett",
+          "score": 20.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Sucrose",
+          "score": 11.1,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "KaedeharaKazuha",
+          "score": 10.0,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Lauma",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Nefer",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Neuvillette",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "RaidenShogun",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        },
+        {
+          "key": "Zhongli",
+          "score": null,
+          "fit": "tradeoff",
+          "priority": 1,
+          "driver": "Skirk"
+        }
+      ]
+    }
+  ],
+  "limitations": "Composition ordering and selected support quantities are tested. This is not independent total-DPS or full rotation certification."
+}

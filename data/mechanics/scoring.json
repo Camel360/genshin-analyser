@@ -1,0 +1,11 @@
+{
+  "overall_damage": 0.35,
+  "overall_defense": 0.5,
+  "overall_reaction": 0.3,
+  "same_element_energy": 2.0,
+  "field_conflict_penalty": 4.0,
+  "reaction_gauge_points": 10.0,
+  "useful_em_points": 0.02,
+  "dendro_vaporize_retained": 0.5,
+  "defense_healing_credit": 0.25
+}

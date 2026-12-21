@@ -1,0 +1,87 @@
+{
+  "version": "kqm-special-reactions-2026-10-12",
+  "contributor_weights": [
+    0.6,
+    0.3,
+    0.05,
+    0.05
+  ],
+  "polestar_multipliers": [
+    1,
+    1.45,
+    1.5,
+    1.55,
+    1.6,
+    1.65,
+    1.7,
+    1.75,
+    1.8,
+    1.85,
+    1.9,
+    1.95,
+    2
+  ],
+  "em_bonus": "6 * EM / (2000 + EM)",
+  "sources": {
+    "lunar": {
+      "name": "KQM Lunar Reaction Guide",
+      "url": "https://keqingmains.com/misc/lunar/",
+      "guide_version": "Luna VI",
+      "verified_on": "2026-10-12",
+      "formula_images": {
+        "charged_individual": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/05/image2-new.webp",
+        "charged_final": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/05/image6-new.webp",
+        "charged_direct": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/01/Direct-LC.webp",
+        "bloom_direct": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/01/Direct-LB.webp",
+        "crystallize_individual": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/05/image5-new.webp",
+        "crystallize_final": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/05/image12-new.webp",
+        "crystallize_direct": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/01/Direct-LCr.webp",
+        "em_bonus": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/01/EM-Bonus.webp"
+      }
+    },
+    "stellar": {
+      "name": "KQM Stellar Glimmer Reaction Guide",
+      "url": "https://keqingmains.com/misc/stellar/",
+      "guide_version": "7.0",
+      "verified_on": "2026-10-12",
+      "formula_images": {
+        "conduct_direct": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/08/Direct-Stellar-Conduct-Formula.webp",
+        "swirl_individual": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/08/Indirect-Stellar-Swirl-Formula.webp",
+        "swirl_final": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/08/Stellar-Swirl-Contribution.webp",
+        "swirl_direct": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/08/Direct-Stellar-Swirl-Formula.webp",
+        "em_bonus": "https://kqm-uploads.keqingmains.com/wp-content/uploads/2026/08/EM-Bonus-Formula.webp"
+      }
+    },
+    "critical_rolls": {
+      "url": "https://github.com/genshinsim/gcsim/blob/1f9c1f2e9698239a24b44e38a21358a00fd16bff/pkg/reactable/lunarcharged.go",
+      "note": "Separate rolls for contributors before sorting; highest contribution controls the final hit's CRIT label. Facts corroborate KQM images; no engine code copied."
+    }
+  },
+  "limitations": [
+    "These are per-event formulas. Confirmed applications, enablers, timings, direct talent coefficients and modifier states must be supplied.",
+    "No automatic Lunar/Stellar ownership, resource production or full kit buff state is inferred."
+  ],
+  "supported_formula_types": {
+    "Lunar-Charged": [
+      "shared reaction",
+      "direct"
+    ],
+    "Lunar-Bloom": [
+      "direct",
+      "no immediate reaction damage"
+    ],
+    "Lunar-Crystallize": [
+      "shared reaction",
+      "direct"
+    ],
+    "Stellar-Conduct": [
+      "direct",
+      "no immediate reaction damage"
+    ],
+    "Stellar-Swirl": [
+      "shared reaction initial Anemo",
+      "shared reaction Vortex Cryo",
+      "direct"
+    ]
+  }
+}

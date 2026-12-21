@@ -1,0 +1,144 @@
+{
+  "synthetic_only": true,
+  "core": [
+    "Xiangling",
+    "Xingqiu",
+    "Sucrose"
+  ],
+  "driver": "Sucrose",
+  "note": "One support setup with one-second swap allowance, then up to 15 driver attacks within 20 seconds. Different fourth slots alter cast duration. No optimized/sustained rotation or real account data.",
+  "results": [
+    {
+      "engine_commit": "1f9c1f2e9698239a24b44e38a21358a00fd16bff",
+      "iterations": 1000,
+      "duration": {
+        "mean": 20,
+        "sd": 0
+      },
+      "dps": {
+        "mean": 23056.53992912043,
+        "sd": 1616.3141239174533
+      },
+      "characters": [
+        {
+          "name": "xiangling",
+          "dps": {
+            "mean": 12539.5161167194,
+            "sd": 1485.97108579294
+          }
+        },
+        {
+          "name": "xingqiu",
+          "dps": {
+            "mean": 5155.275613147876,
+            "sd": 486.1666166852573
+          }
+        },
+        {
+          "name": "sucrose",
+          "dps": {
+            "mean": 4612.227999462917,
+            "sd": 302.9910640998507
+          }
+        },
+        {
+          "name": "bennett",
+          "dps": {
+            "mean": 749.5201997902038,
+            "sd": 250.7718615960538
+          }
+        }
+      ],
+      "failed_actions": [],
+      "candidate": "Bennett"
+    },
+    {
+      "engine_commit": "1f9c1f2e9698239a24b44e38a21358a00fd16bff",
+      "iterations": 1000,
+      "duration": {
+        "mean": 20,
+        "sd": 0
+      },
+      "dps": {
+        "mean": 17079.728204518153,
+        "sd": 957.4844332172003
+      },
+      "characters": [
+        {
+          "name": "xiangling",
+          "dps": {
+            "mean": 7304.228398807677,
+            "sd": 834.9941763978652
+          }
+        },
+        {
+          "name": "xingqiu",
+          "dps": {
+            "mean": 4934.101586785471,
+            "sd": 409.6683969816466
+          }
+        },
+        {
+          "name": "sucrose",
+          "dps": {
+            "mean": 4162.516251042129,
+            "sd": 209.1084568041359
+          }
+        },
+        {
+          "name": "zhongli",
+          "dps": {
+            "mean": 678.8819678828926,
+            "sd": 86.1504986530603
+          }
+        }
+      ],
+      "failed_actions": [],
+      "candidate": "Zhongli"
+    },
+    {
+      "engine_commit": "1f9c1f2e9698239a24b44e38a21358a00fd16bff",
+      "iterations": 1000,
+      "duration": {
+        "mean": 20,
+        "sd": 0
+      },
+      "dps": {
+        "mean": 26518.599467865275,
+        "sd": 959.1302534954253
+      },
+      "characters": [
+        {
+          "name": "xiangling",
+          "dps": {
+            "mean": 10065.087355671028,
+            "sd": 818.2040873550201
+          }
+        },
+        {
+          "name": "xingqiu",
+          "dps": {
+            "mean": 4567.800021929334,
+            "sd": 285.3167918358218
+          }
+        },
+        {
+          "name": "sucrose",
+          "dps": {
+            "mean": 4416.613812593231,
+            "sd": 183.31457228021333
+          }
+        },
+        {
+          "name": "fischl",
+          "dps": {
+            "mean": 7469.098277671721,
+            "sd": 358.71564305020587
+          }
+        }
+      ],
+      "failed_actions": [],
+      "candidate": "Fischl"
+    }
+  ]
+}

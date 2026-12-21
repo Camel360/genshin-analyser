@@ -1,0 +1,11 @@
+{
+  "case": "Synthetic Zhongli single burst; no skill/shield, no support actions or reactions",
+  "engine_commit": "1f9c1f2e9698239a24b44e38a21358a00fd16bff",
+  "iterations": 10000,
+  "reference_damage": 15697.9,
+  "simulator_mean": 15739.935927016708,
+  "simulator_sd": 6325.098565618245,
+  "tolerance": 316.2549282809122,
+  "passed": true,
+  "note": "Validates this event/build only; not a full roster, rotation or energy-sustainability test."
+}

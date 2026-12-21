@@ -1,0 +1,22 @@
+{
+  "version": "energy-events-v1",
+  "verified_on": "2026-10-13",
+  "game_version": null,
+  "status": "Reviewed standard energy accounting and selected event bindings; full-kit generation and frame timing unverified",
+  "sources": [
+    "https://library.keqingmains.com/combat-mechanics/energy",
+    "https://library.keqingmains.com/evidence/equipment/weapons#prototype-amber",
+    "https://library.keqingmains.com/evidence/equipment/artifacts#the-exile",
+    "https://github.com/theBowja/genshin-db-dist/tree/371c228cabc9e182995919e595d67409823a0bbe"
+  ],
+  "particle_same": 3,
+  "particle_other": 1,
+  "particle_clear": 2,
+  "orb_multiplier": 3,
+  "off_field": {"2": 0.8, "3": 0.7, "4": 0.6},
+  "PrototypeAmber": {"energy": [4, 4.5, 5, 5.5, 6], "heal": [0.04, 0.045, 0.05, 0.055, 0.06], "nominal_ticks": [2, 4, 6], "heal_overwrite": "latest caster"},
+  "Favonius": {"chance": [0.6, 0.7, 0.8, 0.9, 1], "cooldown": [12, 10.5, 9, 7.5, 6], "particles": 3},
+  "ScrollOfTheHeroOfCinderCity": {"pieces": 2, "energy": 6},
+  "TheExile": {"pieces": 4, "energy": 2, "nominal_ticks": [2, 4, 6], "overlap_order": "unverified", "exact_frame_timing": "hitlag and observed first-tick offset require explicit trace"},
+  "Scholar": {"pieces": 4, "energy": 3, "cooldown": 3, "weapons": ["bow", "catalyst"], "multiple_wearers": "unverified"}
+}

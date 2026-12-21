@@ -1,0 +1,4517 @@
+{
+  "repository": "https://github.com/frzyc/genshin-optimizer",
+  "commit": "05c370688e1acb500e7eb92e1c737d48150ab595",
+  "license": "MIT",
+  "files": {
+    "LICENSE": "6c51d31f2009cda50d5112c2870e4a4d37696f2d5b29fa601b5ef186f4a5d11c",
+    "libs/common/util/src/index.ts": "d0a9783972ef39b24e123237a3efb180f9edbc20b04d52052caec867b3a451b1",
+    "libs/common/util/src/lib/BorrowManager.ts": "d34ccd836b948ea2fdcff8aa417dd55f1606949af77bc1da275261df9badf0cd",
+    "libs/common/util/src/lib/array.ts": "3bfca9df92d9332da112f29eed305e4fc5ca8794d0bf4d3753fb49cc6cb8423e",
+    "libs/common/util/src/lib/color.ts": "4cbec0976d531cae70f93cfd76079f8281a04e76b0b6fe6637b9666ad35d7a27",
+    "libs/common/util/src/lib/compress.ts": "719316ee9992d04be4c02ba13e569592256d78950a8bcd0d2b577c7f4ac86e63",
+    "libs/common/util/src/lib/isDev.ts": "0b066fdd25cf5fb2685fba0530aaeb3f523a4afe570be4b7ecc7a6873bc81545",
+    "libs/common/util/src/lib/numDisplay.ts": "04464528341921f2f80b7cd82401f757f7d1e633983365f76635c700e7ea8e8e",
+    "libs/common/util/src/lib/number.ts": "4b5692232a61ed9c39af7b63ecd7a4af22541615dadcfc40b4aefeab8021c5a2",
+    "libs/common/util/src/lib/object.ts": "80b578a1e29eacb0a1527d170a243d28331bb1254c17cab4133e8443f7b45c3f",
+    "libs/common/util/src/lib/queue.ts": "f3a11ab2d521d9f73ec27357f211c3c228a034c545aeec1448477fff459d6b8a",
+    "libs/common/util/src/lib/random.ts": "5aeba9cc6759ebed7f9c1a0b0259e4d884b1cf7f28db726605abc98d2fb5ed90",
+    "libs/common/util/src/lib/sortFilters.ts": "1a7f78c0146b34c5646e38cc4af9aa74f0f58dd3acbb4318f7ecfb82bb4eb940",
+    "libs/common/util/src/lib/stable.ts": "483b166473301f3ef5a14c94576c20a99a85cf638b3fd97e34ea63e009fba77f",
+    "libs/common/util/src/lib/string.ts": "dcecd353dfd5da5a215741615b5d0749d2dfbf978ed9a3c795656a2ae0f01783",
+    "libs/common/util/src/lib/time.ts": "67ec04bcb69adde042ddad9f3e54eb4cf39f53f3a0466914f96086e66bc21a9a",
+    "libs/common/util/src/lib/totalUtils.ts": "006faafd2c314b2976f462dc46f3a717a8a1dc20e7f0d4096c954adba7567926",
+    "libs/common/util/src/lib/types.ts": "2e242916c57b965ace137c957c721af66e0c7e219db137aac51b8415ffca9284",
+    "libs/common/util/src/lib/util.ts": "ef447d3ebf8fbe3f6ed1a8b16b95ca659e75bd86655a3d7a720d6c71a9b72323",
+    "libs/common/util/src/lib/validation.ts": "612784ffc31817dd11f526c5fad1ac94ec4b92ec037a97071707da7746ee1c7a",
+    "libs/game-opt/engine/src/IConditionalData.ts": "db241de655004e6ae6cc1a31db4ce5b2c5429e585520b46de394a0596521da6f",
+    "libs/game-opt/engine/src/calculator.ts": "e10fd63a3c799ecb245b1ac82a44aba699fd9dda7f404658d17e1941696ebc1a",
+    "libs/game-opt/engine/src/index.ts": "948a2ad7ab424da99269148ae66b3156e1f52e829072b48975e8e6398e7b267a",
+    "libs/game-opt/engine/src/listing.ts": "e928799ffa220d689a4b47d6ae3d08387447116ce160074cfc5defce659c1302",
+    "libs/game-opt/engine/src/read.ts": "63a99e038779850fd07d22f4b929920b215c8d213661e32cc40383d3e4e87193",
+    "libs/game-opt/engine/src/tag.ts": "fd061e80f11ba362fead8d8afec6be9913377f453e569d5cfe7bb71950b8e52a",
+    "libs/game-opt/engine/src/util.ts": "7a51dd35005d78154340dce84c41631a5f40ac07f3f842cba0f185d2079c9dc7",
+    "libs/game-opt/formula/src/debug.ts": "aabf5f376c5c46a2ff64fb09c89c76ae37828507f26d661c4b1d26dd2cf8f751",
+    "libs/game-opt/formula/src/index.ts": "07cc81c5c29464f7bd12f7d583d9624d35f87d64f05a085d69eb0297e589c5dd",
+    "libs/game-opt/formula/src/metadata.ts": "5a0a48d6c19e853078ac87d95b0d582da2348db2d4992edb9573a240e6724785",
+    "libs/game-opt/formula/src/util.ts": "f90a9820d4ce1ba06da491a7417e406e7e434e4e820933d990e06d0d79a61c1c",
+    "libs/gi/consts/src/artifact.ts": "704ea84c1555e999ad6057e822e29922c58cfbc0cd7d8c52a616af9d5fc35781",
+    "libs/gi/consts/src/character.ts": "6b1492cc242152caac780812c342eff40c3c0cfa43bea41f7988498063d06ad9",
+    "libs/gi/consts/src/common.ts": "eab61c3f0e978cec929efd43551b8f64401d3d0250ce2b6e892d61ed014e119b",
+    "libs/gi/consts/src/genshin.ts": "ece20a0e3a6d4056240437a05368fc5195f20a7a7eac46bab2490a2b8e59a98b",
+    "libs/gi/consts/src/go.ts": "7b941b00f8587ee9ed52b18328001447b9dda77511a6148becc60b9aca83a45e",
+    "libs/gi/consts/src/index.ts": "989e360600a261ce94dcfff78473a7e84e75f47dff06d38a6b1c5e5a2e0a52b8",
+    "libs/gi/consts/src/reaction.ts": "70f3951f2df2726c1e8332c1e1aca629534c4370405dae70d339ac44ce60732b",
+    "libs/gi/consts/src/weapon.ts": "da619becca380f530128fb92272d275e8effd955f9ec83ee9a897133e9a975c9",
+    "libs/gi/formula/src/calculator.ts": "7542d6e44929e37e6bf8c63e74fdeda6bf355d1882741ecdc505f62aa09a144f",
+    "libs/gi/formula/src/conditionalUtil.ts": "826b9c67d4cb6b044db155b590e5d964fadb389dcad4c865926d94801ccf73af",
+    "libs/gi/formula/src/data/artifact/ADayCarvedFromRisingWinds.ts": "0828a8393dcc3b8e454bba240c7b6897776150975232900163ec19df279a88ea",
+    "libs/gi/formula/src/data/artifact/Adventurer.ts": "33ddf1fcc7922c3711e234037b861a6a4d5e322d43dd5f9da244f02745b6e3bd",
+    "libs/gi/formula/src/data/artifact/ArchaicPetra.ts": "b434b4fd2518b9f8c6366a1bbd03d9136ecf486a51cd7b82fd26886e23de963f",
+    "libs/gi/formula/src/data/artifact/AubadeOfMorningstarAndMoon.ts": "71ddc602cdd5c4adada14b8d9e124583ae92a60daea2e61e0a8f8b8c12362de6",
+    "libs/gi/formula/src/data/artifact/Berserker.ts": "bb9f36a70fbcb10e6d64f1194d7863ca4f747bd396ca79c0293097f91b4a934f",
+    "libs/gi/formula/src/data/artifact/BlizzardStrayer.ts": "23c7f5055eadd97e40e4893df31cd94d19ffb0cd51e634d9417c5aa99c4ce2e7",
+    "libs/gi/formula/src/data/artifact/BloodstainedChivalry.ts": "9dc721cce7c7a8cb578d9bc402f84a84662b6185e29cf79967b88d9ed9b18bd7",
+    "libs/gi/formula/src/data/artifact/BraveHeart.ts": "1d54ad9a1ec4eb0a978ab3d4b65c916f63c117920a86d73933ee7ed74d0ebcf5",
+    "libs/gi/formula/src/data/artifact/CelestialGift.ts": "fe17dc66a68ce433a7a340479f609dfbf45e42a3556d5dd4c73c1df9ec2d613a",
+    "libs/gi/formula/src/data/artifact/CrimsonWitchOfFlames.ts": "733d51fef6e5a7af2a938aa0e665fd083bb64cf6160a1dc5d881beea28c4eb6e",
+    "libs/gi/formula/src/data/artifact/DeepwoodMemories.ts": "d665356af0ef91c81e7b53a4510c7130f303d8f2ca061796ce4b2e7f74420e45",
+    "libs/gi/formula/src/data/artifact/DefendersWill.ts": "86f3ea06fe3722d9869d115325ae2d9b90c8105ec2a9066ff56e0e46fc02fb36",
+    "libs/gi/formula/src/data/artifact/DesertPavilionChronicle.ts": "b9e15705bd92479da636bd2cfcd62b15f9394aac8280e377126fb19192679f0d",
+    "libs/gi/formula/src/data/artifact/DisenchantmentInDeepShadow.ts": "e39bc7ec8f290ac08a196215089d91d483b789aeadbdf4ddd26d5f2df9a616ef",
+    "libs/gi/formula/src/data/artifact/EchoesOfAnOffering.ts": "b1c5a4ddd88bea16993f7acf89837fc600867a2d784f6473c2eddf1f201a5d99",
+    "libs/gi/formula/src/data/artifact/EmblemOfSeveredFate.ts": "31c24e7605235eac611a358816fe7d07095fa498c64a53f1aa901219605b4d68",
+    "libs/gi/formula/src/data/artifact/FinaleOfTheDeepGalleries.ts": "e0e336cc51f9b10ca485a2dba2d8456680f800a5a0f581f0440a51611506a42c",
+    "libs/gi/formula/src/data/artifact/FlowerOfParadiseLost.ts": "9f073a741a7e5b11df5b13f1457c8c32dc17045869a327c630859c09a76b6a64",
+    "libs/gi/formula/src/data/artifact/FragmentOfHarmonicWhimsy.ts": "56e43c7283307c18fb9c43c0683dc05eab89810faba70abd6a22d911fa639bc7",
+    "libs/gi/formula/src/data/artifact/Gambler.ts": "45eb731ba719c0b1dacf71566256adad02bc8efa19b47dfdf0ae07bf95b37c8a",
+    "libs/gi/formula/src/data/artifact/GildedDreams.ts": "56792104807ddbeaca9b47385b731b045d915888ad7c699ce4c524019d9578e8",
+    "libs/gi/formula/src/data/artifact/GladiatorsFinale.ts": "fd62bf886fcf28e9b5ebfe098ac261a9c51e5f5223ae478742dfb6c11ee387a6",
+    "libs/gi/formula/src/data/artifact/GoldenTroupe.ts": "f52c142f4036dd7d8868d73b795ca440d98c165ac28f828301a6e217fdb899cd",
+    "libs/gi/formula/src/data/artifact/HeartOfDepth.ts": "a0ca0499d3e9d2a1bdf8abce21a75ca5c3ffc89d33fe093679c50510ecb739dd",
+    "libs/gi/formula/src/data/artifact/HeartOfTheFurnace.ts": "b16651096b12aa24928b4e4139aa4634a7d02832f88867f86a8b251ba4bd2a61",
+    "libs/gi/formula/src/data/artifact/HuskOfOpulentDreams.ts": "def6e75c4e2a5d1222d1745841f663f4825726023766a9f729dd2ef44d1e6995",
+    "libs/gi/formula/src/data/artifact/Instructor.ts": "2127fce87a8556715e4c44ab7bc34e5bb0757346b580ca96a8b5704dd4763017",
+    "libs/gi/formula/src/data/artifact/Lavawalker.ts": "3e92d9bd44ac0d894de04dca073a22e2e066b473ed3bf8b6f5047a3cc68ac34b",
+    "libs/gi/formula/src/data/artifact/LongNightsOath.ts": "07b6debb10b13945ee6539b2fe74088bce0f2b30c31644b41af994d8336b490e",
+    "libs/gi/formula/src/data/artifact/LuckyDog.ts": "b621ef4fae558f1dbe41231479c18c3e14597ba3d0540afb6d0a4111a953f9c3",
+    "libs/gi/formula/src/data/artifact/MaidenBeloved.ts": "6f2f7f0e034ff363bb72b9ca885a7a3bec71b2892f9931dba401c10c0aea449a",
+    "libs/gi/formula/src/data/artifact/MarechausseeHunter.ts": "844de8ebc0dc13880b77da2f35e6e8e04dac3c80c87def3d0e3250d3bf13a9e7",
+    "libs/gi/formula/src/data/artifact/MartialArtist.ts": "9f6a8dc9109426078fc5738fc0c8e532714213d713f4e52a1add9ccd5f9f2438",
+    "libs/gi/formula/src/data/artifact/NightOfTheSkysUnveiling.ts": "5248fd039de95a4c678ecd7185b8a9f984061a0ab5781dbcc03715559a2a4761",
+    "libs/gi/formula/src/data/artifact/NighttimeWhispersInTheEchoingWoods.ts": "c4f5d69ddbf5ef6a4c2e29cc9646a18e15cc8cad42415a7b1758726bcff57eb4",
+    "libs/gi/formula/src/data/artifact/NoblesseOblige.ts": "cf0d9d9d4b6eefc5c8249b60a782f323d8416a899eec7ea736a97483bdfa2860",
+    "libs/gi/formula/src/data/artifact/NymphsDream.ts": "c3cf715d63c31fd7f3a8198f7a10a82b41a1ab211ee0272270cda453b3189dac",
+    "libs/gi/formula/src/data/artifact/ObsidianCodex.ts": "5b5572c069fb499929e84dfe44fdbf73d8a0e7d804aad92e4c2423decf820aa2",
+    "libs/gi/formula/src/data/artifact/OceanHuedClam.ts": "75c953bce9477e3786a2dde55c9173f9afe62ba72c1f9c7c97a0ffce9067d7b1",
+    "libs/gi/formula/src/data/artifact/PaleFlame.ts": "05bd7bf5e4ba3ce689f32cabe7598d70fd1da36a6825c9359e0eb7113071df5c",
+    "libs/gi/formula/src/data/artifact/PrayersForDestiny.ts": "76e17427c47462799619ae65ebd6fced09d93aa98eaf683dda312b9afdd35c7f",
+    "libs/gi/formula/src/data/artifact/PrayersForIllumination.ts": "7827d886ddb0ebe2889da507b8da503ca6aac03a52e59a8592f436d8a26ee085",
+    "libs/gi/formula/src/data/artifact/PrayersForWisdom.ts": "cca88605f01b5fe9745463ff782ab7821433ad3b0033cca0ea5283f2b1565fb0",
+    "libs/gi/formula/src/data/artifact/PrayersToSpringtime.ts": "0126d321556dac0863f29b6815560a47a5e497bf7869c2c985b621fcc0c69a0e",
+    "libs/gi/formula/src/data/artifact/ResolutionOfSojourner.ts": "e348f47163c1367b3913f1d29b2a253b250a4fdb44c53a459f71aaaf5711e7f2",
+    "libs/gi/formula/src/data/artifact/RetracingBolide.ts": "45c6187dde334c4eb171eee4463ae3ca103ba58ca19323d5cdd28019825816e8",
+    "libs/gi/formula/src/data/artifact/ScarletProof.ts": "9ff5861cdc59cd51e1e6b10ca4417bd00a1dc0bc836f5b4d5caa22fd084f4d30",
+    "libs/gi/formula/src/data/artifact/Scholar.ts": "bfc36b780477537a25dcd3ffac0aec024e8b4934ef06eac3865c11ec16848c8b",
+    "libs/gi/formula/src/data/artifact/ScrollOfTheHeroOfCinderCity.ts": "c21c164c76c3b7561875f3b424b50f08d10a298d7e998341f2c9694d72131a1f",
+    "libs/gi/formula/src/data/artifact/ShimenawasReminiscence.ts": "1edb5e2a05b0253342f994d079ed2d6bffaed154abf0ae79ec064d2e1b7f056e",
+    "libs/gi/formula/src/data/artifact/SilkenMoonsSerenade.ts": "c2e2253111200307f55fb253ee3ac724ca617dea3bf5d5f1c584964641c07661",
+    "libs/gi/formula/src/data/artifact/SongOfDaysPast.ts": "d0292bc90beb0079e66c1b22dc54fe4bfdb23c7c61e46b63798f2c90d265cad4",
+    "libs/gi/formula/src/data/artifact/TenacityOfTheMillelith.ts": "072d5f360f954338f2bbcca1a88541f80e18d54bf7b66c140afb4b96023e6d4f",
+    "libs/gi/formula/src/data/artifact/TheExile.ts": "8d4084043a3cd7e27e5d090c545ed033ce5763b9628e07ebb5edba899b278c72",
+    "libs/gi/formula/src/data/artifact/ThunderingFury.ts": "eed1a37e78edd2d6bd1998924147046e25a1e56cdc62a5473a0156591bec0867",
+    "libs/gi/formula/src/data/artifact/Thundersoother.ts": "2ac323be99ceaf95263a0e19ba7c4b7f0bace3e955ffa8d99651ec31eb20b100",
+    "libs/gi/formula/src/data/artifact/TinyMiracle.ts": "fa9b713960387ecdec16233b64a771666232b84596dff00e7395e433ea1b1d6f",
+    "libs/gi/formula/src/data/artifact/TravelingDoctor.ts": "8dc67cb4b6583cb8368ae27cfda6e2dd5bfab4e1c4547ab0fcf45a5fbf862b9f",
+    "libs/gi/formula/src/data/artifact/UnfinishedReverie.ts": "247b3d8f74a5975fdbc71eaf004321ef3671e5fa1371ef5ef2d187a21ab7e727",
+    "libs/gi/formula/src/data/artifact/VermillionHereafter.ts": "7aa251b128800ab0575126066e050d29109f1e42447daabee554fa33c6ea63ad",
+    "libs/gi/formula/src/data/artifact/ViridescentVenerer.ts": "a9506eb235cad467eec1bb137f974b7be6ffd17bd377626e95574d5641ad1669",
+    "libs/gi/formula/src/data/artifact/VourukashasGlow.ts": "e7121fce450d158ee8a27b225d99abf7a1174ce35ef23a384cd2deb807739c74",
+    "libs/gi/formula/src/data/artifact/WanderersTroupe.ts": "a82710f86f0ed6a50336f47b10b7289e483a3d80ff756cb45689b0063f67fedb",
+    "libs/gi/formula/src/data/artifact/index.ts": "e15cd2a6973810cd4fa3bb4c7054212dcc2967f6f4cc9b78fa900a63c2be0469",
+    "libs/gi/formula/src/data/artifact/util.ts": "255f42c25a5d49e30cd48e372adb265cd26ea543d7cc36fc1505d51fbd959cf4",
+    "libs/gi/formula/src/data/char/Aino.ts": "1a825ddcb4b3a5f7bbd8fa4a28d4cff5b59dede2795c06d98bb006112491314f",
+    "libs/gi/formula/src/data/char/Albedo.ts": "9222588895b0e4de36e17a827dca11603603025e160aafd027c7ea57de93c7d8",
+    "libs/gi/formula/src/data/char/Alhaitham.ts": "7a0a0bf80b2ec770964a55b9d3f8af4b2b0fb4b3cf0157e2e8065a8d47a1a0f1",
+    "libs/gi/formula/src/data/char/Aloy.ts": "20ece7076a6045414bc9dd6091fc291973ec8ad98e99663347197f461a9de6a8",
+    "libs/gi/formula/src/data/char/Alyosha.ts": "5ac00f2d744dd3da85f7a7826c75bf7735c3765228650a1666f2d9ffa539ce08",
+    "libs/gi/formula/src/data/char/Amber.ts": "04fae9b36bb2ebf8adbc5a404b2e289e8c9132f693c89b1f10480361e8da5a6d",
+    "libs/gi/formula/src/data/char/AratakiItto.ts": "7ef84dcd03aca9c9d91d9a0d200e7ff7e5b9649921c0fbf094d266ce00cf2d4b",
+    "libs/gi/formula/src/data/char/Arlecchino.ts": "7098f9342519e4e9f5e1494ba3d955ed28c17225b0b065fd47380038bedde456",
+    "libs/gi/formula/src/data/char/Baizhu.ts": "4a034988565f5e296fcc1cdb80fa8c5699d374ad5c913b792fc1ac9a8efc1f35",
+    "libs/gi/formula/src/data/char/Barbara.ts": "b6b891a021edfbe3c4c541e890637bd3af8567b80f13de9a7583c4db9dd7426a",
+    "libs/gi/formula/src/data/char/Beidou.ts": "1bf5c7d420ff1612f5eb841c504609eabf60c0cf01e1b4bb806decb721fdc39e",
+    "libs/gi/formula/src/data/char/Bennett.ts": "eabf0f569dd2f8f81c6f047d6919573a8f6fd5da998d3aa4e4dc9624bd054779",
+    "libs/gi/formula/src/data/char/Candace.ts": "d670bf64a91872bce9d49817a165e0f5eb08d6d94356ddff1f40e67558ab4a59",
+    "libs/gi/formula/src/data/char/Charlotte.ts": "a79f69843a53af83d9d8d5f49380c614aadd583b6e6a42bd877e164ab903834c",
+    "libs/gi/formula/src/data/char/Chasca.ts": "9c18ae2974640c8a61eea2d5e1e5d82531a8c3eb1648877bf3f01e04664e2f0a",
+    "libs/gi/formula/src/data/char/Chevreuse.ts": "7fd0ec053ab19ba306d9a0e2b1296acabc2d4394f22a3ab62273bb2a07fc0ce7",
+    "libs/gi/formula/src/data/char/Chiori.ts": "e863e79302d9636927ec5ebd1f413c9e5bfd2b4bda2970a29675173e962add57",
+    "libs/gi/formula/src/data/char/Chongyun.ts": "8c856323bc8284f657524a7cba80d37e16c6534a3f5b1290dee8ad9a5ce5fc9a",
+    "libs/gi/formula/src/data/char/Citlali.ts": "a5efdfefda6d09e5813b6dfd591d715b5d6ffde35f2a077e8b9f3c7e77b91b94",
+    "libs/gi/formula/src/data/char/Clorinde.ts": "a3d0e1823f847d0a576d4910b189ca47d7d7ce283021857b8682c6c5a236251f",
+    "libs/gi/formula/src/data/char/Collei.ts": "e49442e9043088eb681d7de2a193420d30a4be91f29223ad745c270378c7f463",
+    "libs/gi/formula/src/data/char/Columbina.ts": "bfd7f3b647040829fbe42d5c1232b40cd25fb21183903592d57e3c0f4df3830b",
+    "libs/gi/formula/src/data/char/Cyno.ts": "90b30dc1f22572a213bd5325dcc29b536dca5d3a4c90766b468cf7ff5b3d51d7",
+    "libs/gi/formula/src/data/char/Dahlia.ts": "01e2099ff5ee818b38848c104f80f1f07bd4ea39964254d9869a977406b52e77",
+    "libs/gi/formula/src/data/char/Dehya.ts": "384539e5cc127769d2bbb5cb398d78fb1afa443322da08308b234c06cbae8b6e",
+    "libs/gi/formula/src/data/char/Diluc.ts": "da58ed1dddbf8a5c46eb6a5bb8fd6519ac281cc0ae7317ef935ce31580d968fd",
+    "libs/gi/formula/src/data/char/Diona.ts": "c56f93367d1155fd6fe116ab2f949992fca3b26c049b7565eac6e58726262c11",
+    "libs/gi/formula/src/data/char/Dori.ts": "e8dba36f772dad9688ce1497865f20f6994cccb716f636b12e6a31e1b4948ced",
+    "libs/gi/formula/src/data/char/Durin.ts": "9ae0f95f60bc5ede39e6cb3c46d5da08a867f99fc48c7b4a37fd8250f24aee42",
+    "libs/gi/formula/src/data/char/Emilie.ts": "c941f5a51a99cbdaedf3679c7e315557bf2d5b52810bcc774c6c57e273147dfa",
+    "libs/gi/formula/src/data/char/Escoffier.ts": "a4c89d3067131d0056b89676524d31b15de5bd01371c4e1da869bb4f7b8e77db",
+    "libs/gi/formula/src/data/char/Eula.ts": "b71d93ee710d85ad84e4483a4d948dedc934ac55623f9544de486bc24bbbbd8d",
+    "libs/gi/formula/src/data/char/Faruzan.ts": "9cc339bd61e4c2cddf8201f4654c70164905b712f9074c2048c29a5abd70a813",
+    "libs/gi/formula/src/data/char/Fischl.ts": "0fecf18cdd40c6d70c27ea71f295f590167495c06941a475a215b19637ab9409",
+    "libs/gi/formula/src/data/char/Flins.ts": "1f76c78a0a72d41538984fd344cf1f50bb7cff6bc9e9577d2eb26190f5268339",
+    "libs/gi/formula/src/data/char/Freminet.ts": "c61150ce1457d4feb674a510e3769c158382b3122cb4181b775b725c1045cb10",
+    "libs/gi/formula/src/data/char/Furina.ts": "3c458e72957ac61ea1c857e13e07d7d45228ac74a6b75d43af0a98bd7bb95457",
+    "libs/gi/formula/src/data/char/Gaming.ts": "bf4df161c4ce21e356cd3bfa806261a3a91fda4e7aecb372d24aac400c3ed3a1",
+    "libs/gi/formula/src/data/char/Ganyu.ts": "6e819919116fb54b1cff49f96d323185262c33307d6840ebb5fae59570d9e0e3",
+    "libs/gi/formula/src/data/char/Gorou.ts": "acfb594420f6dd3c54ba3937153e995f4b50813967e635069d07ccf7ae75a6db",
+    "libs/gi/formula/src/data/char/HuTao.ts": "3ef25d417ed93d4844a52ab4f42e43adae5f4459ea7838fd38e6ee2c56909b90",
+    "libs/gi/formula/src/data/char/Iansan.ts": "22f2e6cc39298e6fc9d2b721628ff4837f7bae2796425e33e666739728ae8f9a",
+    "libs/gi/formula/src/data/char/Ifa.ts": "fea22996d43918d5fe6198b613b0ad0ab0ba295774fdc6822448b2a23e652de6",
+    "libs/gi/formula/src/data/char/Illuga.ts": "cd44cd1402ffcef592c0d563a654273d999a2351b449a2b107c22c3ecd63f508",
+    "libs/gi/formula/src/data/char/Ineffa.ts": "1d5a14e3b3c8310a7b203c8f90af4058ea8609904b6f06e9aeade8ce4da181ab",
+    "libs/gi/formula/src/data/char/Jahoda.ts": "77b9c3ef6c6cd8c24d94102a6a29093b69947ccb8a271ea460248196623bcf63",
+    "libs/gi/formula/src/data/char/Jean.ts": "411ae1ac7cbc38ace76374036363ee3e0d4e30de5f4c4d0a18d4acd3d391ee92",
+    "libs/gi/formula/src/data/char/Kachina.ts": "f209ae62647050f7bccde5adec39f17c87331159362106049018b41c72db33db",
+    "libs/gi/formula/src/data/char/KaedeharaKazuha.ts": "8d58efab025351ab5e6364ef3410b77f0db0431b286c73cb4c28d035c5d6ca1f",
+    "libs/gi/formula/src/data/char/Kaeya.ts": "e7ba5e99a9668fb16a92ca0b9d809712b4dfe074dc14ab64c059db974f2ce64e",
+    "libs/gi/formula/src/data/char/KamisatoAyaka.ts": "9b826cbda72d451009d440a80b27c1aca358e3c26c1961d083806b4a393a3575",
+    "libs/gi/formula/src/data/char/KamisatoAyato.ts": "8a14565c6b8bb70fd6eeed2a91d079ffab88e259a0a0d9bd99c3c29ca5b65264",
+    "libs/gi/formula/src/data/char/Kaveh.ts": "9c3948b4d0c7adc746c22295256a260ec7a07af7ed2f9cdaff45f0655877e825",
+    "libs/gi/formula/src/data/char/Keqing.ts": "7aaf5b6f739957847e9b0e9d75c21a799f92428aa9aaa969c26031644253a0ae",
+    "libs/gi/formula/src/data/char/Kinich.ts": "ea8feb3ddbcc0cb9e91e9228b3ef07f59b38d7460dbccb4cecf3c2c51097eb57",
+    "libs/gi/formula/src/data/char/Kirara.ts": "4a5029ad66b1a2a452988543d479fa6490447726aeaead8a659d74b7572361d7",
+    "libs/gi/formula/src/data/char/Klee.ts": "2680b4bf1c244b86244f76645860764ae329b7cccf317873a0f56fda1b20d1bd",
+    "libs/gi/formula/src/data/char/KujouSara.ts": "c4d7f30154cd41a166ffab5271391af0627a11ff835f73c951a694b0ed3b7b68",
+    "libs/gi/formula/src/data/char/KukiShinobu.ts": "7bfa346106cb3eb2034c195ebed4f468530138a0eef535557a42fba7680d64c8",
+    "libs/gi/formula/src/data/char/LanYan.ts": "8980edf3a44dc12b701b9817006b33e55e7c847ccb1ccdd4195df13e08b1109a",
+    "libs/gi/formula/src/data/char/Lauma.ts": "89e74e4dd56727935c5fc58c03f206eb7df5e30080c0433d9667bcdb303948a6",
+    "libs/gi/formula/src/data/char/Layla.ts": "4938a8c0071a9060e33ce898380a8fd0e8a64ba8bf0c213e94cad3121e691756",
+    "libs/gi/formula/src/data/char/Linnea.ts": "a7e0ed3a0b1d191dd2112734c0129b50499f99fba229e24a009ae6796c3ba98d",
+    "libs/gi/formula/src/data/char/Lisa.ts": "25d09e34d69f9d29231c0ea3ff9e9038f9d73a75b6aff754835596b848805301",
+    "libs/gi/formula/src/data/char/Lohen.ts": "0835cc159d4c1101f1988eadd2467c68bd48bc356cf3a26edb7d23523ea10cb2",
+    "libs/gi/formula/src/data/char/Lynette.ts": "851e6b080390abe0063c99073954d6b7029b6411a65f0a6f661a0448600b6c0c",
+    "libs/gi/formula/src/data/char/Lyney.ts": "c4bd6921373d86edbc4b13f162d172ad929a2429cc14961c807decd119d3fb1d",
+    "libs/gi/formula/src/data/char/Mavuika.ts": "32858821d792bd34781f51200e0c76a60954e949a006aed0d74ae19e601e6aa5",
+    "libs/gi/formula/src/data/char/Mika.ts": "e0163a715caf7fd4504f50141f658abf197538eefe1840e6740ab55c9e1e22d9",
+    "libs/gi/formula/src/data/char/Mona.ts": "8baa28f95399f7b3d91ee2ae96630d33f7db31b890ff7dabcc541305642ee876",
+    "libs/gi/formula/src/data/char/Mualani.ts": "1a11935cf09e1cc82892ce6b7b6098d8fa5f8d44822dda71f181a2ff8665d124",
+    "libs/gi/formula/src/data/char/Nahida.ts": "a37f794e0513e82d2df3a77d0a3b39981b07bf082264e5d46b540d1a7c643f11",
+    "libs/gi/formula/src/data/char/Navia.ts": "629a182d1a9953986b42fcac04464e3e91a2114a5139abaf2812f3418814c187",
+    "libs/gi/formula/src/data/char/Nefer.ts": "8162ce8659e410bbd52fad4911b8019537ad1c67595853baca13b1a58e5f32b0",
+    "libs/gi/formula/src/data/char/Neuvillette.ts": "c7a5fedf5af98b20ef65a8f5d9967f394abbbe4a37db1f073c1e5e6ddb33e437",
+    "libs/gi/formula/src/data/char/Nicole.ts": "b8644de8687a806591fa06b4efdde49b9905a192f42b624e93eb3e29d05097cb",
+    "libs/gi/formula/src/data/char/Nilou.ts": "20187f82837d2efc3fbdcd17ad12f4cf501ce6a9601f4ae99ec3b4b79063e9b1",
+    "libs/gi/formula/src/data/char/Ningguang.ts": "244f389f8218bbcc11b114e7ea65d4a76980a1a67e8c6db2b2305eedd02fcadf",
+    "libs/gi/formula/src/data/char/Noelle.ts": "30ce29998a0f2cecc3c9e3cdd519b6a007d90ecdc1879294990f6be977d816e4",
+    "libs/gi/formula/src/data/char/Odette.ts": "163a69b41db9e14393646148c767c948dd96a1aa4beabc90882e77937b9ab9c2",
+    "libs/gi/formula/src/data/char/Ororon.ts": "43ec79e0e197ea06ff0411ec8a632080b89f0c74319a915131c20d09f3ec3a21",
+    "libs/gi/formula/src/data/char/Prune.ts": "e076958a631f23a664f79e9b8471bebad379ce2c0266a611c4dd1c736830d812",
+    "libs/gi/formula/src/data/char/Qiqi.ts": "5617c8ce1384b39d19b5c03ca65c3d05ce1bf94db4dd477ba07160e652e2bff9",
+    "libs/gi/formula/src/data/char/RaidenShogun.ts": "21728c0e52a55129ef02eebcd2897ab4619c598f4817bdb3705c7cd2703f280f",
+    "libs/gi/formula/src/data/char/Razor.ts": "ba8f16870aefb01d59801fc77e7b59280cae8c63350a7e70c1b3442dfb0e2895",
+    "libs/gi/formula/src/data/char/Rosaria.ts": "d354e20547e869d874228a2a74f5f40dc3a7d8a6dd66bfe59cc6333ddd97161c",
+    "libs/gi/formula/src/data/char/Sandrone.ts": "899d94260cf5e6307f3b5b02c17fcfb6939743f61b24394ad452d205e1235815",
+    "libs/gi/formula/src/data/char/SangonomiyaKokomi.ts": "b174a1266c8c47ee134cfddeae76a00d97c6d1a9307f40ff059ee7d56248ed07",
+    "libs/gi/formula/src/data/char/Sayu.ts": "240d667e11ed67238952cf9af9188bb281e63d168e297a4631fafe40d139d4c8",
+    "libs/gi/formula/src/data/char/Sethos.ts": "e250e6cec8f7171721a0c484675d9677ab7bfd0a6e35bb289074ed6df83bfc49",
+    "libs/gi/formula/src/data/char/Shenhe.ts": "c1c5d791e596ef661dc2ca99915831e20fe3ea831ace0519a661a48349ae5f9d",
+    "libs/gi/formula/src/data/char/ShikanoinHeizou.ts": "4e992d3ea5f7913e5b799b6f2501763c5f8b2fcc8da5fcef6e9473175580ff7a",
+    "libs/gi/formula/src/data/char/Sigewinne.ts": "bcdf92aea6b8f8ad9ba1671bc936733a51e1fb40b982285277d179dda7796c5a",
+    "libs/gi/formula/src/data/char/Skirk.ts": "cc4a03e6dca408bec6be17614d114b73dd9a0d5af775952e0c638a6289ec4c8c",
+    "libs/gi/formula/src/data/char/Somnia.ts": "de7dda616dc8448e399bb9fcc4d6e31bf29247caf97e2afc2aa821d85ed2e019",
+    "libs/gi/formula/src/data/char/Sucrose.ts": "22afcd38e719a4581c5501a81c3c650d36430b568b053f10839b9223d1146e70",
+    "libs/gi/formula/src/data/char/Tartaglia.ts": "a8f7cb665d6076606a979c6dc48df48d079424e19f28ce72028ebaab30f9fd14",
+    "libs/gi/formula/src/data/char/Thoma.ts": "40d608c6a064a27970e745a4966d1a6a90fd51bb30b48556031f02b30288321f",
+    "libs/gi/formula/src/data/char/Tighnari.ts": "0f2f1d41448a583ae26847d2423048a9917e21976082716766e8a2df482990af",
+    "libs/gi/formula/src/data/char/TravelerAnemo.ts": "aacae3cd6c6a2d62fbe13741e4059322a78a6d0203be3c52a792f159b10189ef",
+    "libs/gi/formula/src/data/char/TravelerCryo.ts": "5b45cf6d192e89bd7e98e429392305c46d749f508df52c60fabab077810020cc",
+    "libs/gi/formula/src/data/char/TravelerDendro.ts": "a75b08792daa7040ad393f68aecb2ceb8e829371db52d4098a2812eaf20ccd16",
+    "libs/gi/formula/src/data/char/TravelerElectro.ts": "a08065dc6804e87cc3d79ae90e66be7b807544c7233ad6a29182e302b4ca58d1",
+    "libs/gi/formula/src/data/char/TravelerGeo.ts": "c4bdef2ea400835bc6822e17fc43f48acdb9d6fe30df76be7b5bd073908d0cfa",
+    "libs/gi/formula/src/data/char/TravelerHydro.ts": "75a25a099e9ceecee5827f30075c715cc6d1b514585387bda89386e1bd2d56eb",
+    "libs/gi/formula/src/data/char/TravelerPyro.ts": "f48f2994af5a16ee2e41f05bb9f3e3dcc946f14595958d2f1feaa2736558500a",
+    "libs/gi/formula/src/data/char/Varesa.ts": "f453b4c6e55830115b56cc5884e6495f2fc80e91f1d097cdef7cbf22fdcd7f09",
+    "libs/gi/formula/src/data/char/Varka.ts": "cc8d11aba7cba18ebadc9df89fab44b1219342dba8a1884317c4e317e142e63e",
+    "libs/gi/formula/src/data/char/Venti.ts": "6e1ef62ba35c5adb502d4e4e3fcfc743a49d403756cad16cc81e6589fc5079e3",
+    "libs/gi/formula/src/data/char/Vesna.ts": "d49e6a0ecb64f4088c1a62fdf6c16d0ab7c12f173599f0c63390dc0b5e42f94d",
+    "libs/gi/formula/src/data/char/Vodyanitsa.ts": "c53d3d5e38761a416f65beab75e19195b20a5996d0b81375da8c00116a7e31dd",
+    "libs/gi/formula/src/data/char/Wanderer.ts": "5f5862f0fee49d2936365fbc1a6430aebfe2563085bde8344dde0a2b378485e8",
+    "libs/gi/formula/src/data/char/Wriothesley.ts": "3207a17620b5bf1d9b55991fa17c7783e968e29ed334ed4501297040f2bdb23c",
+    "libs/gi/formula/src/data/char/Xiangling.ts": "6d98dd2efabde512c682c0005a6507fbcaea89545302ebefd555a3220a282834",
+    "libs/gi/formula/src/data/char/Xianyun.ts": "2527efed725d5735039720c781c0ac3a913d1c4f3d81ccfa19049f6cad18ca38",
+    "libs/gi/formula/src/data/char/Xiao.ts": "92c68bd5cdd54806538f4ca4145b4878b23d08da4c2ca79c7425bf3af539de64",
+    "libs/gi/formula/src/data/char/Xilonen.ts": "85346ec854d6f416b99edebd3f6c08f10f0e345d9170ce65aa6d03645c5752da",
+    "libs/gi/formula/src/data/char/Xingqiu.ts": "76b99ac685cd711ecbf0d3bee9f0ae66a3e921c9b65a32ca03d2ce48fbbd3596",
+    "libs/gi/formula/src/data/char/Xinyan.ts": "8eed9b5658685a8757b0797ca57459491f5bf8bf107b48d854809c4c126b4fa2",
+    "libs/gi/formula/src/data/char/YaeMiko.ts": "616619b764b1acd73288cabbc7db822210836fcd0e9b8aa5ef834e42e70140dc",
+    "libs/gi/formula/src/data/char/Yanfei.ts": "30f0139e85888b2ad8ad0d84b0c0b9f2a927da12caa0dd2bbe3ac8200360ed18",
+    "libs/gi/formula/src/data/char/Yaoyao.ts": "a0a65756ffa3948bf6b721fd7598504c936c0c52167437c696586b7632a01e64",
+    "libs/gi/formula/src/data/char/Yelan.ts": "af0316fa3094bebf866c7b6f81e6dacbbaefd906dc6c4739b41c65eed59902e7",
+    "libs/gi/formula/src/data/char/Yoimiya.ts": "26f89ff3b037cd42c819c41040604356517bea87e4fded21232141d5e8c3864a",
+    "libs/gi/formula/src/data/char/YumemizukiMizuki.ts": "faf96d5e8cad08033b92bc16642e4cfd4fa00373c4aedbcf5432a06cb31a8abf",
+    "libs/gi/formula/src/data/char/YunJin.ts": "a9ef87c1041659f219152b0edaa2aa1f42d75e9d3719067166c4ab8374cfa656",
+    "libs/gi/formula/src/data/char/Zhongli.ts": "f39162fda40256441ee5d3ce4b940ee08313b82e3e2c9dd6a963f97168dff132",
+    "libs/gi/formula/src/data/char/Zibai.ts": "4b0089ac04439d06e0b9597c395a3b28347595b3d36d1325570a8c4cdf8cdf37",
+    "libs/gi/formula/src/data/char/index.ts": "b30193458678285b6c123e697c9b1dd31cde651bc6552ff049359b5670d2842c",
+    "libs/gi/formula/src/data/char/util.ts": "06aa8bebb9af0ca4f9af279bd960ff7746a2ce1e16244927f6d0a031ad8f4e3f",
+    "libs/gi/formula/src/data/common/conds.ts": "67ea79ed709b0e91e0595a2f9eca262b7112a29c7278e941a2d1f63bc918f61a",
+    "libs/gi/formula/src/data/common/dmg.ts": "2719837246ef1f9cfbf8714bf3abc2b75d1acade5581d60d65cc3f465fdc5e5b",
+    "libs/gi/formula/src/data/common/index.ts": "a3c5879cc5e1920c0f2fe942edf065b070221fe8a4d9228391e8d6eb35af17a5",
+    "libs/gi/formula/src/data/common/prep.ts": "265d40897815729e79091f381a848fda7dd27a4af568614fcde0b0df67d76c23",
+    "libs/gi/formula/src/data/common/reaction.ts": "5e2187c97f080150d8885501740ef1f52bd76af802b07eeaa1af4e430b11f5bb",
+    "libs/gi/formula/src/data/common/resonance.ts": "e658dacfc20d6e0f7825804cf53b5ffaef9b8432374fbfd220e83b15d5499ef4",
+    "libs/gi/formula/src/data/index.ts": "d0a487e8fd2030fd960f52371fa46a4e17a643e00add1dba3058b3c83ce3c5ee",
+    "libs/gi/formula/src/data/util/index.ts": "9ef4c501091a5d57ab97ca76dd0b9fb8dfefb061c2741b35a5104ce53df2c0bb",
+    "libs/gi/formula/src/data/util/listing.ts": "b122c48ae4e4c6fd0600cee0186cc652bda795a19795daf759c8278c31c47a16",
+    "libs/gi/formula/src/data/util/read.ts": "80eb53dad165072b190c2d9e531264ed3101c05a245713fbea81806ccfd90588",
+    "libs/gi/formula/src/data/util/sheet.ts": "1839930d65b46276184b07d027a0a63fa49aedc89c07751fdbcc4108298d6235",
+    "libs/gi/formula/src/data/util/tag.ts": "91175f87a14677971d8d90d22503828e5d96ca26f016388a00e3ebb5c0a5864f",
+    "libs/gi/formula/src/data/util/tagMapType.ts": "83ab10b8e5ae37081596061e1e8961e98116ad3a4c7d3255ad0c6edc5fe0dbe7",
+    "libs/gi/formula/src/data/weapon/ATeaspoonOfTranscendence.ts": "fc034c1aa78f8ec825ae0665dd3ea41045d563366a4eda61d1a08b9b28032bba",
+    "libs/gi/formula/src/data/weapon/AThousandBlazingSuns.ts": "f6ed42c3a1c9aa6d1863b8c52d5ef157fc7b500476c955026f913c4b50c57818",
+    "libs/gi/formula/src/data/weapon/AThousandFloatingDreams.ts": "b290361b1f1bb539fc4d24347a8e85b303585940849b6901ec0481111536dc69",
+    "libs/gi/formula/src/data/weapon/Absolution.ts": "d820088bb3cd9dc50cb7b9be02176156155e2a1595381dffa5d56a67d5a918c2",
+    "libs/gi/formula/src/data/weapon/Akuoumaru.ts": "d603ae5c2959af4221df92f3ad1c43e9a9f0f701362b81778c17acdfc0ad6b1e",
+    "libs/gi/formula/src/data/weapon/AlleyHunter.ts": "755916f781743c28bdc56ef6b2461b0132cc4722308ca8da8f4e7c56f93d6576",
+    "libs/gi/formula/src/data/weapon/AmenomaKageuchi.ts": "55bb2f96cf41ab8da2d05fc411614ff7ec6403844ba50341b59a729b2aef0317",
+    "libs/gi/formula/src/data/weapon/AmosBow.ts": "ef3254b1750ee2ae49c448ac547cdd8f951c8acd2d30b6eae1bb8d7e8223d3cf",
+    "libs/gi/formula/src/data/weapon/AngelosHeptades.ts": "3338e74086ace8754c3e932a5ae46d7a510bec05cefa7769a636a45aff145e73",
+    "libs/gi/formula/src/data/weapon/ApprenticesNotes.ts": "1255cce33b70a141d39795d8522a5a23fa7552c6e8f7d666ebc0373f1276ae6c",
+    "libs/gi/formula/src/data/weapon/AquaSimulacra.ts": "6a0b04f0c34d45efcd45898bc3e05802d999403ca145eb643f418f759ff834ef",
+    "libs/gi/formula/src/data/weapon/AquilaFavonia.ts": "bd976fc2d3fcab55133147f535b4819195a39ccc6b7554ad23781d0d0ecde9a5",
+    "libs/gi/formula/src/data/weapon/AshGravenDrinkingHorn.ts": "510526a6136ac9cff7dfc3a83d863aabdc7ba08ef467ff22924668f024963618",
+    "libs/gi/formula/src/data/weapon/AstralVulturesCrimsonPlumage.ts": "a0892cbbd504cbc9433db1e506fde972f1245698ea6979ff10b175fe7cff8fd4",
+    "libs/gi/formula/src/data/weapon/AthameArtis.ts": "aeb8e5e07464755701a1f335873d460097669457ef5126d267b1706ae4ddc1e5",
+    "libs/gi/formula/src/data/weapon/Azurelight.ts": "228e8ce3a10fb49d1ec750b8d7a93434d8478cc624beb7d06dfffb9e85588105",
+    "libs/gi/formula/src/data/weapon/BalladOfTheBoundlessBlue.ts": "d1dfa475bdd7db67537e661cfc7dec36882bc7867d4e02c73d8008f7811bd143",
+    "libs/gi/formula/src/data/weapon/BalladOfTheFjords.ts": "a4952751075b38be154a50724f74cbb175fa989a92d0bb809718988207560d70",
+    "libs/gi/formula/src/data/weapon/BeaconOfTheReedSea.ts": "bcd0e174057f2f5e7aa0e9722255d54a780fbb25a89887fc5827a9d10e4dcb3e",
+    "libs/gi/formula/src/data/weapon/BeginnersProtector.ts": "1faabed2ae31c202a8a1d9038891fdedcddac4564cdad9c769e517fa523f6f1c",
+    "libs/gi/formula/src/data/weapon/BeyondTheChrysalis.ts": "bf76ea98287e010417faf9559e377734b594721eec65d740a134e9721ddb1eea",
+    "libs/gi/formula/src/data/weapon/BlackTassel.ts": "eef43a23894c2aabec3c64a28d5feec23a9188d4ae9c56cbd990533543c4d65b",
+    "libs/gi/formula/src/data/weapon/BlackcliffAgate.ts": "7b325e15bd3c9877d1e0b233ec9be474a9eab62bafe59522473825bc54dec911",
+    "libs/gi/formula/src/data/weapon/BlackcliffLongsword.ts": "247ea5201f0e4c1dd91429f7dbcea6860cebc6136d8c9f46a037476fbf1ef435",
+    "libs/gi/formula/src/data/weapon/BlackcliffPole.ts": "15bf39048857acce205148a66d0ba94eba512c03dbb59231ed9a052b6a84fad9",
+    "libs/gi/formula/src/data/weapon/BlackcliffSlasher.ts": "2b5091b05184bf03d35d72528f25517447b7742d9eefe82a336a19d778d044ef",
+    "libs/gi/formula/src/data/weapon/BlackcliffWarbow.ts": "7b16c93dc0b4ff8c7e2d6494d684ca7912caf8c603e6e7461e3d76ef39c555d4",
+    "libs/gi/formula/src/data/weapon/BlackmarrowLantern.ts": "0b1897e79e27b83f9c1a91623558c378bb5adbc3285ba447b136bf016ee2d1f4",
+    "libs/gi/formula/src/data/weapon/BladeOfAtonement.ts": "81b5623a16ed0116fbcaae14fcbcd3c435b87113518400a79bab4f96fcd9182e",
+    "libs/gi/formula/src/data/weapon/BloodsoakedRuins.ts": "cad5ad3f86a1a6c027c4874dc23d8eb3716a3920433f7739bee98b404cdcbb56",
+    "libs/gi/formula/src/data/weapon/BloodtaintedGreatsword.ts": "52ff78ac5bed9a40947fc06ffa967f54d434a007edb9289c91f96b2ce97d7c6d",
+    "libs/gi/formula/src/data/weapon/BreezeborneRefrain.ts": "c6461897adffaf70bf6c22f5f773fa38c6b5a0d36fbeb6396e731fb77fa1f9d7",
+    "libs/gi/formula/src/data/weapon/CalamityOfEshu.ts": "d5f01d9e8ee4c76fc66aac1e6ab03bc47204b5740803c4ed6a79b46977a271bb",
+    "libs/gi/formula/src/data/weapon/CalamityQueller.ts": "c5273cd0d54304eab68ab5c7468d0ac724d05e4b4b065550d3e845c0ce3f7366",
+    "libs/gi/formula/src/data/weapon/CashflowSupervision.ts": "29bd1b3f8a03aa59767b6cc08c418b97396fbe82db80d88ea42fde2949d8b155",
+    "libs/gi/formula/src/data/weapon/ChainBreaker.ts": "f0626c5096fe23efd7808812510da7c3cec3544a424430c7ff8a7a214c22417e",
+    "libs/gi/formula/src/data/weapon/CinnabarSpindle.ts": "6abbac2d47d22961adcb38af907e2b08306cc2e41862fa84207466d202d55833",
+    "libs/gi/formula/src/data/weapon/ClashOfKings.ts": "ac2b9ded9d80532d733ce4c77c2dc2c1185fe5823dcabac8c550cb5be3671016",
+    "libs/gi/formula/src/data/weapon/Cloudforged.ts": "894baac676ec06d5b5582597b36a23b12459073a6b2a59f485e7cc22dc1e0918",
+    "libs/gi/formula/src/data/weapon/CompoundBow.ts": "a6cf700e3f346234928c3f89eed35a65996c3b141df5864cb0567156addc7ad4",
+    "libs/gi/formula/src/data/weapon/CoolSteel.ts": "0b0f3e50abe10e0a253437826e171a86be8750a4b352bb2727978077490d8ecd",
+    "libs/gi/formula/src/data/weapon/CovenantOfFrostAndSnow.ts": "498ca3cb8f701d56579ce26e7fca10ed147395d26983c1c78ca7d284f1b4b7ca",
+    "libs/gi/formula/src/data/weapon/CranesEchoingCall.ts": "19157642af98b83b2946023ee6ade12dd12cdc68fe27fe99052655f286c84dc2",
+    "libs/gi/formula/src/data/weapon/CrescentPike.ts": "c4b7dc6f41aacc1e602f20ad83611d75b2c0392adfb0b360d62ed3486339f6f8",
+    "libs/gi/formula/src/data/weapon/CrimsonMoonsSemblance.ts": "56e7de4fd392c450e6c175fe3f3ca8e0a6c45b8c1d870abc40f80a658dbffa7a",
+    "libs/gi/formula/src/data/weapon/DarkIronSword.ts": "c8dd3f55c638c38b6e56561f51438246254bff079ae6282dcae99f0ccb3cf4d7",
+    "libs/gi/formula/src/data/weapon/DawningFrost.ts": "6ec768357fb4faed305852e8821a8fe884f4ddd8d994724c295f7d2f27123ea2",
+    "libs/gi/formula/src/data/weapon/Deathmatch.ts": "16bd831614d35c3601b72c4f27285f4c65c2fb2ce4604c6a8fa94732ca42f2cd",
+    "libs/gi/formula/src/data/weapon/DebateClub.ts": "b5bbd6b1e1da99fca48343cbb4f47269911c5b19e0e564ea96f7709467432e09",
+    "libs/gi/formula/src/data/weapon/DialoguesOfTheDesertSages.ts": "0ca70cfc3cb9265be33894623c37ec28e5d49a4cdc43d5eb2adb9c8fe55573b3",
+    "libs/gi/formula/src/data/weapon/DisasterAndRemorse.ts": "4cb38b4d720827938cc4372ea8bf13305a2547b2ffd9f836f54aacd0203e5e0b",
+    "libs/gi/formula/src/data/weapon/DodocoTales.ts": "740c88d9a1ab6fa802db368c1f7082badf632028346699e7859bf792d722db6f",
+    "libs/gi/formula/src/data/weapon/DragonsBane.ts": "65321296b675e141035bd61e151126d445f0d3e66496957cdfaa560b941dc132",
+    "libs/gi/formula/src/data/weapon/DragonspineSpear.ts": "17114205c28da3d2d10839f23059f8618375fbdfc9ad100e415dd3324898cc2a",
+    "libs/gi/formula/src/data/weapon/DullBlade.ts": "64f33df4fc329399aeb8f4bab7a1aef07937824957cabfaf84f336f4cab39aff",
+    "libs/gi/formula/src/data/weapon/EarthShaker.ts": "d8d6f1478f45ec0f3fd1e86307c0af0c4ec5e5cf9052bda3e6920dc6932c004b",
+    "libs/gi/formula/src/data/weapon/EchoesOfTheHeart.ts": "2513e1bb9196a5bfd0b7886f9444ba840c2a09c741dfc943b6f42fb664a2a348",
+    "libs/gi/formula/src/data/weapon/ElegyForTheEnd.ts": "07908babff2bb387a9e5bf2d1ae03d0167c2ce06ea0a3cba2b0e7ab9ef1bce3d",
+    "libs/gi/formula/src/data/weapon/Emberwell.ts": "54f25138f64b977f7e84d2b480bee9e79442ac641ba6d2ff30cc5dc108b352e8",
+    "libs/gi/formula/src/data/weapon/EmeraldOrb.ts": "91e873b02a90c7a3b8bd40876190371c3933ad15458a32f0ba94f4889549893b",
+    "libs/gi/formula/src/data/weapon/EndOfTheLine.ts": "0a2ab66314dfeb79c781fc13681fb7d87b5465b561d85b742d571e3f0c4e7ece",
+    "libs/gi/formula/src/data/weapon/EngulfingLightning.ts": "d50a4ac874164640005e40ac0e1169d8e4617ef55581e0ee502350e54cb72fc8",
+    "libs/gi/formula/src/data/weapon/EtherlightSpindlelute.ts": "4951dfcd35bd3085b8de845751ce077a4d2db9d47bc3339ee094437795d9b020",
+    "libs/gi/formula/src/data/weapon/EverlastingMoonglow.ts": "2cd3be373983473d280e17391a59a8f67198e3ce1b99ec7629104e6704066375",
+    "libs/gi/formula/src/data/weapon/ExaiphanesBlade.ts": "25970f81cd35ee8c21564e5475b49474389d870efd89f42db1f6c82231f7456f",
+    "libs/gi/formula/src/data/weapon/EyeOfPerception.ts": "bca5290cc61889ba664e0a7c26552d4203bb12f86adaffb35f97bdd789ac30c4",
+    "libs/gi/formula/src/data/weapon/FadingTwilight.ts": "6498ef9af27e740b023145e2a1f288ce5ce2c5e73891ae9aa842c1089e52bcca",
+    "libs/gi/formula/src/data/weapon/FangOfTheMountainKing.ts": "807db79a26541cd7219aa2a5c77f194afd5ee2582dc583db90f296da5c146fc6",
+    "libs/gi/formula/src/data/weapon/FavoniusCodex.ts": "540f7abc77331e4298b691ae8ae61008a27349f9f2f7f99d3c782e5de09a5784",
+    "libs/gi/formula/src/data/weapon/FavoniusGreatsword.ts": "f00c197aa222690ad5cd7ec89c5f7212d3f64e11ac246b5b4e793311dd3a0642",
+    "libs/gi/formula/src/data/weapon/FavoniusLance.ts": "2df1d5ccd027c98a2803a853d7eda31cad7fea06428d30adb70f50b75e66eaa1",
+    "libs/gi/formula/src/data/weapon/FavoniusSword.ts": "094809a1f90e6ac3b07c6b3c062eabd2ce7acf52540c4c6d718a185ff7cceb4a",
+    "libs/gi/formula/src/data/weapon/FavoniusWarbow.ts": "511b3f0e44d770e07d78fa6eba7ecfa1637d7dfc943ee5566bb8be3344d8101c",
+    "libs/gi/formula/src/data/weapon/FerrousShadow.ts": "04954d82641ca003f148c57d8e979b216af8f4b253c69b913794650e8e214100",
+    "libs/gi/formula/src/data/weapon/FesteringDesire.ts": "11b69ca3360bb62f179c55b2e79723b50e80ee95decc74e8d924ce8c4bdb4829",
+    "libs/gi/formula/src/data/weapon/FilletBlade.ts": "5fded043cf75ee2166e132f022b703cea1f53f7866a8745d6b4085adce1785f7",
+    "libs/gi/formula/src/data/weapon/FinaleOfTheDeep.ts": "3fef7bd5e101bd07f741bd1a6e664d1bbde4b06de0da9f1311d2b89491ac4b4b",
+    "libs/gi/formula/src/data/weapon/FlameForgedInsight.ts": "0ded729a01a409ad6282661bedf57b821ed0c48c6bd8de44ed1ec68858e470c6",
+    "libs/gi/formula/src/data/weapon/FleuveCendreFerryman.ts": "1900cb6da2ed86576026a218c17e17b65af6bc1d3f84d124686f568502808c62",
+    "libs/gi/formula/src/data/weapon/FlowerWreathedFeathers.ts": "e448e7cdae30dceb6b69c77b4362568e64f1cadc63c44296efd64ab9dd992e56",
+    "libs/gi/formula/src/data/weapon/FlowingPurity.ts": "8cd07e8d5390db52e62f4054789df0d92b73bed2536ca946d3d2e52ee354e51e",
+    "libs/gi/formula/src/data/weapon/FluteOfEzpitzal.ts": "95403fb80999fa529418948c88dddfa8de70a5eb20731160242c77e0170bff52",
+    "libs/gi/formula/src/data/weapon/FootprintOfTheRainbow.ts": "9781646c45c42b2d1cab032c87f1b3be4644b055cffc7233e49c3218b51691f3",
+    "libs/gi/formula/src/data/weapon/ForestRegalia.ts": "d1db02727e1ae4c8f8564f1a46c29b4e24a93991053d94ea6a8d505ad0f83f79",
+    "libs/gi/formula/src/data/weapon/ForgedByTheGoldenMelody.ts": "8d9a623975c669a513a1069b2badbbd7e1ab7d4c523338e5b0977b1011c848e3",
+    "libs/gi/formula/src/data/weapon/FracturedHalo.ts": "ee71f33692557951612065d4f4e88ec616c40cda0e9a4b2c9ce2bd49e3f17872",
+    "libs/gi/formula/src/data/weapon/FreedomSworn.ts": "44379ccbe316fc5a3c8e95e76cd88cc8e96d12130fdf36e9a2bdcd46ae1b10f2",
+    "libs/gi/formula/src/data/weapon/Frostbearer.ts": "104fa9451e567287f75ef079f54f11038478e0394873f58c0a4d7200cc5cc669",
+    "libs/gi/formula/src/data/weapon/Frostbreath.ts": "ebd3d09dff418057ea8203da511036ae28d8b20dd3dd1cb8a1cfd0b33f0df892",
+    "libs/gi/formula/src/data/weapon/FruitOfFulfillment.ts": "f0ba16c63f90c5a60cbfa3a791a25c873069f8f00be845398576642abc483702",
+    "libs/gi/formula/src/data/weapon/FruitfulHook.ts": "ed86e108595067ef22389259ba0a53888d4f559214bbaffe196fa50431f4517e",
+    "libs/gi/formula/src/data/weapon/GestOfTheMightyWolf.ts": "fa03e437bf8c7e4c619df728c092b510300f728598fb2288183b5a7880ef8dc9",
+    "libs/gi/formula/src/data/weapon/GoldenFrostboundOath.ts": "798233f3ea9c89c200124778fb83c84e1899d78cad69c9f3b1acb6fbd1b48c14",
+    "libs/gi/formula/src/data/weapon/HakushinRing.ts": "e4efd44145dcb045fe852956dd41c7623550b92b20f4a63edaf829486cf50961",
+    "libs/gi/formula/src/data/weapon/Halberd.ts": "7c250e8f11faa71f625e7c5d33399065557ab289b54982ba7e10b1025f25f4f7",
+    "libs/gi/formula/src/data/weapon/Hamayumi.ts": "7e27ba8272cea8ecc0facbbb24927cf899e7ab2a9e91d05a7784cc1e4cd03e25",
+    "libs/gi/formula/src/data/weapon/HaranGeppakuFutsu.ts": "d21782d2eaed0a47b5c1aa4884af1988a5b3b71622191d3fa3cb34f8b1b49bcc",
+    "libs/gi/formula/src/data/weapon/HarbingerOfDawn.ts": "1154b1ec09ac109224c576de80c769fce9ade8e612b734b22723d6f5d1247e51",
+    "libs/gi/formula/src/data/weapon/HereticsMoltenBlade.ts": "baac4e95998b5826e991b9ee4dec1593de440b8671e88f22ec49a34cabaa1a45",
+    "libs/gi/formula/src/data/weapon/HuntersBow.ts": "f3422b9c3f931bd141915f4a586aea36f6014391aae736919b5a5e7250b6af2d",
+    "libs/gi/formula/src/data/weapon/HuntersPath.ts": "71925679192a3fec5d3ef850fd38af066c35c689d820872e6a0c9a173ce8aaba",
+    "libs/gi/formula/src/data/weapon/HymnOfTheMaelstrom.ts": "ed55972b94c25df2580314c9c69d7c4551bbcecb502734a9d9ae726bc6cfb7a6",
+    "libs/gi/formula/src/data/weapon/IbisPiercer.ts": "92eea3b821e4261840a99ca98c71713826e42fac22aa67257961251dc059954f",
+    "libs/gi/formula/src/data/weapon/IronPoint.ts": "be31f942e1041972ed319c52fd60ee08f5f0e18c35bda911358f8da66c298226",
+    "libs/gi/formula/src/data/weapon/IronSting.ts": "eba9c42ea24abbe8213ba623f61bd6503c193e2aeb043ea581681728a55f0e80",
+    "libs/gi/formula/src/data/weapon/JadeVista.ts": "5844c63c787bfab89c57984b8a8035c124fc5ec4676a1cd42c6b01be6e7f2d94",
+    "libs/gi/formula/src/data/weapon/JadefallsSplendor.ts": "4bcc410872331ceb92e1fea5384361575bfe5cb00c9f77b4c271046610ffc41a",
+    "libs/gi/formula/src/data/weapon/KagotsurubeIsshin.ts": "5292911711213d1fe1c1d058ecded86d4c9cea27b49a56b7af7125e9d4b0acd2",
+    "libs/gi/formula/src/data/weapon/KagurasVerity.ts": "87c9b9a6672fd5cd7cd8e2706248d0a74c55f29eae5853742af0bf8256b1641b",
+    "libs/gi/formula/src/data/weapon/KatsuragikiriNagamasa.ts": "574f3a368bb41691516d6197172939e2836843b1173821b1fa49d913ae82a84b",
+    "libs/gi/formula/src/data/weapon/KeyOfKhajNisut.ts": "4715a9426d64ef520b1280b216c365d4091efe6e1945249a50dbe469ed9f310e",
+    "libs/gi/formula/src/data/weapon/KingsSquire.ts": "b0cfeeed9c217536d3927bf1602f5655bc61ae827b228fc545803f4c13634ac2",
+    "libs/gi/formula/src/data/weapon/KitainCrossSpear.ts": "37ae507bae82f7a0e3ab7c2915e754e684076418feb329c5213951e932704b38",
+    "libs/gi/formula/src/data/weapon/LightOfFoliarIncision.ts": "d134aa5d19da35c0612d16eed44b1752843d277257f9079c1b4c8ab32c467907",
+    "libs/gi/formula/src/data/weapon/LightbearingMoonshard.ts": "e8d388e5b39d4c0dd4955c413a92f444fc81012b85b1d55e9020544963eaf9e1",
+    "libs/gi/formula/src/data/weapon/LionsRoar.ts": "027847d85f09e67f6240bc4fe3d6b7f26a8c0076358b68ad538df5e94b810793",
+    "libs/gi/formula/src/data/weapon/LithicBlade.ts": "3cd50b2971c1d3609fa9180b64f9b77e3e7ef9c1e6058e32c2fcc098c3f58a3c",
+    "libs/gi/formula/src/data/weapon/LithicSpear.ts": "be21034ca80445bebb4a37ee5936ee9ff3fad23883b44295381bd3b32e014568",
+    "libs/gi/formula/src/data/weapon/LostPrayerToTheSacredWinds.ts": "793d63de63de2fcf7ad8e2fa906c4b0f4e8675e9559e423d23a8dfc89d3e60c8",
+    "libs/gi/formula/src/data/weapon/LumidouceElegy.ts": "1673e092a2f518f6cf4e450514ba83a55fe044c0b0940e445df4bdf78c5127ca",
+    "libs/gi/formula/src/data/weapon/LuxuriousSeaLord.ts": "1c04f2b6ab4f63059661b194426e60cad928b58152633117ea54ba39accd1e14",
+    "libs/gi/formula/src/data/weapon/MagicGuide.ts": "fa1a284a733cb76b4fcaa169c5e83c1fbe427f1306ea0c214c6a82cb972485c3",
+    "libs/gi/formula/src/data/weapon/MailedFlower.ts": "455b0f1d3b85788e44892d10287d2bbc6878c90a75138cd151f2a4b6823161a1",
+    "libs/gi/formula/src/data/weapon/MakhairaAquamarine.ts": "05defa1b1ea7be596714178fc2b52e985d27831c4bda714ee60b82f2a2716c61",
+    "libs/gi/formula/src/data/weapon/MappaMare.ts": "2fcfba30849234fd88baf1061a1dc86f5943ce97011ea814dab44c7831e93cb6",
+    "libs/gi/formula/src/data/weapon/MasterKey.ts": "2e744ab49b113675d3508a06716cc647af7928276ffe0c36f4360708bc1396c4",
+    "libs/gi/formula/src/data/weapon/MemoryOfDust.ts": "f91120c1a7c6f8b064c40cd011cceb1cd921c561e6206d2f9b6c743db5083c68",
+    "libs/gi/formula/src/data/weapon/Messenger.ts": "0f9a316ec03c7df0afebfa18c685ad18a743244fd307cf73ba5b9c898695546b",
+    "libs/gi/formula/src/data/weapon/MissiveWindspear.ts": "afb17f29831080a7b6b469d776bb6b4c6c46c50e98a45f3533d244b30dba2393",
+    "libs/gi/formula/src/data/weapon/MistsplitterReforged.ts": "841731d40a97538d44956d890e886d85f00c2da1165db6a9dd04603d51fd1bbf",
+    "libs/gi/formula/src/data/weapon/MitternachtsWaltz.ts": "ca3d096e5c6313e9cbe603e98ab2eb457496f1980ef186cd2793c8ca77755a44",
+    "libs/gi/formula/src/data/weapon/Moonpiercer.ts": "58c11553756e61cd6d7976d6287d811174b4ebcf3c2153ed0326f8ef25eba1b8",
+    "libs/gi/formula/src/data/weapon/MoonweaversDawn.ts": "9dc431b5f85af5eac76d2b3217d4df42b9f469d984a7b028a0e2b3238403bd70",
+    "libs/gi/formula/src/data/weapon/MountainBracingBolt.ts": "126195c985b8b70521a23a8e90f4bec35f4d2cb528cdffd771ac598b1c3e7ba5",
+    "libs/gi/formula/src/data/weapon/MouunsMoon.ts": "1b8d6f5de65b8cb69d5e741e304bfc4bb89db1d75d3a2ce7ef90ee80360530fa",
+    "libs/gi/formula/src/data/weapon/NewBough.ts": "7426f5cab666cfbb65e0389090354651bb17a2300b0ef07c054a3328d1136aad",
+    "libs/gi/formula/src/data/weapon/NightweaversLookingGlass.ts": "fab42981fdc71f08b8a988ca80e88e2a46930de6f2288c8346b4c0d4b869d55e",
+    "libs/gi/formula/src/data/weapon/NocturnesCurtainCall.ts": "02aeddb5b18f5d7592e73889293af9ddf2b18089fb658dea3c5458df78cf3f78",
+    "libs/gi/formula/src/data/weapon/OathswornEye.ts": "670cbf2697a080c43e2a51011da38de6a4a21b9cccf59ac3a3167c020c69b217",
+    "libs/gi/formula/src/data/weapon/OldMercsPal.ts": "f64db0a83c3c01513b6368ece7a5dde5a366b7b78c3cf4d61a7c8a2359ac354b",
+    "libs/gi/formula/src/data/weapon/OtherworldlyStory.ts": "c3a13f65881df3ef7057395842de7d38ae081a16c65680d4555381e51bf0fb24",
+    "libs/gi/formula/src/data/weapon/PeakPatrolSong.ts": "31080966e517f0f2b80145fd54bba80d28506f05fece8583fbaa88133d5f9986",
+    "libs/gi/formula/src/data/weapon/PocketGrimoire.ts": "deac382511f4981da504792acb49db156974b395de85dd881c84b096090f3209",
+    "libs/gi/formula/src/data/weapon/PolarStar.ts": "763229355a308209fa1f1710ead5224c818a917529a54672a08157762287f0f6",
+    "libs/gi/formula/src/data/weapon/PortablePowerSaw.ts": "17226121b58a63864a94ec5a2a075d6794c07406c71c87518152492a537a5970",
+    "libs/gi/formula/src/data/weapon/Predator.ts": "cf78b09ead83e382fab27cea4fde34c3e652ca24ef50aca826cf5f990b3f9f09",
+    "libs/gi/formula/src/data/weapon/PrimordialJadeCutter.ts": "3ffc50d8300f29d25bd876e4abec1aa4dc66365119b3b99a0c8d4c4413a99180",
+    "libs/gi/formula/src/data/weapon/PrimordialJadeWingedSpear.ts": "2c18bee9c09e2c46d4f8724f983a139e419c4315059b00b23ea5d79a55a5c83a",
+    "libs/gi/formula/src/data/weapon/ProspectorsDrill.ts": "a309fab7459a61206032bc6b945b52cb2174fc50ef8bfc1aa42c52ae4afdd477",
+    "libs/gi/formula/src/data/weapon/ProspectorsShovel.ts": "ab743b97321caf8862ca9fdb525d9c06f14b47108bdaf22b1b0d3af58af9cfca",
+    "libs/gi/formula/src/data/weapon/PrototypeAmber.ts": "c7be6a46ab62b3b7ccf5d9afbc5727f3ca52dadde8a1410e3d6867ca6b96658b",
+    "libs/gi/formula/src/data/weapon/PrototypeArchaic.ts": "171f649944b87c2cd9048ec2a5a85f9dc798b30e6bb1af9d0cc931f7c56a8f57",
+    "libs/gi/formula/src/data/weapon/PrototypeCrescent.ts": "10e00e99b49bd2eae7bdb63a713fac0e2275b014481634970a9687a2dd7d3f40",
+    "libs/gi/formula/src/data/weapon/PrototypeRancour.ts": "9d0b815b90134310d6ea92c05158633e86bb6d453c639254447d9fffa37ddace",
+    "libs/gi/formula/src/data/weapon/PrototypeStarglitter.ts": "0e4626bfa5b0709c95d2b6e30c295fe37360e291b3d2cfff4757b001744b1767",
+    "libs/gi/formula/src/data/weapon/QuantumCatalyst.ts": "b0bf3b93d714be8c55e60fb773e277f24404f4f5aaa9e4a09be3ceed9721d44e",
+    "libs/gi/formula/src/data/weapon/RainbowSerpentsRainBow.ts": "fb330176fc283eb699006317445733e815002e4fd2a35e70c3d8c136b3a4d275",
+    "libs/gi/formula/src/data/weapon/Rainslasher.ts": "6565545728ebe8d143e324115d4d45cdc6b0995fab1a22dc9e9fc1a77ebe618b",
+    "libs/gi/formula/src/data/weapon/RangeGauge.ts": "f12d3bfcbf0aba8d04c56551cdd9d912f3be6619e3b7009e3e3fc5ae420ccfc9",
+    "libs/gi/formula/src/data/weapon/RavenBow.ts": "7f3ef0523bc583fc3f5f66685dc873bf51faa79b8f167a35b1ef94878338e4b3",
+    "libs/gi/formula/src/data/weapon/RecurveBow.ts": "785797aa6df5ab3e1026ea6b98b1985d2cdb14316591f4ea718683423f1e9c40",
+    "libs/gi/formula/src/data/weapon/RedhornStonethresher.ts": "52eb07f136f2cc4f9d874e25be38ff595bb1300d90da330e8e5ea0cd10cbcbcd",
+    "libs/gi/formula/src/data/weapon/ReliquaryOfTruth.ts": "6df2437178f875b57c9534e4b6d849868d00b2c2423a5a74eebd3a640d9597e8",
+    "libs/gi/formula/src/data/weapon/RightfulReward.ts": "e85becbb2d112b33342f1fbb644ef0c04660cf949e0c6b5063aef1da50033d0c",
+    "libs/gi/formula/src/data/weapon/RingOfYaxche.ts": "91dbfdcddd0d7e8097368d540a28d478a052f4e4c8f14ca46a9e9b0253268e4a",
+    "libs/gi/formula/src/data/weapon/RoyalBow.ts": "ec3d3b76b6ece664e58a48b481266f0f83122699c9fede6d9ba0ffe9acf2773d",
+    "libs/gi/formula/src/data/weapon/RoyalGreatsword.ts": "b796fec5279f4e378fb25ac6e0cbd9d758084824186c51e346bb8904d27ef203",
+    "libs/gi/formula/src/data/weapon/RoyalGrimoire.ts": "6cd49116f1638ff7b4a04608c432d55c8c063675e2f93f6c7c41e2f8b5f11801",
+    "libs/gi/formula/src/data/weapon/RoyalLongsword.ts": "199c7a8db9eb0272178e0273f52aefadc610378ccdf445ef4d7b263d2903c517",
+    "libs/gi/formula/src/data/weapon/RoyalSpear.ts": "cf2f475b8349eb893f6978e932a9e8bcc461551248449c6201fe0b2be47ad72c",
+    "libs/gi/formula/src/data/weapon/Rust.ts": "4773a4f8c747b70b512b9cbc45ac328e855edf1762d6a15b51ac4b7d0afef3c2",
+    "libs/gi/formula/src/data/weapon/SacrificersStaff.ts": "d3d563147bcc45e7b3bbcf40683df81c55c87ef80ac564f20549aa715d7bf8aa",
+    "libs/gi/formula/src/data/weapon/SacrificialBow.ts": "135ada62c1b3cda474452ac72f04e298ffaed9070ee54ebb27d6c693dc13e25c",
+    "libs/gi/formula/src/data/weapon/SacrificialFragments.ts": "18c2b35aef3d7d29adc1042950b12d503af8ea1f062d233197f7ddce43a6804e",
+    "libs/gi/formula/src/data/weapon/SacrificialGreatsword.ts": "23e61bcc04c135a0f6c441b3675eccdc7badc29b09c70117caf96d891f3da59a",
+    "libs/gi/formula/src/data/weapon/SacrificialJade.ts": "de7e3cd034a8bc2f278e3f8a15448d474b4c690095d4137274a384e12b0e8946",
+    "libs/gi/formula/src/data/weapon/SacrificialSword.ts": "0138b9fe58645aea910b6d8fed553a48a2802e0b55380f8f8e0a3658ce0e725a",
+    "libs/gi/formula/src/data/weapon/SapwoodBlade.ts": "c457cfa47c0293ee540bfd9172b11579a0b828da890de98f7e93e8cee741e052",
+    "libs/gi/formula/src/data/weapon/ScionOfTheBlazingSun.ts": "5485147a0c5a5395ead14c73b18f7558a30b7e8c896561a2bb945b3dd106d3a5",
+    "libs/gi/formula/src/data/weapon/SeasonedHuntersBow.ts": "cd0d2b305e587a1c4360d0ed14608b3df4f54868aad9bb41ec928c2c0d509f5c",
+    "libs/gi/formula/src/data/weapon/SequenceOfSolitude.ts": "5ed04e19cbf3b09dc64c4672e4d48f5c43c19003520c88a556a7b4cb5594ef95",
+    "libs/gi/formula/src/data/weapon/SerenitysCall.ts": "1d851cf90ac375b9a52ee65e9994926a20b65864c94f7d36108150efcc79dedd",
+    "libs/gi/formula/src/data/weapon/SerpentSpine.ts": "1136896373b8b7d08a3e3ed5f0a30e5958f53f3f278b75178f30f2cf0e028f27",
+    "libs/gi/formula/src/data/weapon/SharpshootersOath.ts": "a36a61932b9e462e5a4591cbada6cea413bf1e614f8315a2636f82cd2da63cce",
+    "libs/gi/formula/src/data/weapon/SilverLight.ts": "02e5b9df7a99da15f0315964a8d3952bdef9bae1712cae7893a9c579a0b1c29b",
+    "libs/gi/formula/src/data/weapon/SilverSword.ts": "d90fd977e7493d2eee7f45cc9edf9ec81f6a748c1e3a6827f8715def17b37938",
+    "libs/gi/formula/src/data/weapon/SilvershowerHeartstrings.ts": "e4c9f04b38b555ee49a297f68cbc452f75b80a0ef3180b66bcd2ff75c453960e",
+    "libs/gi/formula/src/data/weapon/SkyriderGreatsword.ts": "5dccced85e83e49353b326ea440328d9522783b32c6a66faf8a2eabab1863f78",
+    "libs/gi/formula/src/data/weapon/SkyriderSword.ts": "33698b220874331b71e59168cc182ae6a10685dcf58af5e1889f5fc487ebd57a",
+    "libs/gi/formula/src/data/weapon/SkywardAtlas.ts": "b09f5fe8035465870636d6914f32578ef60e8de1588134368c06e96c304e71fd",
+    "libs/gi/formula/src/data/weapon/SkywardBlade.ts": "ece1f1b6a8e2a0057e7d531448c0e66baedb84a8922b28e8cee65b44cc843b9a",
+    "libs/gi/formula/src/data/weapon/SkywardHarp.ts": "46efa923abd34c0532119559c67efe23cef77c8aa7436d7601fa3501db2aedd2",
+    "libs/gi/formula/src/data/weapon/SkywardPride.ts": "57186939fec2ad1f027452d4566ed5cd3bd66feac0d5294355a7d175b82135f9",
+    "libs/gi/formula/src/data/weapon/SkywardSpine.ts": "89a0f529151ac471557ad8ffe1c42d59c90b0d5e083282742755dfd8198f3329",
+    "libs/gi/formula/src/data/weapon/Slingshot.ts": "5cd9c0c5af75e4b9d246404dac6e329642b5190479800a7ac458087181ad7f12",
+    "libs/gi/formula/src/data/weapon/SnareHook.ts": "9ca1533124654ee1bb81e5f7d33fd8fe6e7bf82a3689593102fe57674e6e2305",
+    "libs/gi/formula/src/data/weapon/SnowTombedStarsilver.ts": "eda3477647d2ce872707ca3aa782687cad9ef175cc08ca45c0ae49189b1b74e7",
+    "libs/gi/formula/src/data/weapon/SolarPearl.ts": "d796a9aa8f6b36e3004f1bde35cb5fe84f18613921624489a5906dbd11702cdb",
+    "libs/gi/formula/src/data/weapon/SongOfBrokenPines.ts": "15431adfa2d6c4879632bfb6b13021c69b247df1060e5c2bdb619b0c217e8971",
+    "libs/gi/formula/src/data/weapon/SongOfStillness.ts": "faab436bb3e7ebfda7370181fc2a32feee9da3b6e992051e38af9688ac09ace7",
+    "libs/gi/formula/src/data/weapon/SongOfTheVigil.ts": "dcf83bad0f2a36f03df2e93024e71f1880708c3118f5463d186dc2d70b2d7e6a",
+    "libs/gi/formula/src/data/weapon/SplendorOfTranquilWaters.ts": "a3bf17669861664428acc063f4f520824760953bd28283f42243aacb7bb770df",
+    "libs/gi/formula/src/data/weapon/StaffOfHoma.ts": "bb0563d23ae162ac4e329a03292ab8c497d62e61fa2dc51e127675ea806b42c5",
+    "libs/gi/formula/src/data/weapon/StaffOfTheScarletSands.ts": "f0e655c645163e4759f427e124690af64155cd01ae86f367a88dada9acfe7b25",
+    "libs/gi/formula/src/data/weapon/StarcallersWatch.ts": "c497c901706f8b7a07e9fcf0fd2dd1d48078dc001b8101ac6ebb002528d443b9",
+    "libs/gi/formula/src/data/weapon/SturdyBone.ts": "7a7c2e8780b5dab32dc900a51d70b7b08974a0c8f7dbba5477616631c2e9b316",
+    "libs/gi/formula/src/data/weapon/SummitShaper.ts": "8ec14d7ba139387ebe08c67ec682e0707cc4fe280c95519def4f86eac4c21b68",
+    "libs/gi/formula/src/data/weapon/SunnyMorningSleepIn.ts": "85e1c70db87a0c1aa3941682a0c0cbba0189539bfdf3d05004e8457ef210bbe8",
+    "libs/gi/formula/src/data/weapon/SurfsUp.ts": "11e66c57bb9c29a13f869d4b4f2dc48db9839635cbdd77ee169d18ba6dba69b5",
+    "libs/gi/formula/src/data/weapon/SwordOfDescension.ts": "593de0f4d1d1e15f1cee426ea01ceca15a0c75880c95d47f27de618f2dc7ef7e",
+    "libs/gi/formula/src/data/weapon/SwordOfNarzissenkreuz.ts": "3bda063007322a447e495eff817debddba5f6c342fc5e74d5e9c4dbfd0036fc5",
+    "libs/gi/formula/src/data/weapon/SymphonistOfScents.ts": "495f7e67f4219d99a8f48a4a3ff29151cfe70ab1c536f2104d0e7cf5b96aeaee",
+    "libs/gi/formula/src/data/weapon/TalkingStick.ts": "7b29a2af2eba1c4bc20e00f2300d5981b04e0babf993f69c1e03a81ab41ebf6e",
+    "libs/gi/formula/src/data/weapon/TamayurateiNoOhanashi.ts": "2567eed0e840091fcb3156b9dae6e9a61d1533c69be5f04e4a8dda9692c2c8a8",
+    "libs/gi/formula/src/data/weapon/TheAlleyFlash.ts": "e7632c80643db2617f99af97b284df16eca39edd7e65c85f45b3856754afad16",
+    "libs/gi/formula/src/data/weapon/TheBell.ts": "039eb00e4731138d45fcb7001ebf1302d1347804aad5693784031bf6d6f49343",
+    "libs/gi/formula/src/data/weapon/TheBlackSword.ts": "0356958148f7b89b9bb393821071ce9f88ff9b087f103f464d14742d93974674",
+    "libs/gi/formula/src/data/weapon/TheCatch.ts": "5e962fe3efcdb82d826b057483016a6e58b1efce2138fee2bfb867e1e22c152d",
+    "libs/gi/formula/src/data/weapon/TheDaybreakChronicles.ts": "e7981c9d42a6018b6788a0f7221e4cef42b962f0c969ba5d0d488a09ec2e3d04",
+    "libs/gi/formula/src/data/weapon/TheDockhandsAssistant.ts": "121e9f4082f34c02eb4c93e0fdf458a3d4a2b9e01c3e8ef4195c10ffd74f0bdd",
+    "libs/gi/formula/src/data/weapon/TheFirstGreatMagic.ts": "04953f1b49d172fb988866cfac2e3f398a61b77024b97fc87b552b0534826249",
+    "libs/gi/formula/src/data/weapon/TheFlute.ts": "8d0b30f2419d73cdb0c6035b2c91af9a934429daff6b3e6e66af76fc0020e8d9",
+    "libs/gi/formula/src/data/weapon/TheStringless.ts": "42f4b641a09947228f3e8d6608254a0485dc87992566e3bd0be96ce24602eeec",
+    "libs/gi/formula/src/data/weapon/TheUnforged.ts": "7030ed59777ab02178a95be67622817da830a0e7ee9eb7ce456dba0a2e6fdfa3",
+    "libs/gi/formula/src/data/weapon/TheViridescentHunt.ts": "acc2cd175bf9935a493c1632919405358006cf75b427ea12108983e598b76200",
+    "libs/gi/formula/src/data/weapon/TheWidsith.ts": "168eba82e4efd9b53c296f27eb7f506861396681d38cdf58d2cec28703f0ac70",
+    "libs/gi/formula/src/data/weapon/ThrillingTalesOfDragonSlayers.ts": "3c616041ef40c1d3b580153aa19b3c17ddfb4f15039971e7cfc6cdd7422ed36d",
+    "libs/gi/formula/src/data/weapon/ThunderingPulse.ts": "c51f9cf234efb03b5841f517537f99d74c8eed5faf6c82e6ececa6157f475b44",
+    "libs/gi/formula/src/data/weapon/TidalShadow.ts": "c9116f6ce80bef60c841f9a8c47f4ec95de81d1c272155544cb39eeacfe11f41",
+    "libs/gi/formula/src/data/weapon/TomeOfTheEternalFlow.ts": "95e5f056099f6c73a2990f3025e15d3590f959804506912e7eb3519fda4fe434",
+    "libs/gi/formula/src/data/weapon/ToukabouShigure.ts": "b4d6883b491258446fa07b31b95696cc898467191bbd192650d0b9ae01d5e608",
+    "libs/gi/formula/src/data/weapon/TravelersHandySword.ts": "bc0b146ae91c0e46536e253322c446db0e75e8f4502d7ebc135f593bc64acbb8",
+    "libs/gi/formula/src/data/weapon/TulaytullahsRemembrance.ts": "d6702075ece91b0e21f7757f2f51a1ec173fdb0d41298bacd17b41ef387c4925",
+    "libs/gi/formula/src/data/weapon/TwinNephrite.ts": "f68666edd9e712535a9a1a0318bf1872fa4795e98de60c74b3dd8146fa5e069e",
+    "libs/gi/formula/src/data/weapon/UltimateOverlordsMegaMagicSword.ts": "353200e40602d94ca8132323deb5474670e2175136074010b028c1c5906ad48f",
+    "libs/gi/formula/src/data/weapon/UrakuMisugiri.ts": "b3e335f1584c14090a9d42da876d53314f7895e721a7ae45ec80b90f79aaed41",
+    "libs/gi/formula/src/data/weapon/Verdict.ts": "dd6d6abf56478720cc763dced6bc9f2c7fe7a632df73c41e3e79fb7617a392d8",
+    "libs/gi/formula/src/data/weapon/VividNotions.ts": "b81013eda6520ac67681c55ed7c1645975a7789f86bd344790e114e48aad99db",
+    "libs/gi/formula/src/data/weapon/VortexVanquisher.ts": "6ee3c1c0c9ff8b92fb59b8ff229058d55fc919cdfd02ce8d72f6f21632cb65ca",
+    "libs/gi/formula/src/data/weapon/WanderingEvenstar.ts": "08eb18dc2b3c7eb058ab9761d1f512b81a213f6e2c0b7d9e1e15ef1fdc455537",
+    "libs/gi/formula/src/data/weapon/WasterGreatsword.ts": "1bed19d39d2ebeab7210182cb83f6490820cacbde038090b82495167143eb9d6",
+    "libs/gi/formula/src/data/weapon/WavebreakersFin.ts": "ba735489b59a0aa56d751ee99279725e24fedddd4eb427571f15634e4d5578ab",
+    "libs/gi/formula/src/data/weapon/WaveridingWhirl.ts": "e6150e51700d5fab84e8c23c67e897e9cf1de1fdb9c321b8bf38d1982d6acfc9",
+    "libs/gi/formula/src/data/weapon/WhiteIronGreatsword.ts": "2069ef809918757cbd8e9ddf19db8a9392508960e9cdb0bf3e2095e13c4ce205",
+    "libs/gi/formula/src/data/weapon/WhiteTassel.ts": "3706e41dee3238a036c05c3ed8b8b655e59abf96928e1bf8f11665982c5251f9",
+    "libs/gi/formula/src/data/weapon/Whiteblind.ts": "1481e808c926b5254806b131e7b45e5c7725c5bbcc7d177b2dca6dcb2446bec9",
+    "libs/gi/formula/src/data/weapon/WhitelakeFrostfeather.ts": "18b0c73087a88d333bd288dd29b5efb15623244e6238166c887b49e88966efd4",
+    "libs/gi/formula/src/data/weapon/WindblumeOde.ts": "caaa44cf7ea51027407a4078409348e5df978174a6a29e527c50ec7ebafe7581",
+    "libs/gi/formula/src/data/weapon/WineAndSong.ts": "4889ef2f5d474c48f910b44c69cbef91b84750a797a21245be53ab7e7c4bf78f",
+    "libs/gi/formula/src/data/weapon/WintersHeavyHeart.ts": "ba352720d5f7753075074492ab4315a0dcfdf1650065898a7a0d38d512d43997",
+    "libs/gi/formula/src/data/weapon/WolfFang.ts": "8a100ba30625e11cefecf571f5918d9b8537c0a63e8457842c58eaa527d7ccae",
+    "libs/gi/formula/src/data/weapon/WolfsGravestone.ts": "78d3f7481b8a8a17054ab871a1135a1529f340c27d0a27e34d5e21b7fb8e15a8",
+    "libs/gi/formula/src/data/weapon/XiphosMoonlight.ts": "fd0b2e02cba89beb7077875044d8c918897349f0b654c00d7509d7551f9e5352",
+    "libs/gi/formula/src/data/weapon/index.ts": "1478a5868d527d7bb759ddd7e5aef2238e7661acedd5956a62a514ed4675ebb5",
+    "libs/gi/formula/src/data/weapon/util.ts": "f1465118805cca8610690b464f479b7748737caac09981abdc6eccacdc71db52",
+    "libs/gi/formula/src/executors/audit-sheets/auditSheets.ts": "5e07a49a21c0e5071500abf42f2dfe6d28633d7a1e6a80be65da818ad7080e5e",
+    "libs/gi/formula/src/executors/audit-sheets/executor.ts": "83150a6b8fcf6e57f860189fa8af755784bd13dd1ee7895c2d2dda6192bf79f4",
+    "libs/gi/formula/src/executors/audit-sheets/schema.d.ts": "c65fdac6edfd836ca3e246ff981f69f4122670cf9285c1900c02b17d15810fda",
+    "libs/gi/formula/src/executors/audit-sheets/schema.json": "a7b9e4ce6d7dc86fb2830cbe9a970268b760a62c4cc07e09bad8b6075b834fec",
+    "libs/gi/formula/src/executors/extract-dm/executor.ts": "b02ac8038c095b2c8049542af65edbf924770f111a8396c6fa62d04d0a83b3fe",
+    "libs/gi/formula/src/executors/extract-dm/extractDm.ts": "5b63baeacdd45f7e1dcea36cb1f6a9af89c8512a67b22689df7dca5665dfb763",
+    "libs/gi/formula/src/executors/extract-dm/schema.d.ts": "0e003dd74ac5801d6d6fce72f2d4430cb2679312342eee9f066b66a9bfe544ea",
+    "libs/gi/formula/src/executors/extract-dm/schema.json": "a9f8440c6f310824a524dd0fdc211452a9e59af45581a61e1c44e7d23464de5b",
+    "libs/gi/formula/src/executors/gen-desc/executor.ts": "e2f81d0c75018b7bde13aa580d8a1f4f486a06073ea43e2887f6aafccda3cd0c",
+    "libs/gi/formula/src/executors/gen-desc/schema.d.ts": "298991d403f229f82f8146c9ece708c1c6e309de416da671f30649f7952fa973",
+    "libs/gi/formula/src/executors/gen-desc/schema.json": "f3fc87b0090dad3ca188b1302f3144ee48a6fce4085af6111f31997767fae151",
+    "libs/gi/formula/src/executors/sheetScan.ts": "7c1452f67412f63d1dff2d7fb5df24b6934866e167b52ff8764fa8adf5bbdcc2",
+    "libs/gi/formula/src/formulaCatalog.ts": "33243b73c402807fb78ab9c3b7b7e1c98cfda685d2a6dbab8b9f824ef74b4aa2",
+    "libs/gi/formula/src/formulaCatalogBuild.ts": "e28b6fda127dfba4fb5838753d144e1d69ee160e25c43d85f85e617c3285a061",
+    "libs/gi/formula/src/formulaRef.ts": "f62738a8a346e4bbe371ed462ca84f1225d5d113c3a298876f14009a23285950",
+    "libs/gi/formula/src/formulaText.ts": "1fbf2aaf838df3145f69825ea4e3de3bd361867afe753957dc748dd9202ee6e7",
+    "libs/gi/formula/src/generators/gen-sheet/all-generator.ts": "ec09054457cedae0888833054798e655b63bbc1930d6a6ccfcfdb2b610694d2e",
+    "libs/gi/formula/src/generators/gen-sheet/all-schema.json": "bdc271d2067737f3bc7aa7745269eb5226c74d21c9b606916848c73f71ce874e",
+    "libs/gi/formula/src/generators/gen-sheet/artifact/__sheet__.ts.template": "3af28d690d5649be36ab373e3fc40fffbccf994be799d8e86fc5aebd07d66d0d",
+    "libs/gi/formula/src/generators/gen-sheet/char/__sheet__.ts.template": "4aab4852d751f4cbec30564b83ce667fef426d99baceeaba8b23acc187cfa2b6",
+    "libs/gi/formula/src/generators/gen-sheet/genIndex.ts": "3289cdc45761c4f42caf8fd63abaf763c1173b5c5ad04cc00bcc68ee33c59e33",
+    "libs/gi/formula/src/generators/gen-sheet/genSheet.ts": "ce3dc952d66569791730e50d1fc5c574a1143f973b2f191a44d31f6e6f0262d5",
+    "libs/gi/formula/src/generators/gen-sheet/schema.d.ts": "286c752206e2373674bb20f89468993ddbdb929d921beb87918d96fff736d618",
+    "libs/gi/formula/src/generators/gen-sheet/single-generator.ts": "0944fdada9cdea5b4540362bf0df832ce61e702ace4abb75c99bd7b018549e89",
+    "libs/gi/formula/src/generators/gen-sheet/single-schema.json": "946f5df06bd26e6dbc8dcd6df18fff7742f117a7eabdac7ab1a6e9c7a6c1e4ee",
+    "libs/gi/formula/src/generators/gen-sheet/weapon/__sheet__.ts.template": "369bf4011e7979dacca62443dcf1a556a5ea07aec80c20187c27e78d12d6bca7",
+    "libs/gi/formula/src/index.ts": "7f83a07e3e68511e0597dcf34385068e3bf09fadad7b4bc4439c8d66f0a76db0",
+    "libs/gi/formula/src/meta.ts": "b736a54fb66ec840f942fcfe8e3565aaef52ee48a70dbd4419898a435f070835",
+    "libs/gi/formula/src/util.ts": "2dc784431d357c6a6d16dc59728428124a75659d4d19954a2412f23e4980d374",
+    "libs/gi/stats/src/allStat_gen.json": "7052b4641678c8823d0161eca3e88daf18ee864fcc77e7e0fdb745a27ed75f14",
+    "libs/gi/stats/src/index.ts": "350b04371bc8f460bad1ca6c0fe7b06bc2779ec746846f5ade9f43d51bbfc7ed",
+    "libs/pando/engine/src/debug.ts": "ae92ac29e3f64307ace3f0fcb3e1d69f63feda8f21ae310a7b5df3bf47b21c2f",
+    "libs/pando/engine/src/index.ts": "9f3600891c295e5aedcfc8b1529802335185c5860ec058c158a4811544d9c87d",
+    "libs/pando/engine/src/node/calc.ts": "82ffc2a7837515e08b9d56eb20a29122d94d01e49ce276b10d44696dbbd49a09",
+    "libs/pando/engine/src/node/construction.ts": "441900fabeb62c28cc838f6f770baf4736e12f9d9e851842a92eb29ffb49d306",
+    "libs/pando/engine/src/node/formula.ts": "75c20d08f4d21401762d55de044773a10f579fae725ef382f69c24694b79bea0",
+    "libs/pando/engine/src/node/index.ts": "5866b683513b41fc4d8f16d8c02f9d0a39f5f3492336b215592681a86d1740f5",
+    "libs/pando/engine/src/node/read.ts": "a54cba059797d6a40eb235aeb1780a006c0dab9adaaab1f4e7113d44f722ef01",
+    "libs/pando/engine/src/node/transform.ts": "863369100fcbe206809f31f770642527a1479e8febc2a80aa5dbfa4032230415",
+    "libs/pando/engine/src/node/type.ts": "5205418e8152c4d9536fc182d6f1fdc8d1cc5cba0088a46efafcb979e0415fbd",
+    "libs/pando/engine/src/optimization/index.ts": "28c3c05f45e771f57e696e1ad07ba53e4a6e05e0989ca24ca1e4a282394b083d",
+    "libs/pando/engine/src/optimization/prune.ts": "462949d63d91501a89947261b050541d0355a33f0b2896ebcdafa83c5eef2dc4",
+    "libs/pando/engine/src/optimization/simplify.ts": "9abea7bcf0c55d8ac8fe174a984b26ed4efdc50b548b78c262b1a690e931e03d",
+    "libs/pando/engine/src/tag/compilation.ts": "999d65d2face5d5cf2ba5f6ac1203d0f10206a691b2dc91f9ba8c34428b64957",
+    "libs/pando/engine/src/tag/dedup.ts": "a82649dd4586bf1be7609131ee0b07274cf80f5084dcf47bbaed89929671ab6a",
+    "libs/pando/engine/src/tag/index.ts": "44379bfa3592e9398a93389e8154987ec2756de8a8e4d5f275cecf29fccbd013",
+    "libs/pando/engine/src/tag/keys.ts": "f0e3f316886095c59df973ada156b426cd70da4a546cec54eb994cd93ee809a1",
+    "libs/pando/engine/src/tag/subset.ts": "1f8a871c9c12e0e5f36ea26cbc26a1a77b3fcc93595e3d050637a82ec80dd615",
+    "libs/pando/engine/src/tag/symb.ts": "e1d3a4808fab7259b5b5d16906d3ffcda6e44d934b0269133b6582f098afecc9",
+    "libs/pando/engine/src/tag/type.ts": "eb67a3bcb707d20b73e3d4a49960e21cc1e7b9fa52e041d02f2b9d19880005ca",
+    "libs/pando/engine/src/util/arrayMap.ts": "802fcbfed35ad80135f8248d4120017b768bb757c64b5df4360b6e56465937b2",
+    "libs/pando/engine/src/util/custom.ts": "eda0c1cc86ae7d3cb664098f74e910631a2f607d2144a4eb9fb87f764f49d843",
+    "libs/pando/engine/src/util/index.ts": "3ad58388c41861607285eceebfb4922f59c29874d80276864a7140d52b5240a1"
+  },
+  "note": "C0/C6 finite-value checks exercise library evaluation, not independent validation of every formula or a full temporal combat model.",
+  "bundle_sha256": "af680aa8667f918d9131777c6668c09bdbfaa5330e732567f87870a109c84c31",
+  "license_sha256": "6c51d31f2009cda50d5112c2870e4a4d37696f2d5b29fa601b5ef186f4a5d11c",
+  "bridge_sha256": "41a85b83f4c8497ecae8882f708dd35e0642178757ac63bfd536a17f263016bd",
+  "patches": {
+    "game-opt/engine/src/tag.ts": {
+      "reason": "createAllListConditionals accepts numeric formula nodes, but subscript stores those nodes as literal values. Use lookup to evaluate branch nodes. Exposed by Lohen willConsumed >100 at C1+.",
+      "replacements": [
+        [
+          "import { cmpEq, cmpNE, subscript }",
+          "import { cmpEq, cmpNE, lookup, subscript }"
+        ],
+        [
+          "subscript(r, [def, ...list.map((v) => table[v] ?? def)])",
+          "lookup(r, Object.fromEntries([[0, def], ...list.map((v, i) => [i + 1, table[v] ?? def])]), def)"
+        ]
+      ]
+    },
+    "gi/formula/src/data/weapon/PrototypeAmber.ts": {
+      "reason": "Refinement is one-based. Prefix a zero sentinel so R1 uses 4% and R5 uses 6%, avoiding the R5 out-of-bounds value. Give the formula a unique name to avoid collision with TravelingDoctor heal in the artifact aggregate.",
+      "source": "https://library.keqingmains.com/equipment/weapons/catalysts#prototype-amber",
+      "replacements": [
+        [
+          "const heal_arr = [0.04, 0.045, 0.05, 0.055, 0.06]",
+          "const heal_arr = [0, 0.04, 0.045, 0.05, 0.055, 0.06]"
+        ],
+        [
+          "customHeal('heal',",
+          "customHeal('prototype_amber_heal',"
+        ]
+      ]
+    },
+    "gi/formula/src/data/common/reaction.ts": {
+      "reason": "Legacy multipliers disagree with the reviewed current KQM reference. Use current per-event coefficients; EC is one tick. Extend the literal level table from the pinned gcsim numeric bundle, not extrapolation.",
+      "source": "https://library.keqingmains.com/combat-mechanics/elemental-effects/transformative-reactions",
+      "replacements": [
+        [
+          "overloaded: {\n    multi: 2,",
+          "overloaded: {\n    multi: 2.75,"
+        ],
+        [
+          "shattered: {\n    multi: 1.5,",
+          "shattered: {\n    multi: 3,"
+        ],
+        [
+          "electrocharged: {\n    multi: 1.2,",
+          "electrocharged: {\n    multi: 2,"
+        ],
+        [
+          "superconduct: {\n    multi: 0.5,",
+          "superconduct: {\n    multi: 1.5,"
+        ]
+      ]
+    },
+    "gi/formula/src/data/common/prep.ts": {
+      "reason": "Transformative per-event damage must include enemy elemental resistance, matching the current KQM formula. The upstream direct trans/transCrit paths omitted it.",
+      "source": "https://library.keqingmains.com/combat-mechanics/elemental-effects/transformative-reactions",
+      "replacements": [
+        [
+          "prod(own.trans.multi, own.reaction.transBase)",
+          "prod(own.trans.multi, own.reaction.transBase, enemy.common.postRes)"
+        ],
+        [
+          "prod(own.trans.multi, own.reaction.transBase, own.trans.critMulti)",
+          "prod(own.trans.multi, own.reaction.transBase, own.trans.critMulti, enemy.common.postRes)"
+        ]
+      ]
+    }
+  },
+  "patches_sha256": "87935dbfe87d31ccb0ce2e792aac4b1b874329c84ff4dfc9033397d92bada1d2",
+  "reaction_extension_sha256": "c01dc6a16fec223badefc754a2ad3427665f9264f5bd965ca1a0f76810a0a031",
+  "special_gaps_sha256": "4d402fb0ba2760dabb88eb91b152c9cb83c27a3f7fac21f8cd04c4c9d2fd2b16",
+  "build_tool": "esbuild 0.28.2",
+  "characters": {
+    "Aino": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 36,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Aino.ts"
+    },
+    "Albedo": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 32,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 32,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 12,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Albedo.ts"
+    },
+    "Alhaitham": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 28,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 28,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Alhaitham.ts"
+    },
+    "Aloy": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Aloy.ts"
+    },
+    "Alyosha": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Alyosha.ts"
+    },
+    "Amber": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 37,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Amber.ts"
+    },
+    "AratakiItto": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/AratakiItto.ts"
+    },
+    "Arlecchino": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 30,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 31,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Arlecchino.ts"
+    },
+    "Baizhu": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 42,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Baizhu.ts"
+    },
+    "Barbara": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 36,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Barbara.ts"
+    },
+    "Beidou": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 53,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 57,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Beidou.ts"
+    },
+    "Bennett": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 42,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 43,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Bennett.ts"
+    },
+    "Candace": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 32,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Candace.ts"
+    },
+    "Charlotte": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 56,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 59,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Charlotte.ts"
+    },
+    "Chasca": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 60,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 68,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Chasca.ts"
+    },
+    "Chevreuse": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 40,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Chevreuse.ts"
+    },
+    "Chiori": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 30,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 32,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Chiori.ts"
+    },
+    "Chongyun": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Chongyun.ts"
+    },
+    "Citlali": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 53,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 59,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Citlali.ts"
+    },
+    "Clorinde": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 45,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 47,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Clorinde.ts"
+    },
+    "Collei": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Collei.ts"
+    },
+    "Columbina": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "charged_dewDmg",
+            "skill_lunarchargedDmg",
+            "skill_lunarbloomDmg",
+            "skill_lunarcrystallizeDmg",
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 43,
+          "unavailable": [],
+          "unsupported_shared": [
+            "charged_dewDmg",
+            "skill_lunarchargedDmg",
+            "skill_lunarbloomDmg",
+            "skill_lunarcrystallizeDmg",
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 10,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Columbina.ts"
+    },
+    "Cyno": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 55,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 55,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 7,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Cyno.ts"
+    },
+    "Dahlia": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 36,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 37,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Dahlia.ts"
+    },
+    "Dehya": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 39,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 40,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Dehya.ts"
+    },
+    "Diluc": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 40,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Diluc.ts"
+    },
+    "Diona": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 54,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 59,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Diona.ts"
+    },
+    "Dori": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Dori.ts"
+    },
+    "Durin": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 12,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Durin.ts"
+    },
+    "Emilie": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 40,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Emilie.ts"
+    },
+    "Escoffier": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Escoffier.ts"
+    },
+    "Eula": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Eula.ts"
+    },
+    "Faruzan": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Faruzan.ts"
+    },
+    "Fischl": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Fischl.ts"
+    },
+    "Flins": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 59,
+          "unavailable": [],
+          "unsupported_shared": [
+            "burst_middleLunarDmg",
+            "burst_finalLunarDmg",
+            "burst_thunderDmg",
+            "burst_thunderAddlDmg",
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 61,
+          "unavailable": [],
+          "unsupported_shared": [
+            "burst_middleLunarDmg",
+            "burst_finalLunarDmg",
+            "burst_thunderDmg",
+            "burst_thunderAddlDmg",
+            "c2",
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 1,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Flins.ts"
+    },
+    "Freminet": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 57,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 57,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Freminet.ts"
+    },
+    "Furina": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 42,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 43,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Furina.ts"
+    },
+    "Gaming": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 36,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 37,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Gaming.ts"
+    },
+    "Ganyu": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Ganyu.ts"
+    },
+    "Gorou": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 29,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 30,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Gorou.ts"
+    },
+    "HuTao": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/HuTao.ts"
+    },
+    "Iansan": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 47,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 47,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Iansan.ts"
+    },
+    "Illuga": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Illuga.ts"
+    },
+    "Ifa": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Ifa.ts"
+    },
+    "Ineffa": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 52,
+          "unavailable": [],
+          "unsupported_shared": [
+            "a1",
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 56,
+          "unavailable": [],
+          "unsupported_shared": [
+            "a1",
+            "c2",
+            "c6",
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Ineffa.ts"
+    },
+    "Jahoda": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 58,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 58,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Jahoda.ts"
+    },
+    "Jean": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 53,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 53,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Jean.ts"
+    },
+    "Kachina": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 30,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 31,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Kachina.ts"
+    },
+    "KaedeharaKazuha": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 54,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 54,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 9,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/KaedeharaKazuha.ts"
+    },
+    "Kaeya": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 47,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 1,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Kaeya.ts"
+    },
+    "KamisatoAyaka": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 41,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 43,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/KamisatoAyaka.ts"
+    },
+    "KamisatoAyato": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 31,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 32,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/KamisatoAyato.ts"
+    },
+    "Kaveh": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Kaveh.ts"
+    },
+    "Keqing": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Keqing.ts"
+    },
+    "Kinich": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Kinich.ts"
+    },
+    "Kirara": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 45,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 52,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 1,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Kirara.ts"
+    },
+    "Klee": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Klee.ts"
+    },
+    "KujouSara": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 43,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/KujouSara.ts"
+    },
+    "KukiShinobu": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 55,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/KukiShinobu.ts"
+    },
+    "LanYan": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 47,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 47,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 1,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/LanYan.ts"
+    },
+    "Lauma": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "skill_hold2Dmg",
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 57,
+          "unavailable": [],
+          "unsupported_shared": [
+            "skill_hold2Dmg",
+            "c6_dmg1",
+            "c6_dmg2",
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Lauma.ts"
+    },
+    "Layla": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Layla.ts"
+    },
+    "Linnea": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "skill_hammerDmg",
+            "skill_crushDmg",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "skill_hammerDmg",
+            "skill_crushDmg",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Linnea.ts"
+    },
+    "Lisa": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Lisa.ts"
+    },
+    "Lohen": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 57,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 58,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 7,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Lohen.ts"
+    },
+    "Lynette": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 56,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 56,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Lynette.ts"
+    },
+    "Lyney": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 40,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 41,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Lyney.ts"
+    },
+    "Mavuika": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 6,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Mavuika.ts"
+    },
+    "Mika": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Mika.ts"
+    },
+    "Mona": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 36,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 36,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 6,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Mona.ts"
+    },
+    "Mualani": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 1,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Mualani.ts"
+    },
+    "Nahida": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 27,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 27,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Nahida.ts"
+    },
+    "Navia": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Navia.ts"
+    },
+    "Nefer": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 41,
+          "unavailable": [],
+          "unsupported_shared": [
+            "skill_shade1Dmg",
+            "skill_shade2Dmg",
+            "skill_shade3Dmg",
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 42,
+          "unavailable": [],
+          "unsupported_shared": [
+            "skill_nefer2Dmg",
+            "skill_shade1Dmg",
+            "skill_shade2Dmg",
+            "skill_shade3Dmg",
+            "c6",
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Nefer.ts"
+    },
+    "Neuvillette": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 37,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Neuvillette.ts"
+    },
+    "Nicole": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 29,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Nicole.ts"
+    },
+    "Nilou": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Nilou.ts"
+    },
+    "Ningguang": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 21,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 21,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Ningguang.ts"
+    },
+    "Noelle": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 41,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 1,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Noelle.ts"
+    },
+    "Odette": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 57,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 60,
+          "unavailable": [],
+          "unsupported_shared": [
+            "c1_stellarconduct_dmg",
+            "c4_stellarconduct_dmg",
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Odette.ts"
+    },
+    "Ororon": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 45,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 46,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Ororon.ts"
+    },
+    "Prune": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 53,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 57,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Prune.ts"
+    },
+    "Qiqi": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 6,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Qiqi.ts"
+    },
+    "RaidenShogun": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 62,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 62,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/RaidenShogun.ts"
+    },
+    "Razor": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 54,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 55,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 8,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Razor.ts"
+    },
+    "Rosaria": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Rosaria.ts"
+    },
+    "Sandrone": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Sandrone.ts"
+    },
+    "SangonomiyaKokomi": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 37,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 39,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/SangonomiyaKokomi.ts"
+    },
+    "Sayu": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 64,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 64,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Sayu.ts"
+    },
+    "Sethos": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Sethos.ts"
+    },
+    "Shenhe": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 6,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Shenhe.ts"
+    },
+    "ShikanoinHeizou": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/ShikanoinHeizou.ts"
+    },
+    "Sigewinne": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 37,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 41,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Sigewinne.ts"
+    },
+    "Skirk": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 53,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Skirk.ts"
+    },
+    "Sucrose": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 9,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Sucrose.ts"
+    },
+    "Tartaglia": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 0,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Tartaglia.ts"
+    },
+    "Thoma": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 41,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 43,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Thoma.ts"
+    },
+    "Tighnari": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 36,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Tighnari.ts"
+    },
+    "Varesa": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 59,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 59,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Varesa.ts"
+    },
+    "Varka": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 61,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 66,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 6,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Varka.ts"
+    },
+    "Venti": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 51,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 7,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Venti.ts"
+    },
+    "Vesna": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 54,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 59,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Vesna.ts"
+    },
+    "Vodyanitsa": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 48,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 57,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 8,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Vodyanitsa.ts"
+    },
+    "Wanderer": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Wanderer.ts"
+    },
+    "Wriothesley": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 54,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 55,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Wriothesley.ts"
+    },
+    "Xiangling": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 30,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 31,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Xiangling.ts"
+    },
+    "Xianyun": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 50,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 53,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Xianyun.ts"
+    },
+    "Xiao": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 47,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 47,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Xiao.ts"
+    },
+    "Xilonen": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 40,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 41,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Xilonen.ts"
+    },
+    "Xingqiu": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Xingqiu.ts"
+    },
+    "Xinyan": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 4,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Xinyan.ts"
+    },
+    "YaeMiko": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 46,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 46,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/YaeMiko.ts"
+    },
+    "Yanfei": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 36,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 39,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Yanfei.ts"
+    },
+    "Yaoyao": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 40,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 44,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 3,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Yaoyao.ts"
+    },
+    "Yelan": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 36,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Yelan.ts"
+    },
+    "Yoimiya": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Yoimiya.ts"
+    },
+    "YumemizukiMizuki": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 49,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 52,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/YumemizukiMizuki.ts"
+    },
+    "YunJin": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 29,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 29,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/YunJin.ts"
+    },
+    "Zhongli": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 32,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 33,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 2,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Zhongli.ts"
+    },
+    "Zibai": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 37,
+          "unavailable": [],
+          "unsupported_shared": [
+            "skill_stride2Dmg",
+            "skill_shift4GleamDmg",
+            "burst_skill2Dmg",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 38,
+          "unavailable": [],
+          "unsupported_shared": [
+            "skill_stride2Dmg",
+            "skill_shift4GleamDmg",
+            "burst_skill2Dmg",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 5,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/Zibai.ts"
+    },
+    "TravelerAnemo": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 52,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 52,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 8,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/TravelerAnemo.ts"
+    },
+    "TravelerGeo": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 25,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 26,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 7,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/TravelerGeo.ts"
+    },
+    "TravelerElectro": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 42,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 43,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 7,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/TravelerElectro.ts"
+    },
+    "TravelerDendro": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 8,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/TravelerDendro.ts"
+    },
+    "TravelerHydro": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 34,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 37,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom",
+            "lunarcrystallize"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 8,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/TravelerHydro.ts"
+    },
+    "TravelerPyro": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 35,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarbloom"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 9,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/TravelerPyro.ts"
+    },
+    "TravelerCryo": {
+      "checks": [
+        {
+          "constellation": 0,
+          "formula_count": 45,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        },
+        {
+          "constellation": 6,
+          "formula_count": 45,
+          "unavailable": [],
+          "unsupported_shared": [
+            "lunarcharged",
+            "lunarbloom",
+            "lunarcrystallize",
+            "stellarconduct",
+            "stellarconduct",
+            "stellarswirl",
+            "stellarswirl"
+          ],
+          "stat_errors": []
+        }
+      ],
+      "condition_count": 10,
+      "source_url": "https://github.com/frzyc/genshin-optimizer/blob/05c370688e1acb500e7eb92e1c737d48150ab595/libs/gi/formula/src/data/char/TravelerCryo.ts"
+    }
+  },
+  "missing_characters": [
+    "Manekin",
+    "Manekina"
+  ],
+  "verified_on": "2026-10-12"
+}

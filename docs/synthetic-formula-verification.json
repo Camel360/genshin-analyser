@@ -1,0 +1,29 @@
+{
+  "source_commit": "05c370688e1acb500e7eb92e1c737d48150ab595",
+  "synthetic": true,
+  "character_checks": 254,
+  "condition_checks": 778,
+  "failures": [],
+  "independent_checks": [
+    {
+      "name": "Zhongli ATK + HP burst, expected CRIT/DEF/RES",
+      "expected": 15697.876308662511,
+      "actual": 15697.876308662511
+    },
+    {
+      "name": "Jean C2 party attack speed scope and constellation gate",
+      "passed": true
+    },
+    {
+      "name": "Prototype Amber R1/R5 heals each recipient from their own HP",
+      "passed": true
+    },
+    {
+      "name": "Current Overloaded/Superconduct/Shattered/EC one-event coefficients with enemy RES",
+      "passed": true
+    }
+  ],
+  "equipment_checks": 569,
+  "equipment_condition_checks": 490,
+  "level100_checks": 127
+}

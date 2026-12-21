@@ -1,0 +1,1380 @@
+{
+  "format": "GOOD",
+  "version": 3,
+  "source": "Genshin Team Lab synthetic fixture",
+  "characters": [
+    {
+      "key": "Xiangling",
+      "level": 80,
+      "ascension": 6,
+      "constellation": 4,
+      "talent": {
+        "auto": 2,
+        "skill": 8,
+        "burst": 10
+      }
+    },
+    {
+      "key": "Xingqiu",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 6,
+      "talent": {
+        "auto": 2,
+        "skill": 10,
+        "burst": 10
+      }
+    },
+    {
+      "key": "Sucrose",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 6,
+      "talent": {
+        "auto": 6,
+        "skill": 9,
+        "burst": 9
+      }
+    },
+    {
+      "key": "Bennett",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 6,
+      "talent": {
+        "auto": 3,
+        "skill": 9,
+        "burst": 10
+      }
+    },
+    {
+      "key": "Zhongli",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 3,
+        "skill": 10,
+        "burst": 8
+      }
+    },
+    {
+      "key": "KaedeharaKazuha",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 8,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Nahida",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 2,
+      "talent": {
+        "auto": 6,
+        "skill": 10,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Fischl",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 6,
+      "talent": {
+        "auto": 4,
+        "skill": 10,
+        "burst": 9
+      }
+    },
+    {
+      "key": "Barbara",
+      "level": 70,
+      "ascension": 5,
+      "constellation": 6,
+      "talent": {
+        "auto": 2,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Diona",
+      "level": 80,
+      "ascension": 6,
+      "constellation": 6,
+      "talent": {
+        "auto": 2,
+        "skill": 10,
+        "burst": 10
+      }
+    },
+    {
+      "key": "RaidenShogun",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 2,
+      "talent": {
+        "auto": 6,
+        "skill": 9,
+        "burst": 10
+      }
+    },
+    {
+      "key": "Neuvillette",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 1,
+      "talent": {
+        "auto": 10,
+        "skill": 8,
+        "burst": 8
+      }
+    }
+  ],
+  "weapons": [
+    {
+      "key": "TheCatch",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 5,
+      "location": "Xiangling",
+      "lock": true
+    },
+    {
+      "key": "SacrificialSword",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 3,
+      "location": "Xingqiu",
+      "lock": true
+    },
+    {
+      "key": "SacrificialFragments",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 2,
+      "location": "Sucrose",
+      "lock": true
+    },
+    {
+      "key": "SapwoodBlade",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Bennett",
+      "lock": true
+    },
+    {
+      "key": "BlackTassel",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 5,
+      "location": "Zhongli",
+      "lock": true
+    },
+    {
+      "key": "FavoniusSword",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 2,
+      "location": "KaedeharaKazuha",
+      "lock": true
+    },
+    {
+      "key": "MagicGuide",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 5,
+      "location": "Nahida",
+      "lock": true
+    },
+    {
+      "key": "TheStringless",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 3,
+      "location": "Fischl",
+      "lock": true
+    },
+    {
+      "key": "ThrillingTalesOfDragonSlayers",
+      "level": 70,
+      "ascension": 4,
+      "refinement": 5,
+      "location": "Barbara",
+      "lock": true
+    },
+    {
+      "key": "FavoniusWarbow",
+      "level": 80,
+      "ascension": 6,
+      "refinement": 3,
+      "location": "Diona",
+      "lock": true
+    },
+    {
+      "key": "PrototypeStarglitter",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "RaidenShogun",
+      "lock": true
+    },
+    {
+      "key": "PrototypeAmber",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 3,
+      "location": "Neuvillette",
+      "lock": true
+    }
+  ],
+  "artifacts": [
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Xiangling",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Xiangling",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Xiangling",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Xiangling",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Xiangling",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Xingqiu",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Xingqiu",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Xingqiu",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Xingqiu",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Xingqiu",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Sucrose",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Sucrose",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Sucrose",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Sucrose",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Sucrose",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "NoblesseOblige",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Bennett",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "NoblesseOblige",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Bennett",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "NoblesseOblige",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Bennett",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "NoblesseOblige",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Bennett",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Bennett",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "TenacityOfTheMillelith",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Zhongli",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "TenacityOfTheMillelith",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Zhongli",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "TenacityOfTheMillelith",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Zhongli",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "TenacityOfTheMillelith",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Zhongli",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Zhongli",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "KaedeharaKazuha",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "KaedeharaKazuha",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "KaedeharaKazuha",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "KaedeharaKazuha",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "KaedeharaKazuha",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "DeepwoodMemories",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Nahida",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "DeepwoodMemories",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Nahida",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "DeepwoodMemories",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Nahida",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "DeepwoodMemories",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Nahida",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Nahida",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Fischl",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Fischl",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Fischl",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Fischl",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Fischl",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "MaidenBeloved",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Barbara",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "MaidenBeloved",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Barbara",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "MaidenBeloved",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Barbara",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "MaidenBeloved",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Barbara",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Barbara",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "NoblesseOblige",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Diona",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "NoblesseOblige",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Diona",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "NoblesseOblige",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Diona",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "NoblesseOblige",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Diona",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Diona",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "RaidenShogun",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "RaidenShogun",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "RaidenShogun",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "RaidenShogun",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "RaidenShogun",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "flower",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "location": "Neuvillette",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "plume",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "location": "Neuvillette",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "sands",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "location": "Neuvillette",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "goblet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "location": "Neuvillette",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "location": "Neuvillette",
+      "lock": true,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ]
+    }
+  ],
+  "fixtureNotice": "Not a real account."
+}

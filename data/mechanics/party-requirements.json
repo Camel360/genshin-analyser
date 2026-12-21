@@ -1,0 +1,9 @@
+{
+  "version": "party-requirements-2026-10-13",
+  "drivers": {"Nefer": {"field": "on", "normal_driver": false}, "Skirk": {"field": "on", "normal_driver": true}},
+  "rules": [
+    {"id": "lunar_bloom_pyro", "core_character": "Nefer", "candidate_elements": ["Pyro"], "min_ascension": 0, "category": "reaction_conflict", "priority": 2, "message": "Pyro application can consume Hydro through Vaporize and Dendro through Burning, reducing Lunar-Bloom production and Nefer's Verdant Dew supply. This is a competing reaction plan, not a Lunar-Bloom synergy gain.", "source": "https://keqingmains.com/q/nefer-quickguide/"},
+    {"id": "escoffier_composition", "core_character": "Escoffier", "min_ascension": 4, "required_elements": ["Hydro", "Cryo"], "category": "composition_tradeoff", "priority": 1, "message": "An off-element fourth member leaves three Hydro/Cryo members: Escoffier's Hydro/Cryo RES reduction is 15% instead of 55%, assuming her Skill/Burst hits. Compensating buffs require separate calculation.", "source": "https://keqingmains.com/q/escoffier-quickguide/"},
+    {"id": "skirk_crossing", "core_character": "Skirk", "min_ascension": 4, "required_elements": ["Hydro", "Cryo"], "category": "composition_tradeoff", "priority": 1, "message": "An off-element fourth member cannot supply Skirk's third Death's Crossing stack. With confirmed teammate hits, the normal multiplier drops from 170% to 120% and regular Burst multiplier from 160% to 115%. Stack activation/timing is not inferred from element alone.", "source": "https://keqingmains.com/q/skirk-quickguide/"}
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "game-opt/engine/src/tag.ts": {
+    "reason": "createAllListConditionals accepts numeric formula nodes, but subscript stores those nodes as literal values. Use lookup to evaluate branch nodes. Exposed by Lohen willConsumed >100 at C1+.",
+    "replacements": [
+      [
+        "import { cmpEq, cmpNE, subscript }",
+        "import { cmpEq, cmpNE, lookup, subscript }"
+      ],
+      [
+        "subscript(r, [def, ...list.map((v) => table[v] ?? def)])",
+        "lookup(r, Object.fromEntries([[0, def], ...list.map((v, i) => [i + 1, table[v] ?? def])]), def)"
+      ]
+    ]
+  },
+  "gi/formula/src/data/weapon/PrototypeAmber.ts": {
+    "reason": "Refinement is one-based. Prefix a zero sentinel so R1 uses 4% and R5 uses 6%, avoiding the R5 out-of-bounds value. Give the formula a unique name to avoid collision with TravelingDoctor heal in the artifact aggregate.",
+    "source": "https://library.keqingmains.com/equipment/weapons/catalysts#prototype-amber",
+    "replacements": [
+      [
+        "const heal_arr = [0.04, 0.045, 0.05, 0.055, 0.06]",
+        "const heal_arr = [0, 0.04, 0.045, 0.05, 0.055, 0.06]"
+      ],
+      [
+        "customHeal('heal',",
+        "customHeal('prototype_amber_heal',"
+      ]
+    ]
+  },
+  "gi/formula/src/data/common/reaction.ts": {
+    "reason": "Legacy multipliers disagree with the reviewed current KQM reference. Use current per-event coefficients; EC is one tick. Extend the literal level table from the pinned gcsim numeric bundle, not extrapolation.",
+    "source": "https://library.keqingmains.com/combat-mechanics/elemental-effects/transformative-reactions",
+    "replacements": [
+      [
+        "overloaded: {\n    multi: 2,",
+        "overloaded: {\n    multi: 2.75,"
+      ],
+      [
+        "shattered: {\n    multi: 1.5,",
+        "shattered: {\n    multi: 3,"
+      ],
+      [
+        "electrocharged: {\n    multi: 1.2,",
+        "electrocharged: {\n    multi: 2,"
+      ],
+      [
+        "superconduct: {\n    multi: 0.5,",
+        "superconduct: {\n    multi: 1.5,"
+      ]
+    ]
+  },
+  "gi/formula/src/data/common/prep.ts": {
+    "reason": "Transformative per-event damage must include enemy elemental resistance, matching the current KQM formula. The upstream direct trans/transCrit paths omitted it.",
+    "source": "https://library.keqingmains.com/combat-mechanics/elemental-effects/transformative-reactions",
+    "replacements": [
+      [
+        "prod(own.trans.multi, own.reaction.transBase)",
+        "prod(own.trans.multi, own.reaction.transBase, enemy.common.postRes)"
+      ],
+      [
+        "prod(own.trans.multi, own.reaction.transBase, own.trans.critMulti)",
+        "prod(own.trans.multi, own.reaction.transBase, own.trans.critMulti, enemy.common.postRes)"
+      ]
+    ]
+  }
+}

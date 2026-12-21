@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "checks": 3490,
+  "failures": [],
+  "scope": "Standard particle/orb accounting, Favonius R1-R5 generation/cooldown and Amber R1-R5 flat return; not all-equipment or full-kit validation",
+  "source": "https://library.keqingmains.com/combat-mechanics/energy",
+  "rule_sha256": "995c07c2768f4e121d87dc1f8f105cda2b9ee172b548f4d2710bd12a959639c1"
+}

@@ -1,0 +1,1845 @@
+{
+  "version": "party-timeline-v1",
+  "reviewed_on": "2026-10-16",
+  "game_version": null,
+  "parameter_snapshot": "371c228cabc9e182995919e595d67409823a0bbe",
+  "characters": {
+    "Nefer": {
+      "element": "Dendro",
+      "skill_cd": 12,
+      "burst_cd": 6,
+      "burst_cost": 7,
+      "attacks": {
+        "skill": {
+          "slot": "skill",
+          "params": {
+            "atk": 1,
+            "em": 2
+          },
+          "kind": "skill",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "phantasm1": {
+          "slot": "skill",
+          "params": {
+            "atk": 5,
+            "em": 6
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "shadow"
+        },
+        "phantasm2": {
+          "slot": "skill",
+          "params": {
+            "atk": 7,
+            "em": 8
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "shadow"
+        },
+        "shade1": {
+          "slot": "skill",
+          "params": {
+            "em": 9
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": "Lunar-Bloom",
+          "gauge": null,
+          "icd": null,
+          "requires": "performance"
+        },
+        "shade2": {
+          "slot": "skill",
+          "params": {
+            "em": 10
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": "Lunar-Bloom",
+          "gauge": null,
+          "icd": null,
+          "requires": "performance"
+        },
+        "shade3": {
+          "slot": "skill",
+          "params": {
+            "em": 11
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": "Lunar-Bloom",
+          "gauge": null,
+          "icd": null,
+          "requires": "performance"
+        },
+        "burst1": {
+          "slot": "burst",
+          "params": {
+            "atk": 1,
+            "em": 2
+          },
+          "kind": "burst",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "burst"
+        },
+        "burst2": {
+          "slot": "burst",
+          "params": {
+            "atk": 3,
+            "em": 4
+          },
+          "kind": "burst",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "burst"
+        },
+        "normal1": {
+          "slot": "auto",
+          "params": {
+            "atk": 1
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal2": {
+          "slot": "auto",
+          "params": {
+            "atk": 2
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal3": {
+          "slot": "auto",
+          "params": {
+            "atk": 3
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal4": {
+          "slot": "auto",
+          "params": {
+            "atk": 4
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "charged": {
+          "slot": "auto",
+          "params": {
+            "atk": 5
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_collision": {
+          "slot": "auto",
+          "params": {
+            "atk": 8
+          },
+          "kind": "plunging",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_low": {
+          "slot": "auto",
+          "params": {
+            "atk": 9
+          },
+          "kind": "plunging",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_high": {
+          "slot": "auto",
+          "params": {
+            "atk": 10
+          },
+          "kind": "plunging",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "c6_extra": {
+          "slot": "skill",
+          "params": {},
+          "literal": {
+            "em": 1.2
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": "Lunar-Bloom",
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 6
+        }
+      },
+      "source": "https://library.keqingmains.com/characters/dendro/nefer",
+      "timing_status": "Confirmed contact input required; automatic full-kit timings not established.",
+      "open_requirements": [
+        "Verified gauge/ICD, hitmarks, cancels and snapshot distinctions for all attacks.",
+        "Continuous Slither/A4/C4 Verdant Dew acceleration, seed conversion/absorption geometry and saturated Veil refresh ordering.",
+        "Fully scheduled C6 completion and sustained rotations."
+      ]
+    },
+    "Lauma": {
+      "element": "Dendro",
+      "skill_cd": 10,
+      "burst_cd": 6,
+      "burst_cost": 7,
+      "attacks": {
+        "skill": {
+          "slot": "skill",
+          "params": {
+            "atk": 1
+          },
+          "kind": "skill",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": null
+        },
+        "hold": {
+          "slot": "skill",
+          "params": {
+            "atk": 2
+          },
+          "kind": "skill",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": null
+        },
+        "hold_lunar": {
+          "slot": "skill",
+          "params": {
+            "em": 3
+          },
+          "kind": "skill",
+          "element": "Dendro",
+          "special": "Lunar-Bloom",
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "hold"
+        },
+        "sanctuary": {
+          "slot": "skill",
+          "params": {
+            "atk": 4,
+            "em": 5
+          },
+          "kind": "skill",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "field"
+        },
+        "normal1": {
+          "slot": "auto",
+          "params": {
+            "atk": 1
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "normal2": {
+          "slot": "auto",
+          "params": {
+            "atk": 2
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "normal3": {
+          "slot": "auto",
+          "params": {
+            "atk": 3
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "charged": {
+          "slot": "auto",
+          "params": {
+            "atk": 9
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_collision": {
+          "slot": "auto",
+          "params": {
+            "atk": 10
+          },
+          "kind": "plunging",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_low": {
+          "slot": "auto",
+          "params": {
+            "atk": 11
+          },
+          "kind": "plunging",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_high": {
+          "slot": "auto",
+          "params": {
+            "atk": 12
+          },
+          "kind": "plunging",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        }
+      },
+      "source": "https://library.keqingmains.com/characters/dendro/lauma",
+      "timing_status": "Confirmed contact input required; automatic full-kit timings not established.",
+      "open_requirements": [
+        "Automatic Sanctuary casts/hit scheduling, skill particles, geometry, healing effectiveness and every equipment interaction.",
+        "Complete Nascent-Gleam reaction critical behavior and ordinary Bloom/Hyperbloom/Burgeon lifecycle bindings."
+      ]
+    },
+    "Columbina": {
+      "element": "Hydro",
+      "skill_cd": 10,
+      "burst_cd": 4,
+      "burst_cost": 5,
+      "attacks": {
+        "skill": {
+          "slot": "skill",
+          "params": {
+            "hp": 1
+          },
+          "kind": "skill",
+          "element": "Hydro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": null
+        },
+        "ripple": {
+          "slot": "skill",
+          "params": {
+            "hp": 2
+          },
+          "kind": "skill",
+          "element": "Hydro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "field"
+        },
+        "gravity_charged": {
+          "slot": "skill",
+          "params": {
+            "hp": 3
+          },
+          "kind": "skill",
+          "element": "Electro",
+          "special": "Lunar-Charged",
+          "gauge": null,
+          "icd": null,
+          "requires": "interference",
+          "applies": false
+        },
+        "gravity_bloom": {
+          "slot": "skill",
+          "params": {
+            "hp": 4
+          },
+          "kind": "skill",
+          "element": "Dendro",
+          "special": "Lunar-Bloom",
+          "gauge": null,
+          "icd": null,
+          "requires": "interference",
+          "applies": false
+        },
+        "gravity_crystallize": {
+          "slot": "skill",
+          "params": {
+            "hp": 5
+          },
+          "kind": "skill",
+          "element": "Geo",
+          "special": "Lunar-Crystallize",
+          "gauge": null,
+          "icd": null,
+          "requires": "interference",
+          "applies": false
+        },
+        "burst": {
+          "slot": "burst",
+          "params": {
+            "hp": 1
+          },
+          "kind": "burst",
+          "element": "Hydro",
+          "special": null,
+          "gauge": 2,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "burst"
+        },
+        "cleanse": {
+          "slot": "auto",
+          "params": {
+            "hp": 6
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": "Lunar-Bloom",
+          "gauge": null,
+          "icd": null,
+          "requires": "cleanse"
+        },
+        "normal1": {
+          "slot": "auto",
+          "params": {
+            "atk": 1
+          },
+          "kind": "normal",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal2": {
+          "slot": "auto",
+          "params": {
+            "atk": 2
+          },
+          "kind": "normal",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal3": {
+          "slot": "auto",
+          "params": {
+            "atk": 3
+          },
+          "kind": "normal",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "charged": {
+          "slot": "auto",
+          "params": {
+            "atk": 4
+          },
+          "kind": "charged",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_collision": {
+          "slot": "auto",
+          "params": {
+            "atk": 7
+          },
+          "kind": "plunging",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_low": {
+          "slot": "auto",
+          "params": {
+            "atk": 8
+          },
+          "kind": "plunging",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_high": {
+          "slot": "auto",
+          "params": {
+            "atk": 9
+          },
+          "kind": "plunging",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        }
+      },
+      "source": "https://library.keqingmains.com/characters/hydro/columbina",
+      "timing_status": "Confirmed contact input required; automatic full-kit timings not established.",
+      "open_requirements": [
+        "Automatic continuous Gravity attribution, dominance/ties, interference hit scheduling and stochastic domain effects.",
+        "Independently settled continuous Verdant/Moonridge Dew timing and all elemental C2/C6 branches."
+      ]
+    },
+    "Nahida": {
+      "element": "Dendro",
+      "skill_cd": 7,
+      "burst_cd": 8,
+      "burst_cost": 9,
+      "attacks": {
+        "skill": {
+          "slot": "skill",
+          "params": {
+            "atk": 1
+          },
+          "kind": "skill",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": null
+        },
+        "hold": {
+          "slot": "skill",
+          "params": {
+            "atk": 2
+          },
+          "kind": "skill",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": null
+        },
+        "tri_karma": {
+          "slot": "skill",
+          "params": {
+            "atk": 3,
+            "em": 4
+          },
+          "kind": "skill",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1.5,
+          "icd": [
+            1,
+            1
+          ],
+          "requires": "mark"
+        },
+        "normal1": {
+          "slot": "auto",
+          "params": {
+            "atk": 1
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "normal2": {
+          "slot": "auto",
+          "params": {
+            "atk": 2
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "normal3": {
+          "slot": "auto",
+          "params": {
+            "atk": 3
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "normal4": {
+          "slot": "auto",
+          "params": {
+            "atk": 4
+          },
+          "kind": "normal",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "charged": {
+          "slot": "auto",
+          "params": {
+            "atk": 5
+          },
+          "kind": "charged",
+          "element": "Dendro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": null
+        },
+        "plunge_collision": {
+          "slot": "auto",
+          "params": {
+            "atk": 7
+          },
+          "kind": "plunging",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_low": {
+          "slot": "auto",
+          "params": {
+            "atk": 8
+          },
+          "kind": "plunging",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_high": {
+          "slot": "auto",
+          "params": {
+            "atk": 9
+          },
+          "kind": "plunging",
+          "element": "Dendro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        }
+      },
+      "source": "https://library.keqingmains.com/characters/dendro/nahida",
+      "timing_status": "Confirmed contact input required; automatic full-kit timings not established.",
+      "open_requirements": [
+        "Complete coexistence, Quicken/Aggravate/Spread and C2 DEF-shred/reaction critical lifecycles.",
+        "Full animation schedules, marked-target geometry, particle generation and automatic equipment triggers."
+      ]
+    },
+    "Mualani": {
+      "element": "Hydro",
+      "skill_cd": 6,
+      "burst_cd": 2,
+      "burst_cost": 3,
+      "attacks": {
+        "bite": {
+          "slot": "skill",
+          "params": {
+            "hp": 1
+          },
+          "kind": "normal",
+          "element": "Hydro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "surf"
+        },
+        "burst": {
+          "slot": "burst",
+          "params": {
+            "hp": 1
+          },
+          "kind": "burst",
+          "element": "Hydro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "burst"
+        },
+        "normal1": {
+          "slot": "auto",
+          "params": {
+            "atk": 1
+          },
+          "kind": "normal",
+          "element": "Hydro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "normal2": {
+          "slot": "auto",
+          "params": {
+            "atk": 2
+          },
+          "kind": "normal",
+          "element": "Hydro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "normal3": {
+          "slot": "auto",
+          "params": {
+            "atk": 3
+          },
+          "kind": "normal",
+          "element": "Hydro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "charged": {
+          "slot": "auto",
+          "params": {
+            "atk": 4
+          },
+          "kind": "charged",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_collision": {
+          "slot": "auto",
+          "params": {
+            "atk": 6
+          },
+          "kind": "plunging",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_low": {
+          "slot": "auto",
+          "params": {
+            "atk": 7
+          },
+          "kind": "plunging",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_high": {
+          "slot": "auto",
+          "params": {
+            "atk": 8
+          },
+          "kind": "plunging",
+          "element": "Hydro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        }
+      },
+      "source": "https://library.keqingmains.com/characters/hydro/mualani",
+      "timing_status": "Confirmed contact input required; automatic full-kit timings not established.",
+      "open_requirements": [
+        "Automatic surfing/contact/missile geometry, particle generation and exact C2 additional Nightsoul tick scheduling.",
+        "Full motion/Phlogiston/Nightsoul Transmission branches and sustained rotations."
+      ]
+    },
+    "Mavuika": {
+      "element": "Pyro",
+      "skill_cd": 14,
+      "burst_cd": 8,
+      "burst_cost": null,
+      "attacks": {
+        "skill": {
+          "slot": "skill",
+          "params": {
+            "atk": 1
+          },
+          "kind": "skill",
+          "element": "Pyro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": null
+        },
+        "ring": {
+          "slot": "skill",
+          "params": {
+            "atk": 2
+          },
+          "kind": "skill",
+          "element": "Pyro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "ring"
+        },
+        "burst": {
+          "slot": "burst",
+          "params": {
+            "atk": 1
+          },
+          "kind": "burst",
+          "element": "Pyro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "burst"
+        },
+        "bike_normal1": {
+          "slot": "skill",
+          "params": {
+            "atk": 4
+          },
+          "kind": "normal",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "bike"
+        },
+        "bike_normal2": {
+          "slot": "skill",
+          "params": {
+            "atk": 5
+          },
+          "kind": "normal",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "bike"
+        },
+        "bike_normal3": {
+          "slot": "skill",
+          "params": {
+            "atk": 6
+          },
+          "kind": "normal",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "bike"
+        },
+        "bike_normal4": {
+          "slot": "skill",
+          "params": {
+            "atk": 7
+          },
+          "kind": "normal",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "bike"
+        },
+        "bike_normal5": {
+          "slot": "skill",
+          "params": {
+            "atk": 8
+          },
+          "kind": "normal",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "bike"
+        },
+        "bike_sprint": {
+          "slot": "skill",
+          "params": {
+            "atk": 9
+          },
+          "kind": "skill",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "bike"
+        },
+        "bike_charged": {
+          "slot": "skill",
+          "params": {
+            "atk": 10
+          },
+          "kind": "charged",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "bike"
+        },
+        "bike_final": {
+          "slot": "skill",
+          "params": {
+            "atk": 11
+          },
+          "kind": "charged",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "bike"
+        },
+        "bike_plunge": {
+          "slot": "skill",
+          "params": {
+            "atk": 12
+          },
+          "kind": "plunging",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "bike"
+        },
+        "normal1": {
+          "slot": "auto",
+          "params": {
+            "atk": 1
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal2": {
+          "slot": "auto",
+          "params": {
+            "atk": 2
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal3": {
+          "slot": "auto",
+          "params": {
+            "atk": 3
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal4": {
+          "slot": "auto",
+          "params": {
+            "atk": 4
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "charged": {
+          "slot": "auto",
+          "params": {
+            "atk": 5
+          },
+          "kind": "charged",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_collision": {
+          "slot": "auto",
+          "params": {
+            "atk": 7
+          },
+          "kind": "plunging",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_low": {
+          "slot": "auto",
+          "params": {
+            "atk": 8
+          },
+          "kind": "plunging",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_high": {
+          "slot": "auto",
+          "params": {
+            "atk": 9
+          },
+          "kind": "plunging",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "c6_crash": {
+          "slot": "skill",
+          "params": {},
+          "literal": {
+            "atk": 2
+          },
+          "kind": "skill",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 6
+        },
+        "c6_ring": {
+          "slot": "skill",
+          "params": {},
+          "literal": {
+            "atk": 5
+          },
+          "kind": "skill",
+          "element": "Pyro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 6
+        }
+      },
+      "source": "https://library.keqingmains.com/characters/pyro/mavuika",
+      "timing_status": "Confirmed contact input required; automatic full-kit timings not established.",
+      "open_requirements": [
+        "Complete animation/form transitions, particle generation and automatically scheduled C6 attacks.",
+        "Hitlag-sensitive Nightsoul/Fighting Spirit timelines, Phlogiston branches and full item uptime."
+      ]
+    },
+    "Sandrone": {
+      "element": "Cryo",
+      "skill_cd": 3,
+      "burst_cd": 4,
+      "burst_cost": 5,
+      "attacks": {
+        "sweep": {
+          "slot": "auto",
+          "params": {
+            "atk": 4
+          },
+          "kind": "charged",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "beam": {
+          "slot": "auto",
+          "params": {
+            "atk": 5
+          },
+          "kind": "charged",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "overdrive": {
+          "slot": "auto",
+          "params": {
+            "atk": 7
+          },
+          "kind": "charged",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "prism1": {
+          "slot": "skill",
+          "params": {
+            "atk": 1
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "prism2": {
+          "slot": "skill",
+          "params": {
+            "atk": 1
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "bombardment": {
+          "slot": "burst",
+          "params": {
+            "atk": 1
+          },
+          "kind": "burst",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "burst"
+        },
+        "ray": {
+          "slot": "burst",
+          "params": {
+            "atk": 2
+          },
+          "kind": "burst",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "burst"
+        },
+        "normal1": {
+          "slot": "auto",
+          "params": {
+            "atk": 1
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal2": {
+          "slot": "auto",
+          "params": {
+            "atk": 2
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal3": {
+          "slot": "auto",
+          "params": {
+            "atk": 3
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_collision": {
+          "slot": "auto",
+          "params": {
+            "atk": 8
+          },
+          "kind": "plunging",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_low": {
+          "slot": "auto",
+          "params": {
+            "atk": 9
+          },
+          "kind": "plunging",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_high": {
+          "slot": "auto",
+          "params": {
+            "atk": 10
+          },
+          "kind": "plunging",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "c4_conduct": {
+          "slot": "skill",
+          "params": {},
+          "literal": {
+            "atk": 1.25
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": "Stellar-Conduct",
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 4
+        },
+        "c4_swirl": {
+          "slot": "skill",
+          "params": {},
+          "literal": {
+            "atk": 1.875
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": "Stellar-Swirl",
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 4
+        },
+        "c6_beam": {
+          "slot": "auto",
+          "params": {},
+          "literal": {
+            "atk": 1
+          },
+          "kind": "other",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 6
+        },
+        "c6_conduct": {
+          "slot": "auto",
+          "params": {},
+          "literal": {
+            "atk": 0.8
+          },
+          "kind": "other",
+          "element": "Cryo",
+          "special": "Stellar-Conduct",
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 6
+        },
+        "c6_swirl": {
+          "slot": "auto",
+          "params": {},
+          "literal": {
+            "atk": 1.2
+          },
+          "kind": "other",
+          "element": "Cryo",
+          "special": "Stellar-Swirl",
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 6
+        }
+      },
+      "source": "https://library.keqingmains.com/characters/cryo/sandrone",
+      "timing_status": "Confirmed contact input required; automatic full-kit timings not established.",
+      "open_requirements": [
+        "Verified continuous Decoding gain/decay/repair rates, beam cadence and all gauge/ICD bindings.",
+        "Automatically scheduled C4/C6 hits, independent C2/C6 category interactions and full rotations."
+      ]
+    },
+    "Odette": {
+      "element": "Cryo",
+      "skill_cd": 12,
+      "burst_cd": 6,
+      "burst_cost": 7,
+      "attacks": {
+        "skill": {
+          "slot": "skill",
+          "params": {
+            "atk": 1
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": null
+        },
+        "coda_dot": {
+          "slot": "skill",
+          "params": {
+            "atk": 2
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "coda"
+        },
+        "coda_final": {
+          "slot": "skill",
+          "params": {
+            "atk": 3
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "coda"
+        },
+        "plume": {
+          "slot": "skill",
+          "params": {
+            "atk": 5
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "double"
+        },
+        "wing": {
+          "slot": "skill",
+          "params": {
+            "atk": 8
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": "double"
+        },
+        "burst_slash": {
+          "slot": "burst",
+          "params": {
+            "atk": 1
+          },
+          "kind": "burst",
+          "element": "Cryo",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": "burst",
+          "icd_group": "burst"
+        },
+        "burst_final": {
+          "slot": "burst",
+          "params": {
+            "atk": 2
+          },
+          "kind": "burst",
+          "element": "Cryo",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": "burst",
+          "icd_group": "burst"
+        },
+        "normal1": {
+          "slot": "auto",
+          "params": {
+            "atk": 1
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal2": {
+          "slot": "auto",
+          "params": {
+            "atk": 2
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal3": {
+          "slot": "auto",
+          "params": {
+            "atk": 3
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal4": {
+          "slot": "auto",
+          "params": {
+            "atk": 5
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "normal5": {
+          "slot": "auto",
+          "params": {
+            "atk": 6
+          },
+          "kind": "normal",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "charged": {
+          "slot": "auto",
+          "params": {
+            "atk": 7
+          },
+          "kind": "charged",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_collision": {
+          "slot": "auto",
+          "params": {
+            "atk": 9
+          },
+          "kind": "plunging",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_low": {
+          "slot": "auto",
+          "params": {
+            "atk": 10
+          },
+          "kind": "plunging",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_high": {
+          "slot": "auto",
+          "params": {
+            "atk": 11
+          },
+          "kind": "plunging",
+          "element": "Physical",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "c4_conduct": {
+          "slot": "skill",
+          "params": {},
+          "literal": {
+            "atk": 0.66
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": "Stellar-Conduct",
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 4
+        },
+        "c4_swirl": {
+          "slot": "skill",
+          "params": {},
+          "literal": {
+            "atk": 0.99
+          },
+          "kind": "skill",
+          "element": "Cryo",
+          "special": "Stellar-Swirl",
+          "gauge": null,
+          "icd": null,
+          "requires": "extra",
+          "constellation": 4
+        }
+      },
+      "source": "https://library.keqingmains.com/characters/cryo/odette",
+      "timing_status": "Confirmed contact input required; automatic full-kit timings not established.",
+      "open_requirements": [
+        "Full summon/duet contact schedules, particles and application streams.",
+        "Complete upgraded-double special hits, C4 scheduling and cross-system/target interactions."
+      ]
+    },
+    "YaeMiko": {
+      "element": "Electro",
+      "skill_cd": 6,
+      "burst_cd": 3,
+      "burst_cost": 4,
+      "attacks": {
+        "burst": {
+          "slot": "burst",
+          "params": {
+            "atk": 1
+          },
+          "kind": "burst",
+          "element": "Electro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "burst"
+        },
+        "thunderbolt": {
+          "slot": "burst",
+          "params": {
+            "atk": 2
+          },
+          "kind": "burst",
+          "element": "Electro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": "thunderbolt"
+        },
+        "sakura": {
+          "slot": "skill",
+          "params": {
+            "atk": 1
+          },
+          "kind": "skill",
+          "element": "Electro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": "sakura"
+        },
+        "normal1": {
+          "slot": "auto",
+          "params": {
+            "atk": 1
+          },
+          "kind": "normal",
+          "element": "Electro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "normal2": {
+          "slot": "auto",
+          "params": {
+            "atk": 2
+          },
+          "kind": "normal",
+          "element": "Electro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "normal3": {
+          "slot": "auto",
+          "params": {
+            "atk": 3
+          },
+          "kind": "normal",
+          "element": "Electro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            3,
+            2.5
+          ],
+          "requires": null
+        },
+        "charged": {
+          "slot": "auto",
+          "params": {
+            "atk": 4
+          },
+          "kind": "charged",
+          "element": "Electro",
+          "special": null,
+          "gauge": 1,
+          "icd": [
+            1,
+            0
+          ],
+          "requires": null
+        },
+        "plunge_collision": {
+          "slot": "auto",
+          "params": {
+            "atk": 6
+          },
+          "kind": "plunging",
+          "element": "Electro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_low": {
+          "slot": "auto",
+          "params": {
+            "atk": 7
+          },
+          "kind": "plunging",
+          "element": "Electro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        },
+        "plunge_high": {
+          "slot": "auto",
+          "params": {
+            "atk": 8
+          },
+          "kind": "plunging",
+          "element": "Electro",
+          "special": null,
+          "gauge": null,
+          "icd": null,
+          "requires": null
+        }
+      },
+      "source": "https://library.keqingmains.com/characters/electro/yae-miko",
+      "timing_status": "Confirmed contact input required; automatic full-kit timings not established.",
+      "open_requirements": [
+        "Automatic placement geometry, turret cadence/particles and animation locking.",
+        "Current Witch/Revelation/Stellar variant reconciliation and every item/passive interaction."
+      ]
+    }
+  },
+  "limitations": [
+    "Attack timings/geometry must be confirmed contacts. Missing gauge/ICD/snapshot research remains unknown.",
+    "This registry binds known parameters, not full-kit combat certification.",
+    "Special damage uses the independent KQM pipeline, never the excluded source port."
+  ],
+  "runtime_sources": {
+    "gcsim_commit": "4eda9fc5f818d7a742f2a967f38fbbde6db84303",
+    "usage": "Mechanical reference inspection only; no AGPL implementation code copied. Contact inputs avoid claiming frame-accurate source schedules.",
+    "verdant_dew_discrepancy": "KQM nominal 2.5s differs from current gcsim 146-frame refill / 149-frame window; overlap/acceleration remain unaccepted."
+  }
+}

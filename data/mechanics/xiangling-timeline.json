@@ -1,0 +1,98 @@
+{
+  "version": "xiangling-timeline-v1",
+  "reviewed_on": "2026-10-16",
+  "game_version": null,
+  "sources": [
+    "https://library.keqingmains.com/characters/pyro/xiangling",
+    "https://keqingmains.com/xiangling/",
+    "https://library.keqingmains.com/combat-mechanics/snapshot-and-dynamic",
+    "https://raw.githubusercontent.com/genshinsim/gcsim/main/internal/characters/xiangling/burst.go",
+    "https://raw.githubusercontent.com/genshinsim/gcsim/main/internal/characters/xiangling/guoba.go"
+  ],
+  "fps": 60,
+  "normal_hitmarks": [
+    [
+      12
+    ],
+    [
+      8
+    ],
+    [
+      11,
+      18
+    ],
+    [
+      5,
+      15,
+      24,
+      29
+    ],
+    [
+      21
+    ]
+  ],
+  "normal_recovery": [
+    26,
+    22,
+    37,
+    54,
+    80
+  ],
+  "charged_hitmark": 24,
+  "charged_recovery": 71,
+  "skill_hitmarks": [
+    126,
+    226,
+    326,
+    426
+  ],
+  "skill_cooldown": 720,
+  "skill_snapshot": 0,
+  "burst_swings": [
+    18,
+    33,
+    56
+  ],
+  "burst_snapshot": 46,
+  "snapshot_uncertainty_note": "KQM reports approximately 46 frames; contact timings and hitlag are supplied/reference assumptions, not exact geometry simulation.",
+  "burst_cooldown": 1200,
+  "burst_energy_frame": 24,
+  "burst_duration": [
+    600,
+    840
+  ],
+  "burst_cost": 80,
+  "reference_spin_first": 56,
+  "reference_spin_interval": 73,
+  "reference_spin_counts": [
+    8,
+    11
+  ],
+  "same_target_spin_lockout": 36,
+  "c1_shred": 0.15,
+  "c1_duration": 360,
+  "c2_multiplier": 0.75,
+  "c2_delay": 120,
+  "c6_bonus": 0.15,
+  "c6_reference_onset": 56,
+  "pepper_atk": 0.1,
+  "pepper_duration": 600,
+  "a1_range_multiplier": 1.2,
+  "cooking_duplicate_chance": 0.12,
+  "assumptions": [
+    "Reference casts/hits use nominal frames without hitlag or movement.",
+    "Spin hit counts are explicit stationary-reference assumptions; actual contacts depend on motion and targets.",
+    "Confirmed contacts override generated contact assumptions. Particle travel and pepper pickup are never automatic.",
+    "KQM snapshot timing is approximate (46 frames); gcsim uses 56. Boundary-sensitive buffs require observed timing; this preset is not frame-accurate certification.",
+    "Cooldowns begin at the referenced skill frame 13 and burst frame 18. C6 reference onset is frame 56. Guoba expiry is reference frame 451.",
+    "Normal index and plunge contacts are supplied confirmed actions; airborne motion, attack cancels, infusions and stamina recovery are not inferred."
+  ],
+  "skill_cooldown_start": 13,
+  "burst_cooldown_start": 18,
+  "skill_recovery": 39,
+  "burst_recovery": 97,
+  "guoba_expiry": 451,
+  "burst_snapshot_upper": 56,
+  "charged_stamina": 25,
+  "initial_stamina": 240
+}

@@ -1,0 +1,12 @@
+.venv/
+.tmp/
+__pycache__/
+.pytest_cache/
+references/
+data/accounts/
+*.db
+*.db-*
+.env
+logs/
+test-results/
+node_modules/

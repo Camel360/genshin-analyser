@@ -1,0 +1,2357 @@
+{
+  "version": "phase4-advanced-v1",
+  "profiles": {
+    "Bennett": {
+      "key": "Bennett",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "bennett_atk",
+          "name": "Inspiration Field",
+          "kind": "buff",
+          "scope": "active",
+          "formula": "bennett_atk",
+          "trigger": "Burst; inside field; C0 requires HP >70%",
+          "duration": 12,
+          "cooldown": 15,
+          "energy": 60,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [
+            "Off-field dynamic attacks do not receive the active-only bonus. Snapshot attacks may capture it at cast."
+          ],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/pyro/bennett",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "bennett_heal",
+          "name": "Inspiration Field healing",
+          "kind": "heal",
+          "scope": "active",
+          "formula": "bennett_heal",
+          "trigger": "Inside burst field; healing at HP <=70%",
+          "duration": 12,
+          "cooldown": 15,
+          "energy": 60,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/pyro/bennett",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "bennett_c6",
+          "name": "Fire Ventures With Me",
+          "kind": "buff",
+          "scope": "active",
+          "formula": "bennett_c6",
+          "trigger": "Inside field; melee weapon infusion can conflict",
+          "duration": 12,
+          "cooldown": 15,
+          "energy": 60,
+          "min_constellation": 6,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/pyro/bennett",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "bennett_battery",
+          "name": "Pyro particles",
+          "kind": "battery",
+          "scope": "party",
+          "formula": "qualitative",
+          "trigger": "Skill hits; funneling/catching not simulated",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/pyro/bennett",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Passion Overload press",
+          "talent": "skill",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Fantastic Voyage cast",
+          "talent": "burst",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "burst",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Burst cast",
+          "ability": "Fantastic Voyage",
+          "group": "burst",
+          "gauge": 2,
+          "hits": 1,
+          "duration": 0,
+          "icd_hits": 1,
+          "icd_seconds": 0,
+          "trigger": "ability hits",
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/pyro/bennett",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/pyro/bennett",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated."
+      ]
+    },
+    "Zhongli": {
+      "key": "Zhongli",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "zhongli_shield",
+          "name": "Jade Shield",
+          "kind": "shield",
+          "scope": "active",
+          "formula": "zhongli_shield",
+          "trigger": "Hold skill; assumes shield survives",
+          "duration": 20,
+          "cooldown": 12,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/geo/zhongli",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "zhongli_shred",
+          "name": "Jade Shield resistance reduction",
+          "kind": "debuff",
+          "scope": "enemy",
+          "formula": "zhongli_shred",
+          "trigger": "Shield intact; opponent within nearby AoE",
+          "duration": 20,
+          "cooldown": 12,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/geo/zhongli",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "zhongli_ir",
+          "name": "Shield interruption protection",
+          "kind": "interruption",
+          "scope": "active",
+          "formula": "qualitative",
+          "trigger": "Shield intact",
+          "duration": 20,
+          "cooldown": 12,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/geo/zhongli",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "zhongli_a4",
+          "name": "Dominance of Earth",
+          "kind": "passive",
+          "scope": "caster",
+          "formula": "zhongli_a4",
+          "trigger": "Meteor adds 33% Max HP",
+          "duration": null,
+          "min_constellation": 0,
+          "min_ascension": 4,
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/geo/zhongli",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Planet Befall",
+          "talent": "burst",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "burst",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/geo/zhongli",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "Meteor A4 HP addition included; no petrification credit against bosses."
+      ]
+    },
+    "Xingqiu": {
+      "key": "Xingqiu",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "xingqiu_dr",
+          "name": "Rain Sword damage reduction",
+          "kind": "mitigation",
+          "scope": "active",
+          "formula": "xingqiu_dr",
+          "trigger": "Rain Swords active; excludes Burgeon self-damage",
+          "duration": 15,
+          "cooldown": 20,
+          "energy": 80,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/hydro/xingqiu",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "xingqiu_ir",
+          "name": "Rain Sword interruption resistance",
+          "kind": "interruption",
+          "scope": "active",
+          "formula": "qualitative",
+          "trigger": "Rain Swords active",
+          "duration": 15,
+          "cooldown": 20,
+          "energy": 80,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/hydro/xingqiu",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "xingqiu_c2",
+          "name": "Hydro resistance reduction",
+          "kind": "debuff",
+          "scope": "enemy",
+          "formula": "xingqiu_c2",
+          "trigger": "Sword rain hits",
+          "duration": 4,
+          "cooldown": 20,
+          "energy": 80,
+          "min_constellation": 2,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/hydro/xingqiu",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Fatal Rainscreen",
+          "talent": "skill",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Fatal Rainscreen second strike",
+          "talent": "skill",
+          "params": {
+            "atk": "param2"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Raincutter sword rain",
+          "talent": "burst",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "burst",
+          "count": 25,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": true,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Sword rain",
+          "ability": "Raincutter",
+          "group": "sword_rain",
+          "gauge": 1,
+          "hits": 25,
+          "duration": 10,
+          "icd_hits": 3,
+          "icd_seconds": 2.5,
+          "trigger": "normal attacks",
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/hydro/xingqiu",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/hydro/xingqiu",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "C2/C6 rain sequence and duration supported; orbital contact application and small sword-break healing omitted."
+      ]
+    },
+    "Xiangling": {
+      "key": "Xiangling",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "xiangling_battery",
+          "name": "Guoba particles",
+          "kind": "battery",
+          "scope": "party",
+          "formula": "qualitative",
+          "trigger": "Guoba hits and particles collected; kill/funneling not simulated",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/pyro/xiangling",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Guoba flames",
+          "talent": "skill",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "skill",
+          "count": 4,
+          "snapshot": true,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Pyronado",
+          "talent": "burst",
+          "params": {
+            "atk": "param4"
+          },
+          "kind": "burst",
+          "count": 8,
+          "snapshot": true,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Pyronado",
+          "ability": "Pyronado",
+          "group": "pyronado",
+          "gauge": 1,
+          "hits": 8,
+          "duration": 10,
+          "icd_hits": 1,
+          "icd_seconds": 0,
+          "trigger": "ability hits",
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/pyro/xiangling",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/pyro/xiangling",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "C4 increases assumed Pyronado hits from 8 to 11; actual hit count depends on positioning. Initial swings/C1 shred/C6 bonus omitted."
+      ]
+    },
+    "Fischl": {
+      "key": "Fischl",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "fischl_battery",
+          "name": "Oz Electro particles",
+          "kind": "battery",
+          "scope": "party",
+          "formula": "qualitative",
+          "trigger": "Oz hits; random particle generation not simulated",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/electro/fischl",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Oz bolts",
+          "talent": "skill",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "skill",
+          "count": 10,
+          "snapshot": true,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Oz summon",
+          "talent": "skill",
+          "params": {
+            "atk": "param2"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": true,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Oz bolts",
+          "ability": "Nightrider",
+          "group": "oz",
+          "gauge": 1,
+          "hits": 10,
+          "duration": 10,
+          "icd_hits": 4,
+          "icd_seconds": 5,
+          "trigger": "ability hits",
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/electro/fischl",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/electro/fischl",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "C6 30% ATK coordinated damage and +2s supported; shared Oz/C6 ICD modeled. A4 reaction proc/Hexerei effects omitted."
+      ]
+    },
+    "Barbara": {
+      "key": "Barbara",
+      "field": "flex",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "barbara_heal",
+          "name": "Shining Miracle",
+          "kind": "heal",
+          "scope": "party",
+          "formula": "barbara_heal",
+          "trigger": "Burst; external healing restrictions apply",
+          "duration": 0,
+          "cooldown": 20,
+          "energy": 80,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/hydro/barbara",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "barbara_loop",
+          "name": "Melody Loop healing",
+          "kind": "heal",
+          "scope": "active",
+          "formula": "barbara_loop",
+          "trigger": "Skill; close range; active character periodic healing",
+          "duration": 15,
+          "cooldown": 32,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/hydro/barbara",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [],
+      "applications": [
+        {
+          "id": "Melody Loop contact",
+          "ability": "Let the Show Begin",
+          "group": "contact",
+          "gauge": 1,
+          "hits": null,
+          "duration": 15,
+          "icd_hits": null,
+          "icd_seconds": null,
+          "trigger": "enemy contact",
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/hydro/barbara",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/hydro/barbara",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "Contact application rate is unknown; no invented Hydro cadence. Self-Wet can cause freezes; C6 resurrection excluded."
+      ]
+    },
+    "Diona": {
+      "key": "Diona",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "diona_shield",
+          "name": "Icy Paws hold shield",
+          "kind": "shield",
+          "scope": "active",
+          "formula": "diona_shield",
+          "trigger": "Five paws hit; hold skill; non-Cryo absorption",
+          "duration": 12,
+          "cooldown": 15,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/cryo/diona",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "diona_heal",
+          "name": "Signature Mix healing",
+          "kind": "heal",
+          "scope": "active",
+          "formula": "diona_heal",
+          "trigger": "Inside field; six healing ticks assumed",
+          "duration": 12,
+          "cooldown": 20,
+          "energy": 80,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/cryo/diona",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "diona_em",
+          "name": "Signature Mix C6",
+          "kind": "buff",
+          "scope": "active",
+          "formula": "diona_em",
+          "trigger": "Inside field with HP >50%",
+          "duration": 12,
+          "cooldown": 20,
+          "energy": 80,
+          "min_constellation": 6,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/cryo/diona",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "diona_battery",
+          "name": "Cryo particles",
+          "kind": "battery",
+          "scope": "party",
+          "formula": "qualitative",
+          "trigger": "Paws hit; funneling/catching not simulated",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/cryo/diona",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [],
+      "applications": [
+        {
+          "id": "Signature Mix field",
+          "ability": "Signature Mix",
+          "group": "field",
+          "gauge": 1,
+          "hits": 6,
+          "duration": 12,
+          "icd_hits": 3,
+          "icd_seconds": 2.5,
+          "trigger": "ability hits",
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/cryo/diona",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/cryo/diona",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated."
+      ]
+    },
+    "Sucrose": {
+      "key": "Sucrose",
+      "field": "flex",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "sucrose_a1",
+          "name": "Catalyst Conversion",
+          "kind": "buff",
+          "scope": "matching_element",
+          "formula": "sucrose_a1",
+          "trigger": "Swirl an available element; excludes self",
+          "duration": 8,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 1,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/anemo/sucrose",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "sucrose_a4",
+          "name": "Mollis Favonius",
+          "kind": "buff",
+          "scope": "party_others",
+          "formula": "sucrose_a4",
+          "trigger": "Skill or burst hits",
+          "duration": 8,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 4,
+          "snapshot": "snapshot",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/anemo/sucrose",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "sucrose_c6",
+          "name": "Chaotic Entropy",
+          "kind": "buff",
+          "scope": "party",
+          "formula": "sucrose_c6",
+          "trigger": "Burst absorbs the selected Swirl element",
+          "duration": 8,
+          "cooldown": 20,
+          "energy": 80,
+          "min_constellation": 6,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/anemo/sucrose",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "sucrose_cc",
+          "name": "Small wind spirit",
+          "kind": "control",
+          "scope": "enemy",
+          "formula": "qualitative",
+          "trigger": "Enemy susceptible to crowd control",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/anemo/sucrose",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Skill",
+          "talent": "skill",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Burst Anemo ticks",
+          "talent": "burst",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "burst",
+          "count": 3,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Skill",
+          "ability": "Skill",
+          "group": "skill",
+          "gauge": 1,
+          "hits": 1,
+          "duration": 0,
+          "icd_hits": 1,
+          "icd_seconds": 0,
+          "trigger": "ability hits",
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/anemo/sucrose",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/anemo/sucrose",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "Swirl/absorbed damage and C1 additional skill casts/Hexerei effects omitted. No assumption that both core elements are Swirled."
+      ]
+    },
+    "KaedeharaKazuha": {
+      "key": "KaedeharaKazuha",
+      "field": "flex",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "kazuha_a4",
+          "name": "Poetics of Fuubutsu",
+          "kind": "buff",
+          "scope": "party",
+          "formula": "kazuha_a4",
+          "trigger": "Swirl selected available element; all party members can deal matching damage",
+          "duration": 8,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 4,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://keqingmains.com/kazuha/",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "kazuha_c2",
+          "name": "Yamaarashi Tailwind",
+          "kind": "buff",
+          "scope": "active",
+          "formula": "kazuha_c2",
+          "trigger": "Inside burst field; caster also gains EM",
+          "duration": 8,
+          "cooldown": 15,
+          "energy": 60,
+          "min_constellation": 2,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://keqingmains.com/kazuha/",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "kazuha_cc",
+          "name": "Chihayaburu grouping",
+          "kind": "control",
+          "scope": "enemy",
+          "formula": "qualitative",
+          "trigger": "Enemy susceptible to pull",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://keqingmains.com/kazuha/",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Chihayaburu press",
+          "talent": "skill",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Kazuha Slash cast",
+          "talent": "burst",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "burst",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Kazuha Slash Anemo ticks",
+          "talent": "burst",
+          "params": {
+            "atk": "param2"
+          },
+          "kind": "burst",
+          "count": 4,
+          "snapshot": true,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Skill",
+          "ability": "Chihayaburu",
+          "group": "skill",
+          "gauge": 1,
+          "hits": 1,
+          "duration": 0,
+          "icd_hits": 1,
+          "icd_seconds": 0,
+          "trigger": "ability hits",
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://keqingmains.com/kazuha/",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://keqingmains.com/kazuha/",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "C2 own EM included for A4; C6 on-field package, plunge, absorbed/Swirl damage and double-Swirl setups omitted."
+      ]
+    },
+    "Nahida": {
+      "key": "Nahida",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "nahida_em",
+          "name": "Compassion Illuminated",
+          "kind": "buff",
+          "scope": "active",
+          "formula": "nahida_em",
+          "trigger": "Inside Shrine of Maya; highest party EM; capped at 250",
+          "duration": 15,
+          "cooldown": 13.5,
+          "energy": 50,
+          "min_constellation": 0,
+          "min_ascension": 1,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/dendro/nahida",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "nahida_c2",
+          "name": "The Root of All Fullness",
+          "kind": "debuff",
+          "scope": "enemy",
+          "formula": "nahida_c2",
+          "trigger": "Marked enemy; Quicken assumed only with Electro teammate",
+          "duration": 8,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 2,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/dendro/nahida",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "nahida_a4",
+          "name": "Awakening Elucidated",
+          "kind": "passive",
+          "scope": "caster",
+          "formula": "nahida_a4",
+          "trigger": "Tri-Karma: EM above 200 grants up to 80% DMG and 24% CRIT Rate",
+          "duration": null,
+          "min_constellation": 0,
+          "min_ascension": 4,
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/dendro/nahida",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Tri-Karma Purification",
+          "talent": "skill",
+          "params": {
+            "atk": "param3",
+            "em": "param4"
+          },
+          "kind": "skill",
+          "count": 8,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": true
+        }
+      ],
+      "applications": [
+        {
+          "id": "Tri-Karma Purification",
+          "ability": "All Schemes to Know",
+          "group": "karma",
+          "gauge": 1.5,
+          "hits": 8,
+          "duration": 20,
+          "icd_hits": 1,
+          "icd_seconds": 1,
+          "trigger": "reactions",
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/dendro/nahida",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/dendro/nahida",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "A4 Tri-Karma EM bonuses included dynamically. Burst elemental modifiers, A1 recursive EM and C2 Bloom crit remain excluded."
+      ]
+    },
+    "RaidenShogun": {
+      "key": "RaidenShogun",
+      "field": "on",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "raiden_burst_bonus",
+          "name": "Eye of Stormy Judgment",
+          "kind": "buff",
+          "scope": "party",
+          "formula": "raiden_burst_bonus",
+          "trigger": "Burst damage only; per teammate burst energy cost",
+          "duration": 25,
+          "cooldown": 10,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/raiden/",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "raiden_energy",
+          "name": "Musou Isshin restoration",
+          "kind": "battery",
+          "scope": "party",
+          "formula": "qualitative",
+          "trigger": "Burst normals land; exact team ER requirements not solved",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/raiden/",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Musou no Hitotachi",
+          "talent": "burst",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "burst",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": true,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Musou Isshin first hit sample",
+          "talent": "burst",
+          "params": {
+            "atk": "param5"
+          },
+          "kind": "burst",
+          "count": 10,
+          "snapshot": false,
+          "needs_driver": true,
+          "needs_normals": false,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/raiden/",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "C2 60% DEF ignore and A4 ER conversion supported; resolve, other combo hits/C6 cooldown effects omitted."
+      ]
+    },
+    "Neuvillette": {
+      "key": "Neuvillette",
+      "field": "on",
+      "normal_driver": false,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "neuvillette_c1",
+          "name": "Venerable Institution",
+          "kind": "interruption",
+          "scope": "caster",
+          "formula": "qualitative",
+          "trigger": "Charged attack; self only",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 1,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/hydro/neuvillette",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "neuv_conditions",
+          "name": "Draconic Glories / HP bonus",
+          "kind": "passive",
+          "scope": "caster",
+          "formula": "neuv_conditions",
+          "trigger": "User-confirmed reaction stacks and fixed reference HP; C1/C2 applied",
+          "duration": null,
+          "min_constellation": 0,
+          "min_ascension": 1,
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/hydro/neuvillette",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Equitable Judgment ticks",
+          "talent": "auto",
+          "params": {
+            "hp": "param5"
+          },
+          "kind": "charged",
+          "count": 24,
+          "snapshot": false,
+          "needs_driver": true,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Raging Waterfall",
+          "talent": "skill",
+          "params": {
+            "hp": "param1"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Burst",
+          "talent": "burst",
+          "params": {
+            "hp": "param1"
+          },
+          "kind": "burst",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        },
+        {
+          "id": "Burst waterfalls",
+          "talent": "burst",
+          "params": {
+            "hp": "param2"
+          },
+          "kind": "burst",
+          "count": 2,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [],
+      "talent_bonuses": [
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/hydro/neuvillette",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "Confirmed reaction stacks, C1/C2 and fixed-HP A4 included. Self-drain/healing timeline and C6 extra beams remain excluded."
+      ]
+    },
+    "Arlecchino": {
+      "key": "Arlecchino",
+      "field": "on",
+      "normal_driver": true,
+      "blocks_external_healing": true,
+      "abilities": [
+        {
+          "id": "arlecchino_heal_limit",
+          "name": "The Balemoon Alone May Know",
+          "kind": "restriction",
+          "scope": "caster",
+          "formula": "qualitative",
+          "trigger": "Combat: can only be healed through own burst",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/pyro/arlecchino",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "arlecchino_damage",
+          "name": "Masque of the Red Death attacks",
+          "kind": "damage",
+          "scope": "caster",
+          "formula": "unmodeled",
+          "trigger": "On-field Bond of Life attacks; numeric package not implemented",
+          "duration": null,
+          "cooldown": null,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/pyro/arlecchino",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [],
+      "applications": [],
+      "talent_bonuses": [
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/pyro/arlecchino",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "In-combat external healing is blocked by verified passive. Bond of Life damage model is not implemented; no damage estimate."
+      ]
+    },
+    "Noelle": {
+      "key": "Noelle",
+      "field": "on",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "noelle_shield",
+          "name": "Breastplate",
+          "kind": "shield",
+          "scope": "active",
+          "formula": "noelle_shield",
+          "trigger": "Skill cast; 150% all damage absorption",
+          "duration": 12,
+          "cooldown": 24,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/geo/noelle",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "noelle_heal",
+          "name": "Breastplate healing",
+          "kind": "heal",
+          "scope": "party",
+          "formula": "noelle_heal",
+          "trigger": "Noelle normal/charged attacks while shield active; C1 guarantees triggers with burst active",
+          "duration": 12,
+          "cooldown": 24,
+          "energy": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "snapshot": "dynamic",
+          "limitations": [],
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/geo/noelle",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "noelle_conversion",
+          "name": "Sweeping Time",
+          "kind": "passive",
+          "scope": "caster",
+          "formula": "noelle_conversion",
+          "trigger": "On-field normal package; talent DEF conversion plus C6 50% DEF",
+          "duration": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "source": {
+            "name": "KQM + pinned genshin-db",
+            "url": "https://library.keqingmains.com/characters/geo/noelle",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Breastplate cast",
+          "talent": "skill",
+          "params": {
+            "def": "param6"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_driver": false,
+          "needs_normals": false,
+          "needs_reactions": false
+        }
+      ],
+      "applications": [],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM + pinned genshin-db",
+        "url": "https://library.keqingmains.com/characters/geo/noelle",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Limited base-kit model; unlisted passives/constellations and new reaction/Hexerei systems are not calculated.",
+        "Four N1\u2013N4 strings over 12s assumed with burst DEF conversion/C6. C4 shield-break damage and kill duration extensions omitted."
+      ]
+    },
+    "Yelan": {
+      "key": "Yelan",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "yelan_a1",
+          "name": "Turn Control",
+          "kind": "buff",
+          "scope": "caster",
+          "formula": "yelan_hp",
+          "trigger": "Party elemental diversity; additive HP%",
+          "duration": null,
+          "min_constellation": 0,
+          "min_ascension": 1,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/hydro/yelan",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "yelan_a4",
+          "name": "Adapt With Ease",
+          "kind": "buff",
+          "scope": "active",
+          "formula": "yelan_ramp",
+          "trigger": "Burst active: 1% +3.5% per second, cap 50%; cannot snapshot",
+          "duration": 15,
+          "min_constellation": 0,
+          "min_ascension": 4,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/hydro/yelan",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "yelan_c4",
+          "name": "Bait-and-Switch",
+          "kind": "buff",
+          "scope": "party",
+          "formula": "yelan_c4",
+          "trigger": "One Lifeline hits the single modeled enemy: one 10% HP stack",
+          "duration": 25,
+          "min_constellation": 4,
+          "min_ascension": 0,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/hydro/yelan",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Lingering Lifeline",
+          "talent": "skill",
+          "params": {
+            "hp": "param1"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_normals": false,
+          "needs_driver": false
+        },
+        {
+          "id": "Depth-Clarion cast",
+          "talent": "burst",
+          "params": {
+            "hp": "param1"
+          },
+          "kind": "burst",
+          "count": 1,
+          "snapshot": false,
+          "needs_normals": false,
+          "needs_driver": false
+        },
+        {
+          "id": "Exquisite Throw",
+          "talent": "burst",
+          "params": {
+            "hp": "param2"
+          },
+          "kind": "burst",
+          "count": 36,
+          "snapshot": false,
+          "needs_normals": true,
+          "needs_driver": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Exquisite Throw",
+          "ability": "Exquisite Throw",
+          "group": "dice",
+          "gauge": 1,
+          "hits": 36,
+          "duration": 12,
+          "icd_hits": 3,
+          "icd_seconds": 2,
+          "trigger": "normal attacks",
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/hydro/yelan",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM researched mechanics + pinned talent coefficients",
+        "url": "https://library.keqingmains.com/characters/hydro/yelan",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Partial researched package; unlisted constellations, newer combat systems and energy sustainability remain unsupported.",
+        "12 three-arrow waves assumed. C1 second skill, C2 extra arrows and C4 single-target HP stack supported. C6 special Breakthrough package omitted."
+      ]
+    },
+    "KukiShinobu": {
+      "key": "KukiShinobu",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "kuki_heal",
+          "name": "Grass Ring healing",
+          "kind": "heal",
+          "scope": "active",
+          "formula": "kuki_heal",
+          "trigger": "Ring ticks every 1.5s; C2 extends 12s to 15s",
+          "duration": 12,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/electro/kuki-shinobu",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "kuki_a4",
+          "name": "Heart's Repose",
+          "kind": "passive",
+          "scope": "caster",
+          "formula": "kuki_a4",
+          "trigger": "Skill damage +25% EM; healing +75% EM",
+          "duration": null,
+          "min_constellation": 0,
+          "min_ascension": 4,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/electro/kuki-shinobu",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "kuki_a1",
+          "name": "Breaking Free",
+          "kind": "passive",
+          "scope": "caster",
+          "formula": "kuki_a1",
+          "trigger": "HP <=50% grants 15% healing bonus",
+          "duration": null,
+          "min_constellation": 0,
+          "min_ascension": 1,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/electro/kuki-shinobu",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Sanctifying Ring cast",
+          "talent": "skill",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_normals": false,
+          "needs_driver": false
+        },
+        {
+          "id": "Grass Ring ticks",
+          "talent": "skill",
+          "params": {
+            "atk": "param4"
+          },
+          "kind": "skill",
+          "count": 8,
+          "snapshot": false,
+          "needs_normals": false,
+          "needs_driver": false
+        },
+        {
+          "id": "Gyoei burst ticks",
+          "talent": "burst",
+          "params": {
+            "hp": "param1"
+          },
+          "kind": "burst",
+          "count": 7,
+          "snapshot": true,
+          "needs_normals": false,
+          "needs_driver": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Ring cast and ticks",
+          "ability": "Ring cast and ticks",
+          "group": "ring",
+          "gauge": 1,
+          "hits": 9,
+          "duration": 12,
+          "icd_hits": 3,
+          "icd_seconds": 2.5,
+          "trigger": "ability hits",
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/electro/kuki-shinobu",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM researched mechanics + pinned talent coefficients",
+        "url": "https://library.keqingmains.com/characters/electro/kuki-shinobu",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Partial researched package; unlisted constellations, newer combat systems and energy sustainability remain unsupported.",
+        "C2 tick count and C4 9.7% HP marks included with normal-hit triggers; C6 lethal-damage protection/low-HP EM excluded. Low-HP burst assumes 12 ticks; FPS can alter it. Hyperbloom ownership is only a conditional reference."
+      ]
+    },
+    "Beidou": {
+      "key": "Beidou",
+      "field": "off",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "beidou_dr",
+          "name": "Thunderbeast mitigation",
+          "kind": "mitigation",
+          "scope": "active",
+          "formula": "beidou_dr",
+          "trigger": "Burst active; normal/charged HIT trigger required for discharges",
+          "duration": 15,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/electro/beidou",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "beidou_c1",
+          "name": "Sea Beast shield",
+          "kind": "shield",
+          "scope": "active",
+          "formula": "beidou_shield",
+          "trigger": "Burst cast; 16% HP, neutral-damage absorption",
+          "duration": 15,
+          "min_constellation": 1,
+          "min_ascension": 0,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/electro/beidou",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "beidou_c6",
+          "name": "Bane of Evil",
+          "kind": "debuff",
+          "scope": "enemy",
+          "formula": "beidou_shred",
+          "trigger": "Within short range while burst active; excludes initial burst hit",
+          "duration": 15,
+          "min_constellation": 6,
+          "min_ascension": 0,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/electro/beidou",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Tidecaller",
+          "talent": "skill",
+          "params": {
+            "atk": "param3"
+          },
+          "kind": "skill",
+          "count": 1,
+          "snapshot": false,
+          "needs_normals": false,
+          "needs_driver": false
+        },
+        {
+          "id": "Stormbreaker cast",
+          "talent": "burst",
+          "params": {
+            "atk": "param1"
+          },
+          "kind": "burst",
+          "count": 1,
+          "snapshot": true,
+          "needs_normals": false,
+          "needs_driver": false
+        },
+        {
+          "id": "Stormbreaker discharges",
+          "talent": "burst",
+          "params": {
+            "atk": "param2"
+          },
+          "kind": "burst",
+          "count": 12,
+          "snapshot": true,
+          "needs_normals": true,
+          "needs_driver": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Stormbreaker discharges",
+          "ability": "Stormbreaker discharges",
+          "group": "discharges",
+          "gauge": 1,
+          "hits": 12,
+          "duration": 12,
+          "icd_hits": 3,
+          "icd_seconds": 2.5,
+          "trigger": "normal attack hits",
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/electro/beidou",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM researched mechanics + pinned talent coefficients",
+        "url": "https://library.keqingmains.com/characters/electro/beidou",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Partial researched package; unlisted constellations, newer combat systems and energy sustainability remain unsupported.",
+        "Single target: no bounce amplification; C2 extra bounces need multiple targets and add no hits here. Raiden burst attacks do not trigger Stormbreaker. Tidecaller counter charges are an explicit assumption. C4 retaliation excluded."
+      ]
+    },
+    "SangonomiyaKokomi": {
+      "key": "SangonomiyaKokomi",
+      "field": "flex",
+      "normal_driver": true,
+      "blocks_external_healing": false,
+      "abilities": [
+        {
+          "id": "kokomi_heal",
+          "name": "Bake-Kurage healing",
+          "kind": "heal",
+          "scope": "active",
+          "formula": "kokomi_heal",
+          "trigger": "Six in-range jellyfish ticks; burst refresh timing not assumed",
+          "duration": 12,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/hydro/sangonomiya-kokomi",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        },
+        {
+          "id": "kokomi_crit",
+          "name": "Flawless Strategy",
+          "kind": "passive",
+          "scope": "caster",
+          "formula": "kokomi_crit",
+          "trigger": "Unconditional +25% healing bonus and -100% CRIT Rate",
+          "duration": null,
+          "min_constellation": 0,
+          "min_ascension": 0,
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/hydro/sangonomiya-kokomi",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "damage": [
+        {
+          "id": "Bake-Kurage ripples",
+          "talent": "skill",
+          "params": {
+            "atk": "param3"
+          },
+          "kind": "skill",
+          "count": 6,
+          "snapshot": true,
+          "needs_normals": false,
+          "needs_driver": false
+        },
+        {
+          "id": "Nereid cast",
+          "talent": "burst",
+          "params": {
+            "hp": "param1"
+          },
+          "kind": "burst",
+          "count": 1,
+          "snapshot": false,
+          "needs_normals": false,
+          "needs_driver": false
+        }
+      ],
+      "applications": [
+        {
+          "id": "Bake-Kurage ripples",
+          "ability": "Bake-Kurage ripples",
+          "group": "jellyfish",
+          "gauge": 1,
+          "hits": 6,
+          "duration": 12,
+          "icd_hits": 1,
+          "icd_seconds": 0,
+          "trigger": "ability hits",
+          "source": {
+            "name": "KQM researched mechanics + pinned talent coefficients",
+            "url": "https://library.keqingmains.com/characters/hydro/sangonomiya-kokomi",
+            "verified_on": "2026-10-12",
+            "game_version": null,
+            "status": "reviewed"
+          }
+        }
+      ],
+      "talent_bonuses": [
+        {
+          "at": 3,
+          "talent": "burst",
+          "amount": 3,
+          "source_path": "c3"
+        },
+        {
+          "at": 5,
+          "talent": "skill",
+          "amount": 3,
+          "source_path": "c5"
+        }
+      ],
+      "source": {
+        "name": "KQM researched mechanics + pinned talent coefficients",
+        "url": "https://library.keqingmains.com/characters/hydro/sangonomiya-kokomi",
+        "verified_on": "2026-10-12",
+        "game_version": null,
+        "status": "reviewed"
+      },
+      "limitations": [
+        "Partial researched package; unlisted constellations, newer combat systems and energy sustainability remain unsupported.",
+        "Off-field six-tick jellyfish package and burst cast. On-field burst HP additions, Song of Pearls, C1 fish and jellyfish refresh are omitted; driver remains a normal-attacking reference."
+      ]
+    }
+  },
+  "discrepancies": [
+    {
+      "ability": "Bennett C6",
+      "description": "Pinned game description restricts the Pyro bonus to melee weapon types; KQM testing documents that the bonus applies to all weapon types. Infusion remains melee-only.",
+      "resolution": "Use researched KQM bonus targeting; infusion conflicts remain unmodeled.",
+      "source": "https://library.keqingmains.com/characters/pyro/bennett"
+    },
+    {
+      "ability": "Reaction coefficients",
+      "description": "Pinned GO formula has older Overloaded/Superconduct coefficients; current KQM research lists 2.75 / 1.5.",
+      "resolution": "Use current researched coefficients; retain only verified pinned level-1\u201390 multiplier data. Levels above 90 remain unknown.",
+      "source": "https://library.keqingmains.com/combat-mechanics/elemental-effects/transformative-reactions"
+    }
+  ],
+  "assumptions": [
+    "20-second single-target reference window, level-90 enemy with 10% resistance.",
+    "Bursts available at the start; enemy stationary, hits land. Energy sustainability is not established.",
+    "Fixed component counts are modeling assumptions, not optimized rotations.",
+    "Direct damage excludes reaction damage, absorption, new reaction systems and unlisted passives.",
+    "Reference HP is a fixed user condition, not a shared damage/healing trajectory.",
+    "Conditional equipment triggers and stacks must be enabled explicitly; no automatic max-stack assumption.",
+    "Gauge pair analysis is an isolated application into an assumed 1U aura, not a full team aura timeline."
+  ]
+}

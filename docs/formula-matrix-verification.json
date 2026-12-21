@@ -1,0 +1,7720 @@
+{
+  "source_commit": "05c370688e1acb500e7eb92e1c737d48150ab595",
+  "synthetic": true,
+  "classification": "Evaluation coverage; semantic correctness and automatic activation unverified",
+  "checks": 22223,
+  "failures": [],
+  "characters": {
+    "Aino": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Albedo": {
+      "evaluation_checks": 259,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Alhaitham": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Aloy": {
+      "evaluation_checks": 133,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Alyosha": {
+      "evaluation_checks": 105,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Amber": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "AratakiItto": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Arlecchino": {
+      "evaluation_checks": 378,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Baizhu": {
+      "evaluation_checks": 119,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Barbara": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Beidou": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Bennett": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Candace": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Charlotte": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Chasca": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Chevreuse": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Chiori": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Chongyun": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Citlali": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Clorinde": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Collei": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Columbina": {
+      "evaluation_checks": 210,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "charged_dewDmg",
+        "skill_lunarchargedDmg",
+        "skill_lunarbloomDmg",
+        "skill_lunarcrystallizeDmg",
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Cyno": {
+      "evaluation_checks": 168,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Dahlia": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Dehya": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Diluc": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Diona": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Dori": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Durin": {
+      "evaluation_checks": 245,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Emilie": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Escoffier": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Eula": {
+      "evaluation_checks": 147,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Faruzan": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Fischl": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Flins": {
+      "evaluation_checks": 84,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "burst_middleLunarDmg",
+        "burst_finalLunarDmg",
+        "burst_thunderDmg",
+        "burst_thunderAddlDmg",
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl",
+        "c2"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Freminet": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Furina": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Gaming": {
+      "evaluation_checks": 105,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Ganyu": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Gorou": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "HuTao": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Iansan": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Illuga": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Ifa": {
+      "evaluation_checks": 245,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Ineffa": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "a1",
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl",
+        "c2",
+        "c6"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Jahoda": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Jean": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Kachina": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "KaedeharaKazuha": {
+      "evaluation_checks": 238,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Kaeya": {
+      "evaluation_checks": 84,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "KamisatoAyaka": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "KamisatoAyato": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Kaveh": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Keqing": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Kinich": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Kirara": {
+      "evaluation_checks": 84,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Klee": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "KujouSara": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "KukiShinobu": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "LanYan": {
+      "evaluation_checks": 84,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Lauma": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "skill_hold2Dmg",
+        "lunarbloom",
+        "c6_dmg1",
+        "c6_dmg2"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Layla": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Linnea": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "skill_hammerDmg",
+        "skill_crushDmg",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Lisa": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Lohen": {
+      "evaluation_checks": 266,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Lynette": {
+      "evaluation_checks": 133,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Lyney": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Mavuika": {
+      "evaluation_checks": 357,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Mika": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Mona": {
+      "evaluation_checks": 154,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Mualani": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Nahida": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Navia": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Nefer": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "skill_shade1Dmg",
+        "skill_shade2Dmg",
+        "skill_shade3Dmg",
+        "lunarbloom",
+        "skill_nefer2Dmg",
+        "c6"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Neuvillette": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Nicole": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Nilou": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Ningguang": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Noelle": {
+      "evaluation_checks": 84,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Odette": {
+      "evaluation_checks": 133,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl",
+        "c1_stellarconduct_dmg",
+        "c4_stellarconduct_dmg"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Ororon": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Prune": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Qiqi": {
+      "evaluation_checks": 161,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "RaidenShogun": {
+      "evaluation_checks": 210,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Razor": {
+      "evaluation_checks": 182,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Rosaria": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Sandrone": {
+      "evaluation_checks": 147,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "SangonomiyaKokomi": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Sayu": {
+      "evaluation_checks": 119,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Sethos": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Shenhe": {
+      "evaluation_checks": 154,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "ShikanoinHeizou": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Sigewinne": {
+      "evaluation_checks": 210,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Skirk": {
+      "evaluation_checks": 147,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Sucrose": {
+      "evaluation_checks": 217,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Tartaglia": {
+      "evaluation_checks": 70,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Thoma": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Tighnari": {
+      "evaluation_checks": 119,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Varesa": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Varka": {
+      "evaluation_checks": 154,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Venti": {
+      "evaluation_checks": 196,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Vesna": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Vodyanitsa": {
+      "evaluation_checks": 210,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Wanderer": {
+      "evaluation_checks": 189,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Wriothesley": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Xiangling": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Xianyun": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Xiao": {
+      "evaluation_checks": 168,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Xilonen": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Xingqiu": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Xinyan": {
+      "evaluation_checks": 126,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "YaeMiko": {
+      "evaluation_checks": 154,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Yanfei": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Yaoyao": {
+      "evaluation_checks": 112,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Yelan": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Yoimiya": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "YumemizukiMizuki": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "YunJin": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Zhongli": {
+      "evaluation_checks": 98,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "Zibai": {
+      "evaluation_checks": 140,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "skill_stride2Dmg",
+        "skill_shift4GleamDmg",
+        "burst_skill2Dmg",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "TravelerAnemo": {
+      "evaluation_checks": 224,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "TravelerGeo": {
+      "evaluation_checks": 168,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "TravelerElectro": {
+      "evaluation_checks": 168,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "TravelerDendro": {
+      "evaluation_checks": 196,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "TravelerHydro": {
+      "evaluation_checks": 217,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom",
+        "lunarcrystallize"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "TravelerPyro": {
+      "evaluation_checks": 196,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarbloom"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    },
+    "TravelerCryo": {
+      "evaluation_checks": 217,
+      "constellations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "base_talent_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported_formulas": [
+        "lunarcharged",
+        "lunarbloom",
+        "lunarcrystallize",
+        "stellarconduct",
+        "stellarswirl"
+      ],
+      "independent_combat_validation": "outstanding",
+      "automatic_ranking_coverage": "partial reference profiles only"
+    }
+  },
+  "weapons": {
+    "Absolution": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AmenomaKageuchi": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AquilaFavonia": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AthameArtis": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Azurelight": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BeyondTheChrysalis": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BlackcliffLongsword": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CalamityOfEshu": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CinnabarSpindle": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CoolSteel": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DarkIronSword": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DullBlade": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Emberwell": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ExaiphanesBlade": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FavoniusSword": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FesteringDesire": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FilletBlade": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FinaleOfTheDeep": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FleuveCendreFerryman": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FluteOfEzpitzal": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FreedomSworn": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HaranGeppakuFutsu": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HarbingerOfDawn": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HereticsMoltenBlade": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "IronSting": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "KagotsurubeIsshin": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "KeyOfKhajNisut": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LightbearingMoonshard": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LightOfFoliarIncision": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LionsRoar": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MistsplitterReforged": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MoonweaversDawn": {
+      "evaluation_checks": 20,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "NewBough": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PeakPatrolSong": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrimordialJadeCutter": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrototypeRancour": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RoyalLongsword": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SacrificialSword": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SapwoodBlade": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SerenitysCall": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SilverLight": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SilverSword": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SkyriderSword": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SkywardBlade": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SplendorOfTranquilWaters": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SturdyBone": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SummitShaper": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SwordOfDescension": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SwordOfNarzissenkreuz": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheAlleyFlash": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheBlackSword": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheDockhandsAssistant": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheFlute": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ToukabouShigure": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TravelersHandySword": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "UrakuMisugiri": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WhitelakeFrostfeather": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WolfFang": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "XiphosMoonlight": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Akuoumaru": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ATeaspoonOfTranscendence": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AThousandBlazingSuns": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BeaconOfTheReedSea": {
+      "evaluation_checks": 35,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BlackcliffSlasher": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BladeOfAtonement": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BloodtaintedGreatsword": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DebateClub": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EarthShaker": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FangOfTheMountainKing": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FavoniusGreatsword": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FerrousShadow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FlameForgedInsight": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ForestRegalia": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ForgedByTheGoldenMelody": {
+      "evaluation_checks": 45,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FruitfulHook": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "GestOfTheMightyWolf": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "KatsuragikiriNagamasa": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LithicBlade": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LuxuriousSeaLord": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MailedFlower": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MakhairaAquamarine": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MasterKey": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "OldMercsPal": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PortablePowerSaw": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrototypeArchaic": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Rainslasher": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RedhornStonethresher": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RoyalGreatsword": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SacrificialGreatsword": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SerpentSpine": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SkyriderGreatsword": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SkywardPride": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SnowTombedStarsilver": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SongOfBrokenPines": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TalkingStick": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheBell": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheUnforged": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TidalShadow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "UltimateOverlordsMegaMagicSword": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Verdict": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WasterGreatsword": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Whiteblind": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WhiteIronGreatsword": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WolfsGravestone": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BalladOfTheFjords": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BeginnersProtector": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BlackcliffPole": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BlackTassel": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BloodsoakedRuins": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CalamityQueller": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CrescentPike": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CrimsonMoonsSemblance": {
+      "evaluation_checks": 20,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Deathmatch": {
+      "evaluation_checks": 20,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DialoguesOfTheDesertSages": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DisasterAndRemorse": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DragonsBane": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DragonspineSpear": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EngulfingLightning": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FavoniusLance": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FootprintOfTheRainbow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FracturedHalo": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Frostbreath": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Halberd": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "IronPoint": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "KitainCrossSpear": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LithicSpear": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LumidouceElegy": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MissiveWindspear": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Moonpiercer": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MountainBracingBolt": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrimordialJadeWingedSpear": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ProspectorsDrill": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ProspectorsShovel": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrototypeStarglitter": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RightfulReward": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RoyalSpear": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SacrificersStaff": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SkywardSpine": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SongOfTheVigil": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "StaffOfHoma": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "StaffOfTheScarletSands": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SymphonistOfScents": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TamayurateiNoOhanashi": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheCatch": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "VortexVanquisher": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WavebreakersFin": {
+      "evaluation_checks": 175,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WhiteTassel": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AlleyHunter": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AmosBow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AquaSimulacra": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AstralVulturesCrimsonPlumage": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BlackcliffWarbow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BreezeborneRefrain": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ChainBreaker": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Cloudforged": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CompoundBow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CovenantOfFrostAndSnow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ElegyForTheEnd": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EndOfTheLine": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FadingTwilight": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FavoniusWarbow": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FlowerWreathedFeathers": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "GoldenFrostboundOath": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Hamayumi": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HuntersBow": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HuntersPath": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "IbisPiercer": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "JadeVista": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "KingsSquire": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Messenger": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MitternachtsWaltz": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MouunsMoon": {
+      "evaluation_checks": 175,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PolarStar": {
+      "evaluation_checks": 30,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Predator": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrototypeCrescent": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RainbowSerpentsRainBow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RangeGauge": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RavenBow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RecurveBow": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RoyalBow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Rust": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SacrificialBow": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ScionOfTheBlazingSun": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SeasonedHuntersBow": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SequenceOfSolitude": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SharpshootersOath": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SilvershowerHeartstrings": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SkywardHarp": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Slingshot": {
+      "evaluation_checks": 20,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SnareHook": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SongOfStillness": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheDaybreakChronicles": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheFirstGreatMagic": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheStringless": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheViridescentHunt": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ThunderingPulse": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WindblumeOde": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AngelosHeptades": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ApprenticesNotes": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AshGravenDrinkingHorn": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AThousandFloatingDreams": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BalladOfTheBoundlessBlue": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BlackcliffAgate": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BlackmarrowLantern": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CashflowSupervision": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ClashOfKings": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CranesEchoingCall": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DawningFrost": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DodocoTales": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EchoesOfTheHeart": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EmeraldOrb": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EtherlightSpindlelute": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EverlastingMoonglow": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EyeOfPerception": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FavoniusCodex": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FlowingPurity": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Frostbearer": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FruitOfFulfillment": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HakushinRing": {
+      "evaluation_checks": 40,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HymnOfTheMaelstrom": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "JadefallsSplendor": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "KagurasVerity": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LostPrayerToTheSacredWinds": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MagicGuide": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MappaMare": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MemoryOfDust": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "NightweaversLookingGlass": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "NocturnesCurtainCall": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "OathswornEye": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "OtherworldlyStory": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PocketGrimoire": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrototypeAmber": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "QuantumCatalyst": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ReliquaryOfTruth": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RingOfYaxche": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RoyalGrimoire": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SacrificialFragments": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SacrificialJade": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SkywardAtlas": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SolarPearl": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "StarcallersWatch": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SunnyMorningSleepIn": {
+      "evaluation_checks": 35,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SurfsUp": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheWidsith": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ThrillingTalesOfDragonSlayers": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TomeOfTheEternalFlow": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TulaytullahsRemembrance": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TwinNephrite": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "VividNotions": {
+      "evaluation_checks": 25,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WanderingEvenstar": {
+      "evaluation_checks": 5,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WaveridingWhirl": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WineAndSong": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WintersHeavyHeart": {
+      "evaluation_checks": 15,
+      "refinements": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "independent_passive_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    }
+  },
+  "artifacts": {
+    "ADayCarvedFromRisingWinds": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Adventurer": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ArchaicPetra": {
+      "evaluation_checks": 24,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "AubadeOfMorningstarAndMoon": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Berserker": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BlizzardStrayer": {
+      "evaluation_checks": 16,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BloodstainedChivalry": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "BraveHeart": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CelestialGift": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "CrimsonWitchOfFlames": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DeepwoodMemories": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DefendersWill": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DesertPavilionChronicle": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "DisenchantmentInDeepShadow": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EchoesOfAnOffering": {
+      "evaluation_checks": 48,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "EmblemOfSeveredFate": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FinaleOfTheDeepGalleries": {
+      "evaluation_checks": 20,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FlowerOfParadiseLost": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "FragmentOfHarmonicWhimsy": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Gambler": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "GildedDreams": {
+      "evaluation_checks": 52,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "GladiatorsFinale": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "GoldenTroupe": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HeartOfDepth": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HeartOfTheFurnace": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "HuskOfOpulentDreams": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Instructor": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Lavawalker": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LongNightsOath": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "LuckyDog": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MaidenBeloved": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MarechausseeHunter": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "MartialArtist": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "NightOfTheSkysUnveiling": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "NighttimeWhispersInTheEchoingWoods": {
+      "evaluation_checks": 20,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "NoblesseOblige": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "NymphsDream": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ObsidianCodex": {
+      "evaluation_checks": 20,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "OceanHuedClam": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PaleFlame": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrayersForDestiny": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrayersForIllumination": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrayersForWisdom": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "PrayersToSpringtime": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ResolutionOfSojourner": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "RetracingBolide": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ScarletProof": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Scholar": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ScrollOfTheHeroOfCinderCity": {
+      "evaluation_checks": 116,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ShimenawasReminiscence": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SilkenMoonsSerenade": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "SongOfDaysPast": {
+      "evaluation_checks": 68,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TenacityOfTheMillelith": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TheExile": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ThunderingFury": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "Thundersoother": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TinyMiracle": {
+      "evaluation_checks": 36,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "TravelingDoctor": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "UnfinishedReverie": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "VermillionHereafter": {
+      "evaluation_checks": 20,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "ViridescentVenerer": {
+      "evaluation_checks": 36,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "VourukashasGlow": {
+      "evaluation_checks": 12,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    },
+    "WanderersTroupe": {
+      "evaluation_checks": 4,
+      "pieces": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_effect_validation": "outstanding",
+      "automatic_activation": "outstanding"
+    }
+  },
+  "bundle_sha256": "af680aa8667f918d9131777c6668c09bdbfaa5330e732567f87870a109c84c31",
+  "bundle_integrity_checked_after_run": true
+}

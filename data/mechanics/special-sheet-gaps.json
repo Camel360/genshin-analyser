@@ -1,0 +1,20 @@
+{
+  "note": "The pinned Pando port routes these direct special-reaction hits through ordinary talent damage. Keep them unavailable in that port; the independent KQM calculator requires confirmed scaling/modifiers instead. Scope is source-sheet IDs, not invented game abilities.",
+  "source_commit": "05c370688e1acb500e7eb92e1c737d48150ab595",
+  "formulas": {
+    "Columbina": ["charged_dewDmg", "skill_lunarchargedDmg", "skill_lunarbloomDmg", "skill_lunarcrystallizeDmg"],
+    "Flins": ["burst_middleLunarDmg", "burst_finalLunarDmg", "burst_thunderDmg", "burst_thunderAddlDmg", "c2"],
+    "Ineffa": ["a1", "c2", "c6"],
+    "Linnea": ["skill_hammerDmg", "skill_crushDmg"],
+    "Lauma": ["skill_hold2Dmg", "c6_dmg1", "c6_dmg2"],
+    "Nefer": ["skill_shade1Dmg", "skill_shade2Dmg", "skill_shade3Dmg", "c6"],
+    "Zibai": ["skill_stride2Dmg", "skill_shift4GleamDmg", "burst_skill2Dmg"],
+    "Qiqi": ["burst_stellar"],
+    "YaeMiko": ["a1_stellar", "lock_stellar"],
+    "Cyno": ["a1_bolt_stellar"],
+    "Odette": ["c1_stellarconduct_dmg", "c1_stellarswirl_dmg", "c4_stellarconduct_dmg", "c4_stellarswirl_dmg"],
+    "Sandrone": ["charged_beamStellarDmg", "charged_beamSsDmg", "skill_prismStellarDmg", "skill_prismSsDmg", "burst_rayStellarDmg", "burst_raySsDmg", "c4", "c4_ssDmg"],
+    "TravelerCryo": ["burst_javelinStellarconductDmg", "burst_javelinStellarswirlDmg", "lockedPassive_stellarconductDmg1", "lockedPassive_stellarconductDmg2", "lockedPassive_stellarswirlDmg1", "lockedPassive_stellarswirlDmg2"],
+    "YumemizukiMizuki": ["skill_contSsDmg", "c1_ssDmg"]
+  }
+}
