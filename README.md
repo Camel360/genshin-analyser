@@ -2,6 +2,8 @@
 
 A local fourth-slot team companion. **Roadmap refinement:** import your GOOD inventory, choose three owned characters, and compare account-aware fourth-slot estimates across four goals. Twenty partial researched profiles support numeric calculations; unsupported candidates remain unranked.
 
+[Test results and verification steps](TESTING.md)
+
 Start with the synthetic roster before importing personal data. Review the
 [security and risk register](SECURITY.md) for retention, deletion and optional
 cloud processing. [Data sources](DATA_SOURCES.md) records upstream licences
