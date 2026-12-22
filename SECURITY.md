@@ -41,12 +41,12 @@ Run the following there from the project root.
 pre-commit install
 pre-commit run --all-files
 pip-audit --disable-pip --no-deps -r requirements-lock.txt
-bandit -r -lll -x ./tests,./.venv,./.venv-security .
+bandit -r -x ./tests,./.venv,./.venv-security .
 cyclonedx-py requirements requirements-lock.txt --output-reproducible --of JSON -o sbom.json
 ```
 
 The local hook checks staged files. CI checks the tracked snapshot, audits
-pinned Python packages, blocks high-severity Bandit findings and runs Linux
+pinned Python packages, blocks new Bandit findings at all severities and runs Linux
 and Windows tests. Review lower-severity findings separately. Review every
 new fingerprint before accepting a baseline change. Never regenerate the
 baseline just to pass a check. Rescan history before public release.
@@ -58,11 +58,15 @@ transitive dependencies and regression results together.
 
 ## Static analysis review
 
-Bandit recorded seven medium B310 checks for the loopback health probe and
-developer tools using fixed HTTPS service prefixes for PyPI and GitHub.
-Review redirect destinations and URL construction when changing sources.
-Ten lower-severity checks cover subprocess imports and calls in the optional
-gcsim tools and assertions in verification scripts. Use only trusted local
-executables. Run verification with Python optimization disabled so assertions
-execute. No high-severity Python findings remained in the reviewed scan.
+The launcher probes a fixed loopback address directly. Public data tools
+accept only HTTPS on api.github.com, raw.githubusercontent.com or pypi.org,
+reject redirects and limit response sizes. Verification scripts use explicit
+errors so checks remain active under Python optimization.
+
+Bandit has two line-specific exceptions in tools/run_gcsim.py for the
+subprocess import (B404) and invocation (B603). The adapter resolves the
+executable, checks its name, builds fixed argument lists, disables shell
+execution, limits environment variables and enforces a timeout. Only use a
+trusted installation. A filename cannot authenticate an executable. Review
+these exceptions with `bandit --ignore-nosec -r tools` when changing the adapter.
 See [third-party inventory](THIRD_PARTY.md) for dependency scope.

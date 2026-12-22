@@ -2,14 +2,17 @@
 import hashlib
 import json
 import re
-import subprocess
-import urllib.request
 import shutil
+from pathlib import Path
+
 if __package__:
+    from .public_download import read_public
+    from .run_gcsim import invoke_gcsim
     from .public_numeric_data import engine_reaction_levels
 else:
+    from public_download import read_public
+    from run_gcsim import invoke_gcsim
     from public_numeric_data import engine_reaction_levels
-from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent.parent
 COMMIT='1f9c1f2e9698239a24b44e38a21358a00fd16bff'
@@ -19,7 +22,7 @@ def build(validate_executable=None):
     catalog=json.loads((ROOT/'data/game/catalog.json').read_text(encoding='utf-8'))
     output=dict(engine_commit=COMMIT,source=SOURCE,verified_on='2026-10-12',mappings={},unmapped={},sha256={},validation={})
     for kind,singular in [('characters','character'),('weapons','weapon'),('artifacts','artifact')]:
-        raw=urllib.request.urlopen(SOURCE+singular+'.dm.json',timeout=20).read(1024*1024)
+        raw=read_public(SOURCE+singular+'.dm.json',timeout=20, limit=1024*1024)
         table=json.loads(raw);output['sha256'][kind]=hashlib.sha256(raw).hexdigest()
         mappings={}
         for key,record in catalog[kind].items():
@@ -31,7 +34,7 @@ def build(validate_executable=None):
         output['unmapped'][kind]=sorted(set(catalog[kind])-set(mappings))
     if validate_executable:
         executable=Path(validate_executable).resolve()
-        version=subprocess.run([str(executable),'-version'],capture_output=True,text=True,timeout=10)
+        version=invoke_gcsim(executable, timeout=10)
         if version.returncode or version.stdout.strip()!=COMMIT:raise ValueError('Exact pinned CLI required.')
         folder=ROOT/'.tmp/registry-validation';folder.mkdir(parents=True,exist_ok=True)
         targets={'Sword':'bennett','Claymore':'beidou','Polearm':'xiangling','Bow':'fischl','Catalyst':'sucrose'}
@@ -51,8 +54,7 @@ def build(validate_executable=None):
                 if set_name:config+=f'{char} add set="{set_name}" count=4;\n'
                 config+=f'active {char};\nwait(60);\n'
                 path=folder/'config.txt';path.write_text(config)
-                result=subprocess.run([str(executable),'-c',str(path)],capture_output=True,timeout=10,
-                    creationflags=subprocess.CREATE_NO_WINDOW)
+                result=invoke_gcsim(executable, config=path, timeout=10)
                 if result.returncode:failures[key]='CLI setup rejected (not combat validation)'
             output['validation'][kind]=dict(tested=len(mappings),accepted=len(mappings)-len(failures),rejected=failures)
             print(kind,{'tested':len(mappings),'accepted':len(mappings)-len(failures),'rejected_keys':list(failures)},flush=True)
@@ -67,7 +69,7 @@ def build(validate_executable=None):
         registry_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),license_sha256=hashlib.sha256(license_path.read_bytes()).hexdigest(),
         note='Derived public identity facts and external-process coverage; no combat engine code copied.')
     url=f'https://raw.githubusercontent.com/genshinsim/gcsim/{COMMIT}/pkg/core/combat/reaction.dm.go'
-    payload=urllib.request.urlopen(url,timeout=20).read(1024*1024)
+    payload=read_public(url,timeout=20, limit=1024*1024)
     levels=engine_reaction_levels(payload)
     go_commit=catalog['manifest']['sources']['good']['commit'][:8]
     shared=json.loads((ROOT/f'data/game/reaction-level-{go_commit}.json').read_text(encoding='utf-8'))['level_multipliers']

@@ -39,7 +39,7 @@ jobs:
       - name: Check tracked files without sending credentials to providers
         run: git ls-files -z | xargs -0 detect-secrets-hook -n --baseline .secrets.baseline
       - run: pip-audit --no-deps --disable-pip -r requirements-lock.txt
-      - run: bandit -r -lll -x ./tests,./.venv,./.venv-security .
+      - run: bandit -r -x ./tests,./.venv,./.venv-security .
       - run: cyclonedx-py requirements requirements-lock.txt --output-reproducible --of JSON -o sbom.json
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

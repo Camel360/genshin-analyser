@@ -30,9 +30,13 @@ def verify():
         for mode in Mode:
             response=recommend(core,list(roster.values()),mode)
             rows=response['results'];order=[r['character']['key'] for r in rows]
-            if keys[0]=='Nefer':assert order.index('Nahida')<order.index('Xiangling')
-            else:assert order.index('Citlali')<order.index('Neuvillette') and order.index('Vodyanitsa')<order.index('Xiangling')
-            assert all(r['context']['driver']==keys[0] for r in rows)
+            pairs = ([("Nahida", "Xiangling")] if keys[0] == "Nefer" else
+                     [("Citlali", "Neuvillette"), ("Vodyanitsa", "Xiangling")])
+            for first, second in pairs:
+                if order.index(first) >= order.index(second):
+                    raise ValueError(f"{mode}: expected {first} before {second}")
+            if any(r["context"]["driver"] != keys[0] for r in rows):
+                raise ValueError(f"{mode}: unexpected driver for {keys[0]}")
             results.append(dict(team=keys,mode=mode,rows=[dict(key=r['character']['key'],score=r['score'],fit=r['party_compatibility']['status'],priority=r['party_compatibility']['priority'],driver=r['context']['driver']) for r in rows]))
     return dict(kind='synthetic fixtures only',cases=results,
         limitations='Composition ordering and selected support quantities are tested. This is not independent total-DPS or full rotation certification.')

@@ -3,8 +3,7 @@ import json
 import socket
 import threading
 import time
-import urllib.error
-import urllib.request
+import http.client
 import webbrowser
 from pathlib import Path
 import os
@@ -13,11 +12,21 @@ URL = 'http://127.0.0.1:8000'
 
 
 def is_our_server() -> bool:
+    connection = http.client.HTTPConnection("127.0.0.1", 8000, timeout=1)
     try:
-        with urllib.request.urlopen(URL + '/api/health', timeout=1) as response:
-            return json.load(response).get('application') == 'Genshin Team Lab'
-    except (OSError, ValueError, urllib.error.URLError):
+        connection.request("GET", "/api/health")
+        response = connection.getresponse()
+        if response.status != 200:
+            return False
+        body = response.read(4097)
+        if len(body) > 4096:
+            return False
+        data = json.loads(body)
+        return isinstance(data, dict) and data.get("application") == "Genshin Team Lab"
+    except (OSError, ValueError, http.client.HTTPException):
         return False
+    finally:
+        connection.close()
 
 
 def open_when_ready():

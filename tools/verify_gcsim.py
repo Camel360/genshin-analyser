@@ -17,7 +17,8 @@ def verify(executable):
     roster={c.key:c for c in load_characters()}
     party=[roster[k] for k in ('Xiangling','Xingqiu','Sucrose','Zhongli')]
     draft=draft_config(party,'Zhongli',{'hp_fraction':1})
-    assert draft['supported']
+    if not draft['supported']:
+        raise ValueError('Reference party has no supported simulation draft.')
     # Keep exported actual synthetic builds/target; replace all actions with one burst.
     setup=draft['config'].split('active zhongli;')[0]
     setup=setup.replace('iteration=100 duration=20','iteration=10000 duration=3')

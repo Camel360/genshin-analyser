@@ -5,7 +5,12 @@ A local fourth-slot team companion. **Roadmap refinement:** import your GOOD inv
 Start with the synthetic roster before importing personal data. Review the
 [security and risk register](SECURITY.md) for retention, deletion and optional
 cloud processing. [Data sources](DATA_SOURCES.md) records upstream licences
-and coverage limits. This independent project has no official affiliation.
+and coverage limits.
+
+**Unofficial fan project.** Genshin Team Lab is independent of miHoYo and
+HoYoverse. Neither company sponsors or endorses it. Genshin Impact, its
+trademarks and game content belong to their respective rights holders.
+Third-party software retains its own licence terms.
 
 ## Launch on Windows
 Double-click `launch.cmd` in this folder. It uses the project virtual environment, starts the loopback server and opens your default browser at http://127.0.0.1:8000. You can also open that URL in Firefox. Keep the launcher window open; press Ctrl+C to stop the server. Use `stop.cmd` to stop the background instance started during development; it checks that the local port belongs to Team Lab before stopping it.

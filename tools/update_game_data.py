@@ -6,10 +6,12 @@ import hashlib
 import json
 from pathlib import Path
 import re
-import urllib.request
+
 if __package__:
+    from .public_download import read_public
     from .public_numeric_data import reaction_levels, crystallize_levels
 else:
+    from public_download import read_public
     from public_numeric_data import reaction_levels, crystallize_levels
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,11 +22,7 @@ DEFAULT_GO = '05c370688e1acb500e7eb92e1c737d48150ab595'
 
 def download(repo, commit, path):
     url = f'https://raw.githubusercontent.com/{repo}/{commit}/{path}'
-    with urllib.request.urlopen(url, timeout=30) as response:
-        payload = response.read(15 * 1024 * 1024 + 1)
-    if len(payload) > 15 * 1024 * 1024:
-        raise ValueError('Public data exceeds the update size limit.')
-    return payload
+    return read_public(url, timeout=30, limit=15*1024*1024)
 
 
 def array(source, key):

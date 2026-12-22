@@ -4,7 +4,11 @@ from datetime import datetime, timezone
 from importlib.metadata import distributions
 import json
 from pathlib import Path
-import urllib.request
+
+if __package__:
+    from .public_download import read_public
+else:
+    from public_download import read_public
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -14,8 +18,8 @@ def inspect(package):
     row = {'name': name, 'version': version,
            'license': package.metadata.get('License-Expression') or package.metadata.get('License') or 'See upstream metadata'}
     try:
-        with urllib.request.urlopen(f'https://pypi.org/pypi/{name}/{version}/json', timeout=15) as response:
-            info = json.load(response)
+        url = f'https://pypi.org/pypi/{name}/{version}/json'
+        info = json.loads(read_public(url, timeout=15, limit=8*1024*1024))
         row['vulnerabilities'] = info.get('vulnerabilities', [])
         row['status'] = 'checked'
     except Exception as error:

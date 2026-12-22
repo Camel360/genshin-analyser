@@ -2,9 +2,13 @@
 import concurrent.futures
 import hashlib
 import json
-from pathlib import Path
-import urllib.request
 import time
+from pathlib import Path
+
+if __package__:
+    from .public_download import read_public
+else:
+    from public_download import read_public
 
 ROOT = Path(__file__).resolve().parent.parent
 COMMIT = '05c370688e1acb500e7eb92e1c737d48150ab595'
@@ -16,8 +20,8 @@ PREFIXES = ['libs/gi/formula/src/', 'libs/gi/consts/src/', 'libs/common/util/src
 def build():
     target = ROOT / '.tmp/formula-source'
     target.mkdir(parents=True, exist_ok=True)
-    tree = json.loads(urllib.request.urlopen(
-        f'https://api.github.com/repos/frzyc/genshin-optimizer/git/trees/{COMMIT}?recursive=1', timeout=40).read())
+    tree = json.loads(read_public(
+        f'https://api.github.com/repos/frzyc/genshin-optimizer/git/trees/{COMMIT}?recursive=1', timeout=40, limit=32*1024*1024))
     if tree.get('truncated'): raise ValueError('Source tree is truncated.')
     paths = [r['path'] for r in tree['tree'] if r['type'] == 'blob'
              and (any(r['path'].startswith(p) for p in PREFIXES)
@@ -34,7 +38,7 @@ def build():
         else:
             for attempt in range(3):
                 try:
-                    raw = urllib.request.urlopen(BASE + path, timeout=30).read(8*1024*1024)
+                    raw = read_public(BASE + path, timeout=30, limit=8*1024*1024)
                     break
                 except OSError:
                     if attempt == 2: raise

@@ -1,6 +1,5 @@
 """Exercise the offline source approval gate without contacting GitHub."""
 import hashlib
-import io
 import json
 
 import pytest
@@ -18,10 +17,10 @@ def test_source_approval(tmp_path, monkeypatch):
     git_id = hashlib.sha1(b"blob 7\0" + payload, usedforsecurity=False).hexdigest()
     tree = {"tree": [{"type": "blob", "path": "LICENSE", "sha": git_id}]}
 
-    def download(url, timeout):
-        return io.BytesIO(payload if url.endswith("/LICENSE") else json.dumps(tree).encode())
+    def download(url, timeout, limit):
+        return payload if url.endswith("/LICENSE") else json.dumps(tree).encode()
 
-    monkeypatch.setattr(vendor.urllib.request, "urlopen", download)
+    monkeypatch.setattr(vendor, "read_public", download)
     vendor.build()
     cached = tmp_path / ".tmp/formula-source/LICENSE"
     assert cached.read_bytes() == payload
