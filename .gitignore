@@ -10,3 +10,28 @@ data/accounts/
 logs/
 test-results/
 node_modules/
+
+# Local account exports and provider settings
+.env.*
+!.env.example
+*.log
+*.sqlite*
+/exports/
+/GOOD*.json
+/*account*.json
+/*inventory*.json
+/data/exports/
+/credentials*.json
+
+# Credentials and workstation state
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+.secrets/
+.venv-security/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -125,3 +125,14 @@ The public gcsim Xiangling burst/Guoba reference files were inspected for contac
 
 ### Nine-character contact timeline — 2026-10-16
 The catalog pins data/mechanics/party-timeline.json independently. Parameter identities resolve through the existing pinned genshin-db bank; current KQM character pages and the existing Lunar/Stellar formula references establish selected scopes and categories. Official gcsim source at 4eda9fc5f818d7a742f2a967f38fbbde6db84303 was inspected only for mechanical facts (including pkg/core/player/verdantdew.go and selected character files); no simulator code was incorporated. The existing MIT formula library/license is unchanged. Source disagreements, absent timing findings and implementation gaps are listed in docs/party-timeline-acceptance.md. This is not current-release or full-kit certification.
+
+## Checkout integrity
+
+The catalogue and formula manifests pin ten files using their committed LF
+bytes. Each former digest matched the same file with CRLF line endings.
+The change covers the registry, reaction tables, crystallize levels, party
+and Xiangling timelines, special reactions, supports, bridge and patch list.
+The offline checker still compares raw bytes. Historical verification reports
+describe the original runs. Reassess the source before changing any pin.
+The vendor fetcher requires the approved commit, exact file set and SHA-256
+for each file, including cached inputs. Git object IDs provide a second check.

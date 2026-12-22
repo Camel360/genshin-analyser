@@ -564,7 +564,7 @@
   "note": "C0/C6 finite-value checks exercise library evaluation, not independent validation of every formula or a full temporal combat model.",
   "bundle_sha256": "af680aa8667f918d9131777c6668c09bdbfaa5330e732567f87870a109c84c31",
   "license_sha256": "6c51d31f2009cda50d5112c2870e4a4d37696f2d5b29fa601b5ef186f4a5d11c",
-  "bridge_sha256": "41a85b83f4c8497ecae8882f708dd35e0642178757ac63bfd536a17f263016bd",
+  "bridge_sha256": "1d3b0ba884151f261a9412c974713029b31fab5132760e57ae248b4599eccd66",
   "patches": {
     "game-opt/engine/src/tag.ts": {
       "reason": "createAllListConditionals accepts numeric formula nodes, but subscript stores those nodes as literal values. Use lookup to evaluate branch nodes. Exposed by Lohen willConsumed >100 at C1+.",
@@ -630,8 +630,8 @@
       ]
     }
   },
-  "patches_sha256": "87935dbfe87d31ccb0ce2e792aac4b1b874329c84ff4dfc9033397d92bada1d2",
-  "reaction_extension_sha256": "c01dc6a16fec223badefc754a2ad3427665f9264f5bd965ca1a0f76810a0a031",
+  "patches_sha256": "f6a16f4590758516b8bf05e1e5522f166403ed05a57270da5550cb25f5d0669a",
+  "reaction_extension_sha256": "edd1de94115b7b1e7e7617c807d388e032ad8144210f4c57b2762d4cfb87ff18",
   "special_gaps_sha256": "4d402fb0ba2760dabb88eb91b152c9cb83c27a3f7fac21f8cd04c4c9d2fd2b16",
   "build_tool": "esbuild 0.28.2",
   "characters": {

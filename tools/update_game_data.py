@@ -161,15 +161,15 @@ def update(db_commit=DEFAULT_DB, go_commit=DEFAULT_GO, dry_run=False, activate_r
     for kind, payload in payloads.items():
         (TARGET / f'{kind}-{db_commit[:8]}.json.gz').write_bytes(payload)
     for kind, content in sources.items():
-        (TARGET / f'good-{kind}-{go_commit[:8]}.ts').write_text(content, encoding='utf-8')
+        (TARGET / f'good-{kind}-{go_commit[:8]}.ts').write_text(content, encoding='utf-8', newline='\n')
     (TARGET / f'artifact-main-{go_commit[:8]}.json').write_bytes(artifact_main)
     (TARGET / f'reaction-level-{go_commit[:8]}.json').write_bytes(reaction_text.encode('utf-8'))
-    (TARGET/'crystallize-levels.json').write_text(crystal_text,encoding='utf-8')
+    (TARGET/'crystallize-levels.json').write_text(crystal_text,encoding='utf-8', newline='\n')
     for label, repo, commit in [('genshin-db', 'theBowja/genshin-db-dist', db_commit), ('genshin-optimizer', 'frzyc/genshin-optimizer', go_commit)]:
         (TARGET / f'{label}-LICENSE.txt').write_bytes(download(repo, commit, 'LICENSE'))
     document = {'manifest': manifest, **output}
     staging = TARGET / 'catalog.staging.json'
-    staging.write_text(json.dumps(document, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    staging.write_text(json.dumps(document, ensure_ascii=False, separators=(',', ':')), encoding='utf-8', newline='\n')
     staging.replace(TARGET / 'catalog.json')
     print(json.dumps({'counts': manifest['counts'], 'missing_metadata': missing, 'metadata_without_good_key': unmatched}))
 

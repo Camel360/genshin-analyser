@@ -326,3 +326,9 @@ Outstanding:
 - Complete independent talent/passive/C1–C6 interaction acceptance for each requested character.
 - Fully verified default recommendation ranking from these shared rotations; current scores retain the existing partial reference model.
 - Per-character details, known source disagreements and evidence: docs/party-timeline-acceptance.md and docs/party-timeline-verification.json.
+
+## Release preparation
+
+Verified the line-ending difference behind the bundle failures and aligned
+the manifests with committed LF bytes. Added a cached-source rejection test,
+dependency checks and security documentation. No ranking rules changed.

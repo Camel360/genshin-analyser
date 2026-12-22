@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-12T09:17:13.072161+00:00",
+  "checked_at": "2026-12-22T11:53:03.027983+00:00",
   "source": "PyPI release JSON vulnerability metadata",
   "limitation": "Known advisories only; no guarantee of absence of vulnerabilities. No account files accessed.",
   "packages": [
@@ -26,7 +26,7 @@
     },
     {
       "name": "certifi",
-      "version": "2026.7.22",
+      "version": "2026.10.18",
       "license": "MPL-2.0",
       "vulnerabilities": [],
       "status": "checked"
@@ -89,7 +89,7 @@
     },
     {
       "name": "opentelemetry-api",
-      "version": "1.45.1",
+      "version": "1.45.2",
       "license": "Apache-2.0",
       "vulnerabilities": [],
       "status": "checked"
@@ -98,13 +98,6 @@
       "name": "packaging",
       "version": "26.3",
       "license": "Apache-2.0 OR BSD-2-Clause",
-      "vulnerabilities": [],
-      "status": "checked"
-    },
-    {
-      "name": "pip",
-      "version": "26.2.1",
-      "license": "MIT",
       "vulnerabilities": [],
       "status": "checked"
     },

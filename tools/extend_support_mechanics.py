@@ -111,5 +111,5 @@ def build():
     return document
 
 if __name__ == '__main__':
-    (ROOT/'data/mechanics/supports.json').write_text(json.dumps(build(),indent=2),encoding='utf-8')
+    (ROOT/'data/mechanics/supports.json').write_text(json.dumps(build(),indent=2),encoding='utf-8', newline='\n')
     print('Authored 24 partial researched profiles.')

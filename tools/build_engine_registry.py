@@ -58,7 +58,7 @@ def build(validate_executable=None):
             print(kind,{'tested':len(mappings),'accepted':len(mappings)-len(failures),'rejected_keys':list(failures)},flush=True)
     output['note']='Identity/setup acceptance only. Does not verify rotations, every constellation, passive, ICD or combat correctness. Reference engine coverage remains separate.'
     path=ROOT/'data/game/engine-registry.json'
-    path.write_text(json.dumps(output,indent=2),encoding='utf-8')
+    path.write_text(json.dumps(output,indent=2),encoding='utf-8', newline='\n')
     license_path=ROOT/'data/game/gcsim-LICENSE.txt'
     development_license=ROOT/'.tmp/gcsim-v2.48.8/LICENSE'
     if development_license.exists():shutil.copyfile(development_license,license_path)
@@ -75,10 +75,10 @@ def build(validate_executable=None):
     extension=ROOT/'data/game/reaction-extended.json'
     extension.write_text(json.dumps(dict(level_multipliers=levels,source_url=url,source_commit=COMMIT,
         source_sha256=hashlib.sha256(payload).hexdigest(),verified_on='2026-10-12',
-        note='Numeric constants only, levels 1–100. Shared values match GO exactly. No extrapolation or combat code copied.'),indent=2),encoding='utf-8')
+        note='Numeric constants only, levels 1–100. Shared values match GO exactly. No extrapolation or combat code copied.'),indent=2),encoding='utf-8', newline='\n')
     catalog['manifest']['sources']['reaction_extension']=dict(repository='https://github.com/genshinsim/gcsim',commit=COMMIT,
         source_sha256=hashlib.sha256(payload).hexdigest(),sha256=hashlib.sha256(extension.read_bytes()).hexdigest())
-    (ROOT/'data/game/catalog.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    (ROOT/'data/game/catalog.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':')),encoding='utf-8', newline='\n')
     return output
 
 if __name__=='__main__':

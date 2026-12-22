@@ -23,6 +23,10 @@ def build():
              and (any(r['path'].startswith(p) for p in PREFIXES)
                   or r['path'] in ['LICENSE', 'libs/gi/stats/src/index.ts', 'libs/gi/stats/src/allStat_gen.json'])
              and not any(x in r['path'] for x in ['.test.', '.spec.', '__tests__'])]
+    approved = json.loads((ROOT / 'data/mechanics/formula-library.json').read_text(encoding='utf-8'))
+    if approved['commit'] != COMMIT or set(paths) != set(approved['files']):
+        raise ValueError('Upstream source list differs from the reviewed manifest.')
+
     def fetch(path):
         output = target / path
         output.parent.mkdir(parents=True, exist_ok=True)
@@ -35,12 +39,16 @@ def build():
                 except OSError:
                     if attempt == 2: raise
                     time.sleep(1)
-            output.write_bytes(raw)
+        sha256 = hashlib.sha256(raw).hexdigest()
+        if sha256 != approved['files'][path]:
+            raise ValueError('Unapproved source content: ' + path)
         # Verify downloaded bytes against the pinned Git object, including cached files.
         expected = next(r['sha'] for r in tree['tree'] if r['path'] == path)
-        digest = hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+        digest = hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw, usedforsecurity=False).hexdigest()
         if digest != expected: raise ValueError('Pinned source mismatch: '+path)
-        return path, hashlib.sha256(raw).hexdigest()
+        if not output.exists():
+            output.write_bytes(raw)
+        return path, sha256
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         hashes = dict(pool.map(fetch, paths))
     manifest = dict(repository='https://github.com/frzyc/genshin-optimizer', commit=COMMIT,

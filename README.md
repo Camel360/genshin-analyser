@@ -2,10 +2,15 @@
 
 A local fourth-slot team companion. **Roadmap refinement:** import your GOOD inventory, choose three owned characters, and compare account-aware fourth-slot estimates across four goals. Twenty partial researched profiles support numeric calculations; unsupported candidates remain unranked.
 
+Start with the synthetic roster before importing personal data. Review the
+[security and risk register](SECURITY.md) for retention, deletion and optional
+cloud processing. [Data sources](DATA_SOURCES.md) records upstream licences
+and coverage limits. This independent project has no official affiliation.
+
 ## Launch on Windows
 Double-click `launch.cmd` in this folder. It uses the project virtual environment, starts the loopback server and opens your default browser at http://127.0.0.1:8000. You can also open that URL in Firefox. Keep the launcher window open; press Ctrl+C to stop the server. Use `stop.cmd` to stop the background instance started during development; it checks that the local port belongs to Team Lab before stopping it.
 
-The current workspace already has a ready virtual environment. On a fresh copy, the launcher runs setup automatically: Python 3.12+ is required (an existing Codex bundled Python can also be detected). Small pinned packages are downloaded on first setup; no Docker, Node build, cloud service or paid API is required. If Python is absent, install Python from https://www.python.org/downloads/windows/ or set `GENSHIN_PYTHON` to an existing Python executable. No system security settings are changed.
+On a fresh copy the launcher runs setup automatically. Use Python 3.12 for the tested environment. Small pinned packages are downloaded on first setup; no Docker, Node build, cloud service or paid API is required. If Python is absent, install Python from https://www.python.org/downloads/windows/ or set `GENSHIN_PYTHON` to an existing Python executable. No system security settings are changed.
 
 If another Genshin Team Lab instance is already on port 8000, the launcher opens it. If an unrelated program owns that port, it reports the conflict instead of stopping it.
 
@@ -35,7 +40,9 @@ Baseline stats use level/ascension curves, equipped weapon stats, artifact main/
 Runtime: Python/FastAPI plus static HTML/CSS/ES modules. This simpler frontend is deliberate: one server, no frontend build toolchain, and native radio/dialog controls. The API is independent of presentation and can support React later if needed.
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
+.\.venv\Scripts\python.exe tools/check_game_data.py
 .\.venv\Scripts\python.exe -m pytest
 .\.venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
