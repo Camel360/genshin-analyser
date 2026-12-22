@@ -97,3 +97,10 @@ The formula dialog includes a **Lunar & Stellar per-event reference calculator**
 Stellar Vortex confirmed-event reference: one local area starts empty; a multi-target creation attack creates only level 1. Two later reactions grow it to level 2 without extending the three-second timer; five later reactions detonate it early without increasing the level-2 damage coefficient. Explosions apply 1U Cryo and open a five-second high-jump opportunity; consumption is not inferred. Simultaneous reset/detonation/creation ordering remains unknown when the sources do not settle it. The UI derives an explicit current/last-explosion level for the isolated formula; it does not infer enablers or contributors.
 
 Team Builder now screens composition and field competition before comparing partial scores. Nefer/Skirk remain default drivers. **Reference combat setup → Team passives and equipped support triggers** exposes confirmed Skirk/Citlali/Vodyanitsa and actual-item conditions. Skirk’s burst-only option permits another driver but retains unknown burst damage. Full Sections 5/6 acceptance is tracked in docs/sections-5-6-acceptance.md.
+
+## Licence
+
+The [MIT License](LICENSE) covers this project’s original source code.
+Third-party libraries, datasets, game content and trademarks remain subject
+to their respective licences and rights. See [third-party notices](THIRD_PARTY.md)
+and [data sources](DATA_SOURCES.md).
